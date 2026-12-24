@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-22 23:50",
- "fecha_datos": "2026-12-22",
- "tasa_aaa": 5.91,
- "fuente_aaa": "estimada: Tesoro EE.UU. 10 años 5.01% + 0.9 pp (FRED no respondió)",
+ "generado": "2026-12-23 23:57",
+ "fecha_datos": "2026-12-23",
+ "tasa_aaa": 5.93,
+ "fuente_aaa": "estimada: Tesoro EE.UU. 10 años 5.03% + 0.9 pp (FRED no respondió)",
  "sitio": {
   "titulo": "Radar de Acciones",
   "firma": "Renta Global SRL",
@@ -48,9 +48,24 @@
    "crecimiento_formula_tope": 15
   }
  },
- "cambios": [],
+ "cambios": [
+  {
+   "ticker": "VIST",
+   "marco": "Combinada",
+   "antes": "MANTENER",
+   "ahora": "VENDER",
+   "desde": "2026-12-22"
+  },
+  {
+   "ticker": "VIST",
+   "marco": "Lynch",
+   "antes": "MANTENER",
+   "ahora": "VENDER",
+   "desde": "2026-12-22"
+  }
+ ],
  "base_cambios": {
-  "fecha": "2026-12-21",
+  "fecha": "2026-12-22",
   "senales": {
    "UBER": {
     "senal": "MANTENER",
@@ -278,11 +293,11 @@
    "sector": "Technology",
    "industria": "Software - Application",
    "moneda": "USD",
-   "precio": 60.41999816894531,
-   "fecha_precio": "2026-12-21",
-   "var_dia": 0.009861212098181582,
-   "ret_ytd": -0.2605556376707031,
-   "ret_1a": -0.23817929606784594,
+   "precio": 60.91999816894531,
+   "fecha_precio": "2026-12-22",
+   "var_dia": 0.008275405745659103,
+   "ret_ytd": -0.2544364355460881,
+   "ret_1a": -0.2503076966843494,
    "max_52": 87.58999633789062,
    "min_52": 57.61000061035156,
    "senal": "MANTENER",
@@ -323,7 +338,7 @@
       "estado": "cumple",
       "valor": "0,72",
       "umbral": "≤ 1 compra · > 2 venta",
-      "nota": "PER 35,8 → efectivo 35,8 · crecimiento 50,0%",
+      "nota": "PER 36,0 → efectivo 36,0 · crecimiento 50,0%",
       "informativo": false
      }
     ],
@@ -333,7 +348,7 @@
    },
    "graham": {
     "senal": "VENDER",
-    "motivo": "PER 35,8 > PER justo de la fórmula (28,7, g=15,0%, AAA=5,9%) y no cumple los límites de precio",
+    "motivo": "PER 36,0 > PER justo de la fórmula (28,6, g=15,0%, AAA=5,9%) y no cumple los límites de precio",
     "defensivo": {
      "checks": [
       {
@@ -387,7 +402,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "no cumple",
-       "valor": "17,0",
+       "valor": "17,1",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -395,7 +410,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 4,46 · PER×P/VL 75,7",
+       "valor": "P/VL 4,50 · PER×P/VL 77,0",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -449,7 +464,7 @@
       {
        "nombre": "E6. Precio / valor contable tangible",
        "estado": "no cumple",
-       "valor": "7,85",
+       "valor": "7,92",
        "umbral": "≤ 1,2",
        "nota": "",
        "informativo": false
@@ -459,19 +474,19 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 1.2502159482290436,
-     "margen_seguridad": -0.2502159482290436,
-     "precio_sobre_numero_graham": 2.665344614798358,
-     "per_justo_formula": 28.663282571912013,
+     "precio_sobre_valor_intrinseco": 1.2606243592089728,
+     "margen_seguridad": -0.26062435920897276,
+     "precio_sobre_numero_graham": 2.682932128451657,
+     "per_justo_formula": 28.566610455311974,
      "g_usado": 15,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 60.41999816894531,
-    "market_cap_usd": 123371478832.39288,
+    "precio": 60.91999816894531,
+    "market_cap_usd": 124392431615.8935,
     "sector": "Technology",
     "industria": "Software - Application",
     "rend_div": 0.0,
@@ -479,11 +494,11 @@
     "tipo": "ACCION",
     "es_financiera": false,
     "ventas_usd": 56526000128.0,
-    "per": 35.835293,
+    "per": 36.011765,
     "ganancia_ttm_positiva": true,
-    "per_forward": 13.834073,
-    "pb": 4.460446105513319,
-    "ptbv": 7.852054406338651,
+    "per_forward": 13.9022,
+    "pb": 4.497358242015022,
+    "ptbv": 7.917033580441286,
     "liquidez_corriente": 1.2318351027161174,
     "capital_trabajo_usd": 3363000000.0,
     "deuda_lp_usd": 15664000000.0,
@@ -491,11 +506,11 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 0.6412740880002893,
     "deuda_neta_ebitda": 0.9793129788435665,
-    "caja_neta_pct": -0.06216185517577178,
+    "caja_neta_pct": -0.06165166079943516,
     "patrimonio_activos": 0.3891961107124263,
     "roe": 0.123339996,
     "margen_neto": 0.061300002,
-    "inst_pct": 0.84668,
+    "inst_pct": 0.84675,
     "payout": 0.0,
     "inventario_brecha_pp": null,
     "edgar": {
@@ -564,10 +579,10 @@
      "largo_plazo": null
     },
     "crec_lynch": 50,
-    "per_eff": 35.835293,
-    "peg": 0.71670586,
-    "div_ajustado": 1.3952725320258996,
-    "per_3a": 16.980842195686304,
+    "per_eff": 36.011765,
+    "peg": 0.7202352999999999,
+    "div_ajustado": 1.3884351405714217,
+    "per_3a": 17.12136606935587,
     "per_normalizado": null,
     "ciclo_ratio": null,
     "ciclo_anios": 7,
@@ -584,11 +599,11 @@
    "sector": "Communication Services",
    "industria": "Internet Content & Information",
    "moneda": "USD",
-   "precio": 99.37000274658203,
-   "fecha_precio": "2026-12-21",
-   "var_dia": -0.06404818253403977,
-   "ret_ytd": 0.18714533866380734,
-   "ret_1a": 0.11077580777473339,
+   "precio": 93.02999877929688,
+   "fecha_precio": "2026-12-22",
+   "var_dia": -0.06380199046037793,
+   "ret_ytd": 0.11140310309129697,
+   "ret_1a": -0.002145281244611774,
    "max_52": 286.69000244140625,
    "min_52": 73.87000274658203,
    "senal": "VENDER",
@@ -619,7 +634,7 @@
      {
       "nombre": "Caja neta / capitalización",
       "estado": "no cumple",
-      "valor": "-29,7%",
+      "valor": "-31,7%",
       "umbral": "> 0%",
       "nota": "Lynch descuenta la caja neta del precio: PER efectivo = PER × (1 − caja neta/cap.)",
       "informativo": true
@@ -637,7 +652,7 @@
    },
    "graham": {
     "senal": "VENDER",
-    "motivo": "PER 236,8 > PER justo de la fórmula (6,3, g=0,0%, AAA=5,9%) y no cumple los límites de precio",
+    "motivo": "PER 221,7 > PER justo de la fórmula (6,3, g=0,0%, AAA=5,9%) y no cumple los límites de precio",
     "defensivo": {
      "checks": [
       {
@@ -699,7 +714,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 2,37 · PER×P/VL s/d",
+       "valor": "P/VL 2,22 · PER×P/VL s/d",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -753,7 +768,7 @@
       {
        "nombre": "E6. Precio / valor contable tangible",
        "estado": "no cumple",
-       "valor": "2,51",
+       "valor": "2,35",
        "umbral": "≤ 1,2",
        "nota": "",
        "informativo": false
@@ -763,19 +778,19 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 37.42331176783626,
-     "margen_seguridad": -36.42331176783626,
-     "precio_sobre_numero_graham": 4.991030750374957,
-     "per_justo_formula": 6.328257191201354,
+     "precio_sobre_valor_intrinseco": 35.154194543588915,
+     "margen_seguridad": -34.154194543588915,
+     "precio_sobre_numero_graham": 4.672593142374618,
+     "per_justo_formula": 6.30691399662732,
      "g_usado": 0.0,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 99.37000274658203,
-    "market_cap_usd": 29105711608.86441,
+    "precio": 93.02999877929688,
+    "market_cap_usd": 27248709789.515133,
     "sector": "Communication Services",
     "industria": "Internet Content & Information",
     "rend_div": 0.0,
@@ -783,11 +798,11 @@
     "tipo": "ACCION",
     "es_financiera": false,
     "ventas_usd": 2189799936.0,
-    "per": 236.82434181338007,
+    "per": 221.7144816071207,
     "ganancia_ttm_positiva": true,
-    "per_forward": -32.00933,
-    "pb": 2.366664358106423,
-    "ptbv": 2.5068223527521756,
+    "per_forward": -32.793823,
+    "pb": 2.2156665031886886,
+    "ptbv": 2.3468821412773786,
     "liquidez_corriente": 5.305757135945815,
     "capital_trabajo_usd": 10680000000.0,
     "deuda_lp_usd": 14003300000.0,
@@ -795,11 +810,11 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 1.3068823079800296,
     "deuda_neta_ebitda": 14.123979091800065,
-    "caja_neta_pct": -0.2970791477699713,
+    "caja_neta_pct": -0.3173251161905329,
     "patrimonio_activos": 0.317421233168405,
     "roe": 0.01455,
     "margen_neto": 0.05685,
-    "inst_pct": 0.70932,
+    "inst_pct": 0.70939004,
     "payout": 0.0,
     "inventario_brecha_pp": -515.5568557030506,
     "inventario_crec": -36.540462260427645,
@@ -882,11 +897,11 @@
      "largo_plazo": null
     },
     "crec_lynch": -6712.9800000000005,
-    "per_eff": 236.82434181338007,
+    "per_eff": 221.7144816071207,
     "peg": null,
-    "div_ajustado": -28.345819304714443,
+    "div_ajustado": -30.27758922800288,
     "per_3a": null,
-    "per_normalizado": 275.80882802497746,
+    "per_normalizado": 258.21168069122234,
     "ciclo_ratio": 1.1646135102206578,
     "ciclo_anios": 7,
     "alertas": []
@@ -900,12 +915,12 @@
    "sector": "Technology",
    "industria": "Software - Application",
    "moneda": "USD",
-   "precio": 202.61000061035156,
-   "fecha_precio": "2026-12-21",
-   "var_dia": -0.012092231565762002,
-   "ret_ytd": -0.4210977277530956,
-   "ret_1a": -0.43064685845420825,
-   "max_52": 357.5299987792969,
+   "precio": 205.05999755859375,
+   "fecha_precio": "2026-12-23",
+   "var_dia": -0.004031287743529011,
+   "ret_ytd": -0.41409753627161494,
+   "ret_1a": -0.4181374787313479,
+   "max_52": 353.79998779296875,
    "min_52": 193.41000366210938,
    "senal": "MANTENER",
    "motivo": "Lynch y Graham coinciden: mantener",
@@ -914,7 +929,7 @@
     "categoria_nombre": "Estable (stalwart)",
     "categoria_motivo": "Crecimiento de ganancias estimado 9,5% entre 7% y 18%",
     "senal": "MANTENER",
-    "motivo": "PEG 1,19 · (crec.+div.)/PER 0,84: precio razonable",
+    "motivo": "PEG 1,17 · (crec.+div.)/PER 0,86: precio razonable",
     "checks": [
      {
       "nombre": "Deuda / patrimonio",
@@ -943,15 +958,15 @@
      {
       "nombre": "PEG (PER efectivo / crecimiento)",
       "estado": "no cumple",
-      "valor": "1,19",
+      "valor": "1,17",
       "umbral": "≤ 1 compra · > 2 venta",
-      "nota": "PER 11,3 → efectivo 11,3 · crecimiento 9,5%",
+      "nota": "PER 11,0 → efectivo 11,0 · crecimiento 9,5%",
       "informativo": false
      },
      {
       "nombre": "(Crecimiento + dividendo) / PER",
       "estado": "no cumple",
-      "valor": "0,84",
+      "valor": "0,86",
       "umbral": "≥ 2 compra · < 1 venta",
       "nota": "Rend. dividendo 0,0%",
       "informativo": false
@@ -961,7 +976,7 @@
    },
    "graham": {
     "senal": "MANTENER",
-    "motivo": "Margen de seguridad 44,9% según la fórmula; precio dentro de límites pero falla en calidad",
+    "motivo": "Margen de seguridad 45,8% según la fórmula; precio dentro de límites pero falla en calidad",
     "defensivo": {
      "checks": [
       {
@@ -1015,7 +1030,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "cumple",
-       "valor": "13,1",
+       "valor": "13,2",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -1023,7 +1038,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 6,70 · PER×P/VL 87,5",
+       "valor": "P/VL 6,78 · PER×P/VL 89,7",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -1087,19 +1102,19 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 0.5513461538719412,
-     "margen_seguridad": 0.4486538461280588,
-     "precio_sobre_numero_graham": 1.8322994457397037,
-     "per_justo_formula": 20.43959846433874,
+     "precio_sobre_valor_intrinseco": 0.5420806346122438,
+     "margen_seguridad": 0.45791936538775624,
+     "precio_sobre_numero_graham": 1.8247048684881662,
+     "per_justo_formula": 20.37066221319426,
      "g_usado": 9.477048514118405,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 202.61000061035156,
-    "market_cap_usd": 78855815103.15825,
+    "precio": 205.05999755859375,
+    "market_cap_usd": 79809346633.80473,
     "sector": "Technology",
     "industria": "Software - Application",
     "rend_div": 0.0,
@@ -1107,10 +1122,10 @@
     "tipo": "ACCION",
     "es_financiera": false,
     "ventas_usd": 26641999872.0,
-    "per": 11.269294,
+    "per": 11.0425415,
     "ganancia_ttm_positiva": true,
-    "per_forward": 6.6834927,
-    "pb": 6.703146472556805,
+    "per_forward": 6.6565495,
+    "pb": 6.7842015159643605,
     "ptbv": null,
     "liquidez_corriente": 0.7703566621803499,
     "capital_trabajo_usd": -2730000000.0,
@@ -1119,11 +1134,11 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 0.5748044882692962,
     "deuda_neta_ebitda": 0.11005487767796465,
-    "caja_neta_pct": -0.014241181814313943,
+    "caja_neta_pct": -0.014071033624078466,
     "patrimonio_activos": 0.392381841833161,
     "roe": 0.61327,
     "margen_neto": 0.27374,
-    "inst_pct": 0.87777,
+    "inst_pct": 0.87795997,
     "payout": 0.0,
     "inventario_brecha_pp": null,
     "edgar": {
@@ -1204,11 +1219,11 @@
      "largo_plazo": null
     },
     "crec_lynch": 9.477048514118405,
-    "per_eff": 11.269294,
-    "peg": 1.1891143095038084,
-    "div_ajustado": 0.8409620437729644,
-    "per_3a": 13.057039701372931,
-    "per_normalizado": 15.37278819511816,
+    "per_eff": 11.0425415,
+    "peg": 1.165187820189947,
+    "div_ajustado": 0.85823073557101,
+    "per_3a": 13.214926586897793,
+    "per_normalizado": 15.558677317420925,
     "ciclo_ratio": 1.4217562409558027,
     "ciclo_anios": 7,
     "alertas": []
@@ -1222,11 +1237,11 @@
    "sector": "Communication Services",
    "industria": "Internet Content & Information",
    "moneda": "USD",
-   "precio": 611.1400146484375,
-   "fecha_precio": "2026-12-21",
-   "var_dia": 0.02062498885131614,
-   "ret_ytd": 0.05240135614055941,
-   "ret_1a": 0.049780202763461734,
+   "precio": 618.719970703125,
+   "fecha_precio": "2026-12-22",
+   "var_dia": 0.012402977833235074,
+   "ret_ytd": 0.06545426683243716,
+   "ret_1a": 0.06897025527311396,
    "max_52": 648.3599853515625,
    "min_52": 412.75,
    "senal": "VENDER",
@@ -1236,7 +1251,7 @@
     "categoria_nombre": "Crecimiento rápido",
     "categoria_motivo": "Crecimiento de ganancias estimado 29,7% ≥ 18%",
     "senal": "MANTENER",
-    "motivo": "PEG 1,23 entre 1 y 2",
+    "motivo": "PEG 1,25 entre 1 y 2",
     "checks": [
      {
       "nombre": "Deuda / patrimonio",
@@ -1249,7 +1264,7 @@
      {
       "nombre": "Caja neta / capitalización",
       "estado": "cumple",
-      "valor": "8,0%",
+      "valor": "7,9%",
       "umbral": "> 0%",
       "nota": "Lynch descuenta la caja neta del precio: PER efectivo = PER × (1 − caja neta/cap.)",
       "informativo": true
@@ -1265,9 +1280,9 @@
      {
       "nombre": "PEG (PER efectivo / crecimiento)",
       "estado": "no cumple",
-      "valor": "1,23",
+      "valor": "1,25",
       "umbral": "≤ 1 compra · > 2 venta",
-      "nota": "PER 39,7 → efectivo 36,5 · crecimiento 29,7%",
+      "nota": "PER 40,2 → efectivo 37,0 · crecimiento 29,7%",
       "informativo": false
      }
     ],
@@ -1275,13 +1290,13 @@
    },
    "graham": {
     "senal": "VENDER",
-    "motivo": "PER 39,7 > PER justo de la fórmula (28,7, g=15,0%, AAA=5,9%) y no cumple los límites de precio",
+    "motivo": "PER 40,2 > PER justo de la fórmula (28,6, g=15,0%, AAA=5,9%) y no cumple los límites de precio",
     "defensivo": {
      "checks": [
       {
        "nombre": "1. Tamaño: ventas anuales",
        "estado": "cumple",
-       "valor": "USD 20.115 M",
+       "valor": "USD 20.107 M",
        "umbral": "≥ USD 2.000 M",
        "nota": "",
        "informativo": false
@@ -1329,7 +1344,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "no cumple",
-       "valor": "125,0",
+       "valor": "126,6",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -1337,7 +1352,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 13,44 · PER×P/VL 1.680,1",
+       "valor": "P/VL 13,61 · PER×P/VL 1.723,6",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -1391,7 +1406,7 @@
       {
        "nombre": "E6. Precio / valor contable tangible",
        "estado": "no cumple",
-       "valor": "15,47",
+       "valor": "15,67",
        "umbral": "≤ 1,2",
        "nota": "",
        "informativo": false
@@ -1401,43 +1416,43 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 1.3852886359800605,
-     "margen_seguridad": -0.38528863598006047,
-     "precio_sobre_numero_graham": 4.869602051733047,
-     "per_justo_formula": 28.663282571912013,
+     "precio_sobre_valor_intrinseco": 1.4078184476743487,
+     "margen_seguridad": -0.4078184476743487,
+     "precio_sobre_numero_graham": 4.932108698982181,
+     "per_justo_formula": 28.566610455311974,
      "g_usado": 15,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "EUR",
-    "precio": 611.1400146484375,
-    "market_cap_usd": 125604824002.89145,
+    "precio": 618.719970703125,
+    "market_cap_usd": 127162702493.95828,
     "sector": "Communication Services",
     "industria": "Internet Content & Information",
     "rend_div": 0.0,
     "racha_dividendos": 0,
     "tipo": "ACCION",
     "es_financiera": false,
-    "ventas_usd": 20115494576.243984,
-    "per": 39.70691961675503,
+    "ventas_usd": 20106893471.1528,
+    "per": 40.21660118651512,
     "ganancia_ttm_positiva": true,
     "per_forward": null,
-    "pb": 13.437029322600056,
-    "ptbv": 15.468599145113537,
+    "pb": 13.609508232174425,
+    "ptbv": 15.667155466539796,
     "liquidez_corriente": 2.1287109375,
-    "capital_trabajo_usd": 6180087565.729402,
-    "deuda_lp_usd": 418137089.15040594,
+    "capital_trabajo_usd": 6177445046.430456,
+    "deuda_lp_usd": 417958299.5594927,
     "deuda_lp_sobre_ct": 0.06765876449212667,
     "patrimonio_negativo": false,
     "deuda_patrimonio": 0.051710330625786526,
     "deuda_neta_ebitda": -3.410191464310714,
-    "caja_neta_pct": 0.0803384682424418,
+    "caja_neta_pct": 0.07932030570762126,
     "patrimonio_activos": 0.610746226942426,
     "roe": 0.35811,
     "margen_neto": 0.15726,
-    "inst_pct": 0.70492995,
+    "inst_pct": 0.70494,
     "payout": 0.0,
     "inventario_brecha_pp": null,
     "edgar": {
@@ -1510,11 +1525,11 @@
      "largo_plazo": null
     },
     "crec_lynch": 29.659997999999998,
-    "per_eff": 36.51692651611916,
-    "peg": 1.2311843890252172,
-    "div_ajustado": 0.7469730285369315,
-    "per_3a": 125.03875795831839,
-    "per_normalizado": 518.0664859243412,
+    "per_eff": 37.02660808587925,
+    "peg": 1.2483685294206444,
+    "div_ajustado": 0.7375063313392376,
+    "per_3a": 126.64376663318312,
+    "per_normalizado": 524.7164336496892,
     "ciclo_ratio": 13.047259543793322,
     "ciclo_anios": 7,
     "alertas": []
@@ -1528,11 +1543,11 @@
    "sector": "Consumer Cyclical",
    "industria": "Internet Retail",
    "moneda": "USD",
-   "precio": 1488.75,
-   "fecha_precio": "2026-12-21",
-   "var_dia": 0.022043871532193338,
-   "ret_ytd": -0.26089482351723414,
-   "ret_1a": -0.25473440215208343,
+   "precio": 1517.3599853515625,
+   "fecha_precio": "2026-12-23",
+   "var_dia": 0.005606707403152944,
+   "ret_ytd": -0.24669110343499334,
+   "ret_1a": -0.23944521936489804,
    "max_52": 2295.0,
    "min_52": 1355.0,
    "senal": "VENDER",
@@ -1555,7 +1570,7 @@
      {
       "nombre": "Caja neta / capitalización",
       "estado": "no cumple",
-      "valor": "-11,9%",
+      "valor": "-11,7%",
       "umbral": "> 0%",
       "nota": "Lynch descuenta la caja neta del precio: PER efectivo = PER × (1 − caja neta/cap.)",
       "informativo": true
@@ -1573,7 +1588,7 @@
       "estado": "cumple",
       "valor": "0,97",
       "umbral": "≤ 1 compra · > 2 venta",
-      "nota": "PER 39,8 → efectivo 39,8 · crecimiento 41,1%",
+      "nota": "PER 40,0 → efectivo 40,0 · crecimiento 41,1%",
       "informativo": false
      }
     ],
@@ -1581,7 +1596,7 @@
    },
    "graham": {
     "senal": "VENDER",
-    "motivo": "PER 39,8 > PER justo de la fórmula (28,7, g=15,0%, AAA=5,9%) y no cumple los límites de precio",
+    "motivo": "PER 40,0 > PER justo de la fórmula (28,6, g=15,0%, AAA=5,9%) y no cumple los límites de precio",
     "defensivo": {
      "checks": [
       {
@@ -1635,7 +1650,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "no cumple",
-       "valor": "46,3",
+       "valor": "47,1",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -1643,7 +1658,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 9,20 · PER×P/VL 425,8",
+       "valor": "P/VL 9,38 · PER×P/VL 442,3",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -1697,7 +1712,7 @@
       {
        "nombre": "E6. Precio / valor contable tangible",
        "estado": "no cumple",
-       "valor": "9,41",
+       "valor": "9,60",
        "umbral": "≤ 1,2",
        "nota": "",
        "informativo": false
@@ -1707,19 +1722,19 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 1.3889778290436836,
-     "margen_seguridad": -0.3889778290436836,
-     "precio_sobre_numero_graham": 4.035651015683513,
-     "per_justo_formula": 28.663282571912013,
+     "precio_sobre_valor_intrinseco": 1.4014921393152302,
+     "margen_seguridad": -0.4014921393152302,
+     "precio_sobre_numero_graham": 4.0856493617759435,
+     "per_justo_formula": 28.566610455311974,
      "g_usado": 15,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 1488.75,
-    "market_cap_usd": 75474863920.47186,
+    "precio": 1517.3599853515625,
+    "market_cap_usd": 76925295897.3711,
     "sector": "Consumer Cyclical",
     "industria": "Internet Retail",
     "rend_div": 0.0,
@@ -1727,11 +1742,11 @@
     "tipo": "ACCION",
     "es_financiera": false,
     "ventas_usd": 38522998784.0,
-    "per": 39.812664,
+    "per": 40.03588,
     "ganancia_ttm_positiva": true,
-    "per_forward": 28.669933,
-    "pb": 9.20425169761852,
-    "ptbv": 9.414352491015574,
+    "per_forward": 28.830677,
+    "pb": 9.381133646020865,
+    "ptbv": 9.595272034098926,
     "liquidez_corriente": 1.1696768301963372,
     "capital_trabajo_usd": 6689000000.0,
     "deuda_lp_usd": 6216000000.0,
@@ -1739,11 +1754,11 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 1.97,
     "deuda_neta_ebitda": 2.279117012398754,
-    "caja_neta_pct": -0.11900650804040357,
+    "caja_neta_pct": -0.11676263178738007,
     "patrimonio_activos": 0.14322143431026654,
     "roe": 0.26217,
     "margen_neto": 0.049060002,
-    "inst_pct": 0.81315005,
+    "inst_pct": 0.81316,
     "payout": 0.0,
     "inventario_brecha_pp": null,
     "edgar": {
@@ -1824,11 +1839,11 @@
      "largo_plazo": null
     },
     "crec_lynch": 41.099998,
-    "per_eff": 39.812664,
-    "peg": 0.9686780033419953,
-    "div_ajustado": 1.0323347867402193,
-    "per_3a": 46.25630066627489,
-    "per_normalizado": 99.92887223651046,
+    "per_eff": 40.03588,
+    "peg": 0.9741090498349902,
+    "div_ajustado": 1.0265791085396399,
+    "per_3a": 47.14522731197411,
+    "per_normalizado": 101.84924710277105,
     "ciclo_ratio": 2.5023638164623003,
     "ciclo_anios": 7,
     "alertas": []
@@ -1842,11 +1857,11 @@
    "sector": "Technology",
    "industria": "Software - Infrastructure",
    "moneda": "USD",
-   "precio": 120.9800033569336,
-   "fecha_precio": "2026-12-21",
-   "var_dia": 0.004316821155679218,
-   "ret_ytd": -0.3709985132056234,
-   "ret_1a": -0.36136536779618067,
+   "precio": 117.81999969482422,
+   "fecha_precio": "2026-12-23",
+   "var_dia": -0.0020328465926862105,
+   "ret_ytd": -0.3874280631030409,
+   "ret_1a": -0.38877644331278516,
    "max_52": 246.37844848632812,
    "min_52": 94.80000305175781,
    "senal": "MANTENER",
@@ -1856,7 +1871,7 @@
     "categoria_nombre": "Crecimiento rápido",
     "categoria_motivo": "Crecimiento de ganancias estimado 18,8% ≥ 18%",
     "senal": "MANTENER",
-    "motivo": "PEG 1,07 entre 1 y 2",
+    "motivo": "PEG 1,10 entre 1 y 2",
     "checks": [
      {
       "nombre": "Deuda / patrimonio",
@@ -1869,7 +1884,7 @@
      {
       "nombre": "Caja neta / capitalización",
       "estado": "no cumple",
-      "valor": "-31,3%",
+      "valor": "-32,1%",
       "umbral": "> 0%",
       "nota": "Lynch descuenta la caja neta del precio: PER efectivo = PER × (1 − caja neta/cap.)",
       "informativo": true
@@ -1885,9 +1900,9 @@
      {
       "nombre": "PEG (PER efectivo / crecimiento)",
       "estado": "no cumple",
-      "valor": "1,07",
+      "valor": "1,10",
       "umbral": "≤ 1 compra · > 2 venta",
-      "nota": "PER 20,1 → efectivo 20,1 · crecimiento 18,8%",
+      "nota": "PER 20,6 → efectivo 20,6 · crecimiento 18,8%",
       "informativo": false
      }
     ],
@@ -1895,7 +1910,7 @@
    },
    "graham": {
     "senal": "MANTENER",
-    "motivo": "Margen de seguridad 29,7% según la fórmula; no cumple PER ≤ 15 / P/VL",
+    "motivo": "Margen de seguridad 27,9% según la fórmula; no cumple PER ≤ 15 / P/VL",
     "defensivo": {
      "checks": [
       {
@@ -1949,7 +1964,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "no cumple",
-       "valor": "28,5",
+       "valor": "27,7",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -1957,7 +1972,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 5,69 · PER×P/VL 162,0",
+       "valor": "P/VL 5,54 · PER×P/VL 153,7",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -2011,7 +2026,7 @@
       {
        "nombre": "E6. Precio / valor contable tangible",
        "estado": "no cumple",
-       "valor": "84,31",
+       "valor": "82,11",
        "umbral": "≤ 1,2",
        "nota": "",
        "informativo": false
@@ -2021,31 +2036,31 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 0.7028768233175915,
-     "margen_seguridad": 0.2971231766824085,
-     "precio_sobre_numero_graham": 2.25682297168704,
-     "per_justo_formula": 28.663282571912013,
+     "precio_sobre_valor_intrinseco": 0.7210481632821724,
+     "margen_seguridad": 0.27895183671782764,
+     "precio_sobre_numero_graham": 2.2519519818906026,
+     "per_justo_formula": 28.566610455311974,
      "g_usado": 15,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 120.9800033569336,
-    "market_cap_usd": 379810303495.74365,
+    "precio": 117.81999969482422,
+    "market_cap_usd": 369889639489.9169,
     "sector": "Technology",
     "industria": "Software - Infrastructure",
-    "rend_div": 1.653165766659219,
+    "rend_div": 1.6975046725346912,
     "racha_dividendos": 18,
     "tipo": "ACCION",
     "es_financiera": false,
     "ventas_usd": 77808001024.0,
-    "per": 20.146757,
+    "per": 20.597902,
     "ganancia_ttm_positiva": true,
-    "per_forward": 10.862664,
-    "pb": 5.688167248184024,
-    "ptbv": 84.30861342857794,
+    "per_forward": 10.840583,
+    "pb": 5.539592036930403,
+    "ptbv": 82.10646825525346,
     "liquidez_corriente": 1.1708128130656228,
     "capital_trabajo_usd": 8116000000.0,
     "deuda_lp_usd": 117712000000.0,
@@ -2053,11 +2068,11 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 2.335275265081172,
     "deuda_neta_ebitda": 2.99720100734956,
-    "caja_neta_pct": -0.3129298992314776,
+    "caja_neta_pct": -0.32132286852884384,
     "patrimonio_activos": 0.22018142907547675,
     "roe": 0.31636,
     "margen_neto": 0.22804001,
-    "inst_pct": 0.44169998,
+    "inst_pct": 0.44175,
     "payout": 0.3413,
     "inventario_brecha_pp": null,
     "edgar": {
@@ -2138,11 +2153,11 @@
      "largo_plazo": null
     },
     "crec_lynch": 18.796730374710293,
-    "per_eff": 20.146757,
-    "peg": 1.0718224179619067,
-    "div_ajustado": 1.0150465477580093,
-    "per_3a": 28.487909355382428,
-    "per_normalizado": 33.61238115338195,
+    "per_eff": 20.597902,
+    "peg": 1.0958236666368881,
+    "div_ajustado": 0.9949671110798072,
+    "per_3a": 27.743803747024792,
+    "per_normalizado": 32.73442408694807,
     "ciclo_ratio": 1.546676201370452,
     "ciclo_anios": 7,
     "alertas": [
@@ -2160,11 +2175,11 @@
    "sector": "Technology",
    "industria": "Semiconductors",
    "moneda": "USD",
-   "precio": 59.20000076293945,
-   "fecha_precio": "2026-12-21",
-   "var_dia": 0.006802747127023556,
-   "ret_ytd": 0.6043359976942275,
-   "ret_1a": 0.6078218700056424,
+   "precio": 58.0,
+   "fecha_precio": "2026-12-23",
+   "var_dia": 0.01986989782554205,
+   "ret_ytd": 0.5718156531598821,
+   "ret_1a": 0.5955984163601091,
    "max_52": 140.94000244140625,
    "min_52": 36.15999984741211,
    "senal": "VENDER",
@@ -2195,7 +2210,7 @@
      {
       "nombre": "Caja neta / capitalización",
       "estado": "cumple",
-      "valor": "1,2%",
+      "valor": "1,3%",
       "umbral": "> 0%",
       "nota": "Lynch descuenta la caja neta del precio: PER efectivo = PER × (1 − caja neta/cap.)",
       "informativo": true
@@ -2275,7 +2290,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 2,74 · PER×P/VL s/d",
+       "valor": "P/VL 2,68 · PER×P/VL s/d",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -2329,7 +2344,7 @@
       {
        "nombre": "E6. Precio / valor contable tangible",
        "estado": "no cumple",
-       "valor": "3,42",
+       "valor": "3,35",
        "umbral": "≤ 1,2",
        "nota": "",
        "informativo": false
@@ -2342,16 +2357,16 @@
      "precio_sobre_valor_intrinseco": null,
      "margen_seguridad": null,
      "precio_sobre_numero_graham": null,
-     "per_justo_formula": 28.663282571912013,
+     "per_justo_formula": 28.566610455311974,
      "g_usado": 15,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 59.20000076293945,
-    "market_cap_usd": 314647978122.3624,
+    "precio": 58.0,
+    "market_cap_usd": 308269973504.0,
     "sector": "Technology",
     "industria": "Semiconductors",
     "rend_div": 0.0,
@@ -2361,9 +2376,9 @@
     "ventas_usd": 59891998720.0,
     "per": null,
     "ganancia_ttm_positiva": false,
-    "per_forward": 31.699934,
-    "pb": 2.738117010306511,
-    "ptbv": 3.419900854544453,
+    "per_forward": 32.329807,
+    "pb": 2.682614594427137,
+    "ptbv": 3.350578484908429,
     "liquidez_corriente": 2.2080971226869184,
     "capital_trabajo_usd": 45178000000.0,
     "deuda_lp_usd": 46317000000.0,
@@ -2371,7 +2386,7 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 0.43627408322745703,
     "deuda_neta_ebitda": -0.20229944517771203,
-    "caja_neta_pct": 0.01230263745249499,
+    "caja_neta_pct": 0.012557174985288574,
     "patrimonio_activos": 0.5027430941401909,
     "roe": -0.0962,
     "margen_neto": -0.20089,
@@ -2462,7 +2477,7 @@
     "peg": null,
     "div_ajustado": null,
     "per_3a": null,
-    "per_normalizado": 41.95705966009214,
+    "per_normalizado": 41.10657804606153,
     "ciclo_ratio": -1.6044194685208115,
     "ciclo_anios": 7,
     "alertas": []
@@ -2476,13 +2491,13 @@
    "sector": "Technology",
    "industria": "Semiconductors",
    "moneda": "USD",
-   "precio": 800.0,
-   "fecha_precio": "2026-12-21",
-   "var_dia": -0.00789959343199742,
-   "ret_ytd": 1.8050354615317201,
-   "ret_1a": 2.0118397942595765,
+   "precio": 771.030029296875,
+   "fecha_precio": "2026-12-23",
+   "var_dia": -0.0037341762418566793,
+   "ret_ytd": 1.7034582176044695,
+   "ret_1a": 1.7940269906344941,
    "max_52": 1213.1824951171875,
-   "min_52": 275.9565734863281,
+   "min_52": 284.4669494628906,
    "senal": "VENDER",
    "motivo": "Lynch vender · Graham mantener",
    "lynch": {
@@ -2490,7 +2505,7 @@
     "categoria_nombre": "Cíclica",
     "categoria_motivo": "Industria cíclica (Semiconductors) con ganancias volátiles en el ciclo",
     "senal": "VENDER",
-    "motivo": "PER normalizado 59,9 > 22 y ganancias en zona de pico",
+    "motivo": "PER normalizado 57,7 > 22 y ganancias en zona de pico",
     "checks": [
      {
       "nombre": "Deuda / patrimonio",
@@ -2511,7 +2526,7 @@
      {
       "nombre": "Caja neta / capitalización",
       "estado": "cumple",
-      "valor": "4,2%",
+      "valor": "4,4%",
       "umbral": "> 0%",
       "nota": "Lynch descuenta la caja neta del precio: PER efectivo = PER × (1 − caja neta/cap.)",
       "informativo": true
@@ -2527,7 +2542,7 @@
      {
       "nombre": "PER normalizado (ganancia promedio 7 años)",
       "estado": "no cumple",
-      "valor": "59,9",
+      "valor": "57,7",
       "umbral": "≤ 12 compra · > 22 venta",
       "nota": "",
       "informativo": false
@@ -2545,7 +2560,7 @@
    },
    "graham": {
     "senal": "MANTENER",
-    "motivo": "Margen de seguridad 74,8% según la fórmula; no cumple PER ≤ 15 / P/VL",
+    "motivo": "Margen de seguridad 73,7% según la fórmula; no cumple PER ≤ 15 / P/VL",
     "defensivo": {
      "checks": [
       {
@@ -2599,7 +2614,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "no cumple",
-       "valor": "28,8",
+       "valor": "27,7",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -2607,7 +2622,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 6,54 · PER×P/VL 188,1",
+       "valor": "P/VL 6,30 · PER×P/VL 174,7",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -2661,7 +2676,7 @@
       {
        "nombre": "E6. Precio / valor contable tangible",
        "estado": "no cumple",
-       "valor": "6,59",
+       "valor": "6,35",
        "umbral": "≤ 1,2",
        "nota": "",
        "informativo": false
@@ -2671,31 +2686,31 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 0.25206366642228734,
-     "margen_seguridad": 0.7479363335777127,
-     "precio_sobre_numero_graham": 1.4241130490901242,
-     "per_justo_formula": 27.695431472081225,
-     "g_usado": 14.35,
-     "tasa_aaa": 5.91
+     "precio_sobre_valor_intrinseco": 0.26314323755617003,
+     "margen_seguridad": 0.73685676244383,
+     "precio_sobre_numero_graham": 1.4187730732815342,
+     "per_justo_formula": 27.320067453625636,
+     "g_usado": 14.16,
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 800.0,
-    "market_cap_usd": 904524041872.2987,
+    "precio": 771.030029296875,
+    "market_cap_usd": 871769080164.6628,
     "sector": "Technology",
     "industria": "Semiconductors",
-    "rend_div": 0.07062500000000001,
+    "rend_div": 0.0732785985670675,
     "racha_dividendos": 6,
     "tipo": "ACCION",
     "es_financiera": false,
     "ventas_usd": 183157997568.0,
-    "per": 6.981012,
+    "per": 7.189091,
     "ganancia_ttm_positiva": true,
-    "per_forward": 3.751165,
-    "pb": 6.5366173949059725,
-    "ptbv": 6.591395647187882,
+    "per_forward": 3.747574,
+    "pb": 6.299910969696504,
+    "ptbv": 6.352705571491699,
     "liquidez_corriente": 3.313805399898115,
     "capital_trabajo_usd": 63588000000.0,
     "deuda_lp_usd": 2792000000.0,
@@ -2703,11 +2718,11 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 0.03742646952550261,
     "deuda_neta_ebitda": -0.2454556590671055,
-    "caja_neta_pct": 0.04229296097073876,
+    "caja_neta_pct": 0.04388203352288459,
     "patrimonio_activos": 0.7064138691497182,
     "roe": 1.04476,
     "margen_neto": 0.69306,
-    "inst_pct": 0.79934996,
+    "inst_pct": 0.79943,
     "payout": 0.0050999997,
     "inventario_brecha_pp": -232.18601852957468,
     "inventario_crec": 24.141232794733703,
@@ -2783,18 +2798,18 @@
     "crec_10a_anios": 10,
     "eps_vs_5a": true,
     "crecimiento": {
-     "final": 14.35,
+     "final": 14.16,
      "historico": null,
      "historico_anios": null,
-     "estimado_1_2a": 14.35,
+     "estimado_1_2a": 14.16,
      "largo_plazo": null
     },
-    "crec_lynch": 14.35,
-    "per_eff": 6.685764331947741,
-    "peg": 0.4659069220869506,
-    "div_ajustado": 2.065692624507736,
-    "per_3a": 28.780223210411897,
-    "per_normalizado": 59.90905583515717,
+    "crec_lynch": 14.16,
+    "per_eff": 6.873619067738932,
+    "peg": 0.48542507540529184,
+    "div_ajustado": 1.9798439884217722,
+    "per_3a": 27.738023041533086,
+    "per_normalizado": 57.73960677799409,
     "ciclo_ratio": 8.407576764817197,
     "ciclo_anios": 7,
     "alertas": []
@@ -2808,11 +2823,11 @@
    "sector": "Financial Services",
    "industria": "Banks - Diversified",
    "moneda": "USD",
-   "precio": 305.92999267578125,
-   "fecha_precio": "2026-12-21",
-   "var_dia": 0.005587817204297796,
-   "ret_ytd": -0.032269542776064974,
-   "ret_1a": -0.016985215035838608,
+   "precio": 308.989990234375,
+   "fecha_precio": "2026-12-23",
+   "var_dia": 0.0048454966971545055,
+   "ret_ytd": -0.02259003142583149,
+   "ret_1a": -0.03371569303546984,
    "max_52": 363.3671875,
    "min_52": 278.7472229003906,
    "senal": "COMPRAR",
@@ -2835,7 +2850,7 @@
      {
       "nombre": "Caja neta / capitalización",
       "estado": "no cumple",
-      "valor": "-25,3%",
+      "valor": "-25,0%",
       "umbral": "> 0%",
       "nota": "Lynch descuenta la caja neta del precio: PER efectivo = PER × (1 − caja neta/cap.)",
       "informativo": true
@@ -2923,7 +2938,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "cumple",
-       "valor": "14,8",
+       "valor": "14,9",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -2931,7 +2946,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 2,18 · PER×P/VL 32,2",
+       "valor": "P/VL 2,20 · PER×P/VL 32,9",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -2985,7 +3000,7 @@
       {
        "nombre": "E6. Precio / valor contable tangible",
        "estado": "no cumple",
-       "valor": "2,64",
+       "valor": "2,67",
        "umbral": "≤ 1,2",
        "nota": "",
        "informativo": false
@@ -2995,31 +3010,31 @@
      "aplicables": 4
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 0.5179753044871368,
-     "margen_seguridad": 0.4820246955128632,
-     "precio_sobre_numero_graham": 1.1183690412090792,
-     "per_justo_formula": 24.90174702975693,
+     "precio_sobre_valor_intrinseco": 0.5196309532447134,
+     "margen_seguridad": 0.4803690467552866,
+     "precio_sobre_numero_graham": 1.1238431142974339,
+     "per_justo_formula": 24.81776137367006,
      "g_usado": 12.4737869256663,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 305.92999267578125,
-    "market_cap_usd": 812430598352.9366,
+    "precio": 308.989990234375,
+    "market_cap_usd": 820556765874.3131,
     "sector": "Financial Services",
     "industria": "Banks - Diversified",
-    "rend_div": 2.0102638339607495,
+    "rend_div": 1.9903557378461043,
     "racha_dividendos": 43,
     "tipo": "ACCION",
     "es_financiera": true,
     "ventas_usd": 190732992512.0,
-    "per": 12.89849,
+    "per": 12.896077,
     "ganancia_ttm_positiva": true,
-    "per_forward": 12.011062,
-    "pb": 2.1817948866522814,
-    "ptbv": 2.6420679105325453,
+    "per_forward": 12.069262,
+    "pb": 2.2036178347073676,
+    "ptbv": 2.6684946434588617,
     "liquidez_corriente": null,
     "capital_trabajo_usd": null,
     "deuda_lp_usd": 460160000000.0,
@@ -3027,7 +3042,7 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 1.4273487517724401,
     "deuda_neta_ebitda": null,
-    "caja_neta_pct": -0.25260988497486986,
+    "caja_neta_pct": -0.25010822960106494,
     "patrimonio_activos": 0.07313457899321325,
     "roe": 0.18013,
     "margen_neto": 0.34592,
@@ -3112,11 +3127,11 @@
      "largo_plazo": null
     },
     "crec_lynch": 12.4737869256663,
-    "per_eff": 12.89849,
-    "peg": 1.0340476454235261,
-    "div_ajustado": 1.122926075814072,
-    "per_3a": 14.76511195218306,
-    "per_normalizado": 17.960334472799197,
+    "per_eff": 12.896077,
+    "peg": 1.0338541997590796,
+    "div_ajustado": 1.1215924550940883,
+    "per_3a": 14.912796903289733,
+    "per_normalizado": 18.139978970386814,
     "ciclo_ratio": 1.4264929174622525,
     "ciclo_anios": 7,
     "alertas": []
@@ -3130,13 +3145,13 @@
    "sector": "Technology",
    "industria": "Semiconductor Equipment & Materials",
    "moneda": "USD",
-   "precio": 1408.56005859375,
-   "fecha_precio": "2026-12-21",
-   "var_dia": -0.018035034228584768,
-   "ret_ytd": 0.3246534801226051,
-   "ret_1a": 0.3420142069055512,
+   "precio": 1365.010009765625,
+   "fecha_precio": "2026-12-23",
+   "var_dia": 0.011118525752314756,
+   "ret_ytd": 0.2836976661424193,
+   "ret_1a": 0.2933935520257185,
    "max_52": 1984.252685546875,
-   "min_52": 1050.540771484375,
+   "min_52": 1059.02880859375,
    "senal": "VENDER",
    "motivo": "Lynch mantener · Graham vender",
    "lynch": {
@@ -3144,7 +3159,7 @@
     "categoria_nombre": "Crecimiento rápido",
     "categoria_motivo": "Crecimiento de ganancias estimado 30,7% ≥ 18%",
     "senal": "MANTENER",
-    "motivo": "PEG 1,20 entre 1 y 2",
+    "motivo": "PEG 1,16 entre 1 y 2",
     "checks": [
      {
       "nombre": "Deuda / patrimonio",
@@ -3165,7 +3180,7 @@
      {
       "nombre": "Caja neta / capitalización",
       "estado": "cumple",
-      "valor": "2,1%",
+      "valor": "2,2%",
       "umbral": "> 0%",
       "nota": "Lynch descuenta la caja neta del precio: PER efectivo = PER × (1 − caja neta/cap.)",
       "informativo": true
@@ -3181,9 +3196,9 @@
      {
       "nombre": "PEG (PER efectivo / crecimiento)",
       "estado": "no cumple",
-      "valor": "1,20",
+      "valor": "1,16",
       "umbral": "≤ 1 compra · > 2 venta",
-      "nota": "PER 37,7 → efectivo 36,9 · crecimiento 30,7%",
+      "nota": "PER 36,5 → efectivo 35,7 · crecimiento 30,7%",
       "informativo": false
      }
     ],
@@ -3191,13 +3206,13 @@
    },
    "graham": {
     "senal": "VENDER",
-    "motivo": "PER 37,7 > PER justo de la fórmula (28,7, g=15,0%, AAA=5,9%) y no cumple los límites de precio",
+    "motivo": "PER 36,5 > PER justo de la fórmula (28,6, g=15,0%, AAA=5,9%) y no cumple los límites de precio",
     "defensivo": {
      "checks": [
       {
        "nombre": "1. Tamaño: ventas anuales",
        "estado": "cumple",
-       "valor": "USD 42.213 M",
+       "valor": "USD 42.195 M",
        "umbral": "≥ USD 2.000 M",
        "nota": "",
        "informativo": false
@@ -3245,7 +3260,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "no cumple",
-       "valor": "60,9",
+       "valor": "59,0",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -3253,7 +3268,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 23,01 · PER×P/VL 1.400,5",
+       "valor": "P/VL 22,31 · PER×P/VL 1.316,4",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -3307,7 +3322,7 @@
       {
        "nombre": "E6. Precio / valor contable tangible",
        "estado": "no cumple",
-       "valor": "30,05",
+       "valor": "29,13",
        "umbral": "≤ 1,2",
        "nota": "",
        "informativo": false
@@ -3317,39 +3332,39 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 1.314416447793823,
-     "margen_seguridad": -0.31441644779382294,
-     "precio_sobre_numero_graham": 6.2069695591625145,
-     "per_justo_formula": 28.663282571912013,
+     "precio_sobre_valor_intrinseco": 1.2786344642402174,
+     "margen_seguridad": -0.2786344642402174,
+     "precio_sobre_numero_graham": 6.017634753394261,
+     "per_justo_formula": 28.566610455311974,
      "g_usado": 15,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "EUR",
-    "precio": 1408.56005859375,
-    "market_cap_usd": 542884014329.49335,
+    "precio": 1365.010009765625,
+    "market_cap_usd": 526099058355.84503,
     "sector": "Technology",
     "industria": "Semiconductor Equipment & Materials",
-    "rend_div": 0.6598227703033662,
+    "rend_div": 0.6808741279190912,
     "racha_dividendos": 20,
     "tipo": "ACCION",
     "es_financiera": false,
-    "ventas_usd": 42213131599.69433,
-    "per": 37.67549006028318,
+    "ventas_usd": 42195081853.030594,
+    "per": 36.52625265468682,
     "ganancia_ttm_positiva": true,
     "per_forward": null,
-    "pb": 23.008210339170617,
-    "ptbv": 30.051314885775398,
+    "pb": 22.30637750526998,
+    "ptbv": 29.134642133839648,
     "liquidez_corriente": 1.4867271916897886,
-    "capital_trabajo_usd": 12962891406.254631,
-    "deuda_lp_usd": 2099240680.3126519,
+    "capital_trabajo_usd": 12957348654.578892,
+    "deuda_lp_usd": 2098343074.2590387,
     "deuda_lp_sobre_ct": 0.16194231784582894,
     "patrimonio_negativo": false,
     "deuda_patrimonio": 0.08896885863333318,
     "deuda_neta_ebitda": -0.6657252253989714,
-    "caja_neta_pct": 0.021219505404920617,
+    "caja_neta_pct": 0.021887141627287377,
     "patrimonio_activos": 0.374083606301669,
     "roe": 0.65636003,
     "margen_neto": 0.34135,
@@ -3436,12 +3451,12 @@
      "largo_plazo": null
     },
     "crec_lynch": 30.70172335639444,
-    "per_eff": 36.876034795315974,
-    "peg": 1.201106347264235,
-    "div_ajustado": 0.8324124271911881,
-    "per_3a": 60.86940672690966,
-    "per_normalizado": 83.27332635123958,
-    "ciclo_ratio": 2.210278518421312,
+    "per_eff": 35.726797389719614,
+    "peg": 1.1636740053642158,
+    "div_ajustado": 0.8591792259939567,
+    "per_3a": 59.012671779199806,
+    "per_normalizado": 80.73319160108367,
+    "ciclo_ratio": 2.2102785184213114,
     "ciclo_anios": 7,
     "alertas": []
    },
@@ -3454,11 +3469,11 @@
    "sector": "Consumer Cyclical",
    "industria": "Auto Manufacturers",
    "moneda": "USD",
-   "precio": 404.4700012207031,
-   "fecha_precio": "2026-12-21",
-   "var_dia": 0.02167265213770264,
-   "ret_ytd": 0.10709499675773704,
-   "ret_1a": 0.08154595851376545,
+   "precio": 409.67999267578125,
+   "fecha_precio": "2026-12-22",
+   "var_dia": 0.012881033054007007,
+   "ret_ytd": 0.12135552400489935,
+   "ret_1a": 0.10435212530540716,
    "max_52": 436.5400085449219,
    "min_52": 311.0402526855469,
    "senal": "VENDER",
@@ -3468,7 +3483,7 @@
     "categoria_nombre": "Estable (stalwart)",
     "categoria_motivo": "Crecimiento de ganancias estimado 16,4% entre 7% y 18%",
     "senal": "VENDER",
-    "motivo": "PEG 2,40 y (crec.+div.)/PER 0,44: paga demasiado por un crecimiento de 16,4%",
+    "motivo": "PEG 2,43 y (crec.+div.)/PER 0,44: paga demasiado por un crecimiento de 16,4%",
     "checks": [
      {
       "nombre": "Deuda / patrimonio",
@@ -3505,9 +3520,9 @@
      {
       "nombre": "PEG (PER efectivo / crecimiento)",
       "estado": "no cumple",
-      "valor": "2,40",
+      "valor": "2,43",
       "umbral": "≤ 1 compra · > 2 venta",
-      "nota": "PER 39,3 → efectivo 39,3 · crecimiento 16,4%",
+      "nota": "PER 39,8 → efectivo 39,8 · crecimiento 16,4%",
       "informativo": false
      },
      {
@@ -3515,7 +3530,7 @@
       "estado": "no cumple",
       "valor": "0,44",
       "umbral": "≥ 2 compra · < 1 venta",
-      "nota": "Rend. dividendo 1,1%",
+      "nota": "Rend. dividendo 1,0%",
       "informativo": false
      }
     ],
@@ -3523,13 +3538,13 @@
    },
    "graham": {
     "senal": "VENDER",
-    "motivo": "PER 39,3 > PER justo de la fórmula (28,7, g=15,0%, AAA=5,9%) y no cumple los límites de precio",
+    "motivo": "PER 39,8 > PER justo de la fórmula (28,6, g=15,0%, AAA=5,9%) y no cumple los límites de precio",
     "defensivo": {
      "checks": [
       {
        "nombre": "1. Tamaño: ventas anuales",
        "estado": "cumple",
-       "valor": "USD 8.003 M",
+       "valor": "USD 7.999 M",
        "umbral": "≥ USD 2.000 M",
        "nota": "",
        "informativo": false
@@ -3577,7 +3592,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "no cumple",
-       "valor": "45,4",
+       "valor": "46,0",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -3585,7 +3600,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 16,92 · PER×P/VL 768,7",
+       "valor": "P/VL 17,15 · PER×P/VL 789,3",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -3623,7 +3638,7 @@
       {
        "nombre": "E4. Paga dividendo actualmente",
        "estado": "cumple",
-       "valor": "1,1%",
+       "valor": "1,0%",
        "umbral": "> 0",
        "nota": "",
        "informativo": false
@@ -3639,7 +3654,7 @@
       {
        "nombre": "E6. Precio / valor contable tangible",
        "estado": "no cumple",
-       "valor": "47,15",
+       "valor": "47,77",
        "umbral": "≤ 1,2",
        "nota": "",
        "informativo": false
@@ -3649,43 +3664,43 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 1.3705939046992797,
-     "margen_seguridad": -0.37059390469927966,
-     "precio_sobre_numero_graham": 5.435730599686891,
-     "per_justo_formula": 28.663282571912013,
+     "precio_sobre_valor_intrinseco": 1.3935423586894609,
+     "margen_seguridad": -0.39354235868946086,
+     "precio_sobre_numero_graham": 5.508103473591664,
+     "per_justo_formula": 28.566610455311974,
      "g_usado": 15,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "EUR",
-    "precio": 404.4700012207031,
-    "market_cap_usd": 70778198341.98886,
+    "precio": 409.67999267578125,
+    "market_cap_usd": 71689892832.83382,
     "sector": "Consumer Cyclical",
     "industria": "Auto Manufacturers",
-    "rend_div": 1.0517467271148155,
+    "rend_div": 1.0383714303975284,
     "racha_dividendos": 11,
     "tipo": "ACCION",
     "es_financiera": false,
-    "ventas_usd": 8002741619.209729,
-    "per": 39.2857203817357,
+    "ventas_usd": 7999319758.443466,
+    "per": 39.80878171365846,
     "ganancia_ttm_positiva": true,
     "per_forward": null,
-    "pb": 16.922465834111474,
-    "ptbv": 47.14614025504042,
+    "pb": 17.14777639053245,
+    "ptbv": 47.77385746824656,
     "liquidez_corriente": 1.8922930543671457,
-    "capital_trabajo_usd": 2728881347.675078,
-    "deuda_lp_usd": 2193490491.2540655,
+    "capital_trabajo_usd": 2727714516.0486536,
+    "deuda_lp_usd": 2192552585.2950406,
     "deuda_lp_sobre_ct": 0.8038057400783846,
     "patrimonio_negativo": false,
     "deuda_patrimonio": 0.798188468328878,
     "deuda_neta_ebitda": 0.5454516710297009,
-    "caja_neta_pct": -0.020912342469760023,
+    "caja_neta_pct": -0.02063756797943432,
     "patrimonio_activos": 0.37508095391402646,
     "roe": 0.43835998,
     "margen_neto": 0.22513,
-    "inst_pct": 0.44973,
+    "inst_pct": 0.44971,
     "payout": 0.3793,
     "inventario_brecha_pp": -4.66332946254695,
     "inventario_crec": 2.362630192778137,
@@ -3764,12 +3779,12 @@
      "largo_plazo": null
     },
     "crec_lynch": 16.40202564930716,
-    "per_eff": 39.2857203817357,
-    "peg": 2.3951749144713217,
-    "div_ajustado": 0.4442777733696948,
-    "per_3a": 45.426943592242715,
-    "per_normalizado": 62.28846231171546,
-    "ciclo_ratio": 1.5855242491791994,
+    "per_eff": 39.80878171365846,
+    "peg": 2.4270649592198406,
+    "div_ajustado": 0.43810426566560456,
+    "per_3a": 46.03177092873177,
+    "per_normalizado": 63.117788737286965,
+    "ciclo_ratio": 1.5855242491791992,
     "ciclo_anios": 7,
     "alertas": []
    },
@@ -3782,12 +3797,12 @@
    "sector": "Financial Services",
    "industria": "Financial Data & Stock Exchanges",
    "moneda": "USD",
-   "precio": 479.1400146484375,
-   "fecha_precio": "2026-12-21",
-   "var_dia": 0.016699611301871586,
-   "ret_ytd": -0.05374618443368884,
-   "ret_1a": -0.039131361031773726,
-   "max_52": 534.861572265625,
+   "precio": 481.989990234375,
+   "fecha_precio": "2026-12-23",
+   "var_dia": 0.0004150806075391422,
+   "ret_ytd": -0.048117766455610056,
+   "ret_1a": -0.05650278885142834,
+   "max_52": 534.8615112304688,
    "min_52": 408.60247802734375,
    "senal": "VENDER",
    "motivo": "Lynch y Graham coinciden: vender",
@@ -3897,7 +3912,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "no cumple",
-       "valor": "40,5",
+       "valor": "40,7",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -3905,7 +3920,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 25,28 · PER×P/VL 1.023,1",
+       "valor": "P/VL 25,43 · PER×P/VL 1.035,3",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -3969,30 +3984,30 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 1.535983344975303,
-     "margen_seguridad": -0.5359833449753031,
-     "precio_sobre_numero_graham": 5.909638894190977,
-     "per_justo_formula": 20.23669534027388,
+     "precio_sobre_valor_intrinseco": 1.5418209208081375,
+     "margen_seguridad": -0.5418209208081375,
+     "precio_sobre_numero_graham": 5.928418151573756,
+     "per_justo_formula": 20.168443416697915,
      "g_usado": 9.340780620570298,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 479.1400146484375,
-    "market_cap_usd": 82615275326.66722,
+    "precio": 481.989990234375,
+    "market_cap_usd": 83106675052.1712,
     "sector": "Financial Services",
     "industria": "Financial Data & Stock Exchanges",
-    "rend_div": 0.8598739145222497,
+    "rend_div": 0.854789535773676,
     "racha_dividendos": 27,
     "tipo": "ACCION",
     "es_financiera": false,
     "ventas_usd": 8176000000.0,
-    "per": 31.083227,
+    "per": 31.096128,
     "ganancia_ttm_positiva": true,
-    "per_forward": 25.913513,
-    "pb": 25.280072009384096,
+    "per_forward": 25.92427,
+    "pb": 25.430439122451407,
     "ptbv": null,
     "liquidez_corriente": 1.287020109689214,
     "capital_trabajo_usd": 942000000.0,
@@ -4001,11 +4016,11 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 2.292533659730722,
     "deuda_neta_ebitda": 1.4499876741909634,
-    "caja_neta_pct": -0.07106433981834001,
+    "caja_neta_pct": -0.07064414496566503,
     "patrimonio_activos": 0.22036412677006068,
     "roe": 0.76741,
     "margen_neto": 0.35262,
-    "inst_pct": 0.78813004,
+    "inst_pct": 0.78810996,
     "payout": 0.2459,
     "inventario_brecha_pp": null,
     "edgar": {
@@ -4086,11 +4101,11 @@
      "largo_plazo": null
     },
     "crec_lynch": 9.340780620570298,
-    "per_eff": 31.083227,
-    "peg": 3.3276905071026306,
-    "div_ajustado": 0.3281723141259609,
-    "per_3a": 40.47123219791013,
-    "per_normalizado": 44.78833079977312,
+    "per_eff": 31.096128,
+    "peg": 3.329071655052042,
+    "div_ajustado": 0.3278726584976745,
+    "per_3a": 40.71195707977035,
+    "per_normalizado": 45.05473399668513,
     "ciclo_ratio": 1.5629647187112763,
     "ciclo_anios": 7,
     "alertas": []
@@ -4104,12 +4119,12 @@
    "sector": "Consumer Cyclical",
    "industria": "Restaurants",
    "moneda": "USD",
-   "precio": 281.5400085449219,
-   "fecha_precio": "2026-12-21",
-   "var_dia": -0.003750875922506114,
-   "ret_ytd": -0.05420731772954468,
-   "ret_1a": -0.08478151528108324,
-   "max_52": 332.1842346191406,
+   "precio": 284.8399963378906,
+   "fecha_precio": "2026-12-23",
+   "var_dia": 0.003275660116887069,
+   "ret_ytd": -0.04312148903222235,
+   "ret_1a": -0.059159819421011006,
+   "max_52": 332.1842041015625,
    "min_52": 229.27955627441406,
    "senal": "VENDER",
    "motivo": "Lynch y Graham coinciden: vender",
@@ -4118,7 +4133,7 @@
     "categoria_nombre": "Estable (stalwart)",
     "categoria_motivo": "Crecimiento de ganancias estimado 9,4% entre 7% y 18%",
     "senal": "VENDER",
-    "motivo": "PEG 2,38 y (crec.+div.)/PER 0,54: paga demasiado por un crecimiento de 9,4%",
+    "motivo": "PEG 2,37 y (crec.+div.)/PER 0,54: paga demasiado por un crecimiento de 9,4%",
     "checks": [
      {
       "nombre": "Deuda neta / EBITDA (patrimonio negativo)",
@@ -4131,7 +4146,7 @@
      {
       "nombre": "Caja neta / capitalización",
       "estado": "no cumple",
-      "valor": "-26,8%",
+      "valor": "-26,5%",
       "umbral": "> 0%",
       "nota": "Lynch descuenta la caja neta del precio: PER efectivo = PER × (1 − caja neta/cap.)",
       "informativo": true
@@ -4147,9 +4162,9 @@
      {
       "nombre": "PEG (PER efectivo / crecimiento)",
       "estado": "no cumple",
-      "valor": "2,38",
+      "valor": "2,37",
       "umbral": "≤ 1 compra · > 2 venta",
-      "nota": "PER 22,5 → efectivo 22,5 · crecimiento 9,4%",
+      "nota": "PER 22,3 → efectivo 22,3 · crecimiento 9,4%",
       "informativo": false
      },
      {
@@ -4157,7 +4172,7 @@
       "estado": "no cumple",
       "valor": "0,54",
       "umbral": "≥ 2 compra · < 1 venta",
-      "nota": "Rend. dividendo 2,7%",
+      "nota": "Rend. dividendo 2,6%",
       "informativo": false
      }
     ],
@@ -4165,7 +4180,7 @@
    },
    "graham": {
     "senal": "VENDER",
-    "motivo": "PER 22,5 > PER justo de la fórmula (20,4, g=9,4%, AAA=5,9%) y no cumple los límites de precio",
+    "motivo": "PER 22,3 > PER justo de la fórmula (20,3, g=9,4%, AAA=5,9%) y no cumple los límites de precio",
     "defensivo": {
      "checks": [
       {
@@ -4219,7 +4234,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "no cumple",
-       "valor": "23,6",
+       "valor": "23,9",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -4265,7 +4280,7 @@
       {
        "nombre": "E4. Paga dividendo actualmente",
        "estado": "cumple",
-       "valor": "2,7%",
+       "valor": "2,6%",
        "umbral": "> 0",
        "nota": "",
        "informativo": false
@@ -4291,29 +4306,29 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 1.1020680932438083,
-     "margen_seguridad": -0.10206809324380828,
+     "precio_sobre_valor_intrinseco": 1.0998483771428111,
+     "margen_seguridad": -0.09984837714281114,
      "precio_sobre_numero_graham": null,
-     "per_justo_formula": 20.380984748308965,
+     "per_justo_formula": 20.312246182547383,
      "g_usado": 9.43768407528477,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 281.5400085449219,
-    "market_cap_usd": 198706647191.1081,
+    "precio": 284.8399963378906,
+    "market_cap_usd": 201035724263.33908,
     "sector": "Consumer Cyclical",
     "industria": "Restaurants",
-    "rend_div": 2.667471681489887,
+    "rend_div": 2.6365679316647945,
     "racha_dividendos": 51,
     "tipo": "ACCION",
     "es_financiera": false,
     "ventas_usd": 27782000640.0,
-    "per": 22.461233,
+    "per": 22.340391,
     "ganancia_ttm_positiva": true,
-    "per_forward": 20.839266,
+    "per_forward": 20.907528,
     "pb": null,
     "ptbv": null,
     "liquidez_corriente": 1.23380355276907,
@@ -4323,11 +4338,11 @@
     "patrimonio_negativo": true,
     "deuda_patrimonio": null,
     "deuda_neta_ebitda": 3.5384410525836727,
-    "caja_neta_pct": -0.2684459767905892,
+    "caja_neta_pct": -0.26533592571898656,
     "patrimonio_activos": -0.0056547471849910155,
     "roe": null,
     "margen_neto": 0.32377,
-    "inst_pct": 0.76061994,
+    "inst_pct": 0.76065004,
     "payout": 0.5886,
     "inventario_brecha_pp": null,
     "edgar": {
@@ -4408,11 +4423,11 @@
      "largo_plazo": null
     },
     "crec_lynch": 9.43768407528477,
-    "per_eff": 22.461233,
-    "peg": 2.3799517785111135,
-    "div_ajustado": 0.5389354964072834,
-    "per_3a": 23.60403649072755,
-    "per_normalizado": 27.968224991761154,
+    "per_eff": 22.340391,
+    "peg": 2.3671475779216427,
+    "div_ajustado": 0.5404673538144236,
+    "per_3a": 23.8807037335188,
+    "per_normalizado": 28.296045688754038,
     "ciclo_ratio": 1.2660582638122295,
     "ciclo_anios": 7,
     "alertas": []
@@ -4426,11 +4441,11 @@
    "sector": "Consumer Cyclical",
    "industria": "Internet Retail",
    "moneda": "USD",
-   "precio": 84.72000122070312,
-   "fecha_precio": "2026-12-21",
-   "var_dia": 0.012912504052317697,
-   "ret_ytd": -0.41671395881391504,
-   "ret_1a": -0.4292137737678957,
+   "precio": 84.6500015258789,
+   "fecha_precio": "2026-12-22",
+   "var_dia": -0.0008262475662844659,
+   "ret_ytd": -0.4171958974858927,
+   "ret_1a": -0.4341055883121592,
    "max_52": 175.5675811767578,
    "min_52": 81.08000183105469,
    "senal": "COMPRAR",
@@ -4453,7 +4468,7 @@
      {
       "nombre": "Caja neta / capitalización",
       "estado": "cumple",
-      "valor": "11,3%",
+      "valor": "11,4%",
       "umbral": "> 0%",
       "nota": "Lynch descuenta la caja neta del precio: PER efectivo = PER × (1 − caja neta/cap.)",
       "informativo": true
@@ -4485,7 +4500,7 @@
       {
        "nombre": "1. Tamaño: ventas anuales",
        "estado": "cumple",
-       "valor": "USD 159.412 M",
+       "valor": "USD 159.771 M",
        "umbral": "≥ USD 2.000 M",
        "nota": "",
        "informativo": false
@@ -4541,7 +4556,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "cumple",
-       "valor": "P/VL 1,20 · PER×P/VL 16,3",
+       "valor": "P/VL 1,20 · PER×P/VL 16,2",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -4605,39 +4620,39 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 0.42209155771325385,
-     "margen_seguridad": 0.5779084422867462,
-     "precio_sobre_numero_graham": 0.8044133577206481,
-     "per_justo_formula": 28.663282571912013,
+     "precio_sobre_valor_intrinseco": 0.42221685832549516,
+     "margen_seguridad": 0.5777831416745048,
+     "precio_sobre_numero_graham": 0.8019383177802637,
+     "per_justo_formula": 28.566610455311974,
      "g_usado": 15,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "CNY",
-    "precio": 84.72000122070312,
-    "market_cap_usd": 210912158736.5623,
+    "precio": 84.6500015258789,
+    "market_cap_usd": 210737881982.1649,
     "sector": "Consumer Cyclical",
     "industria": "Internet Retail",
-    "rend_div": 1.2393767526804642,
+    "rend_div": 1.2404016315097144,
     "racha_dividendos": 4,
     "tipo": "ACCION",
     "es_financiera": false,
-    "ventas_usd": 159411549570.42166,
-    "per": 12.098529589953502,
+    "ventas_usd": 159771416628.61868,
+    "per": 12.061304519450065,
     "ganancia_ttm_positiva": true,
     "per_forward": null,
-    "pb": 1.2033957530571797,
-    "ptbv": 1.5424690011327227,
+    "pb": 1.199693113706007,
+    "ptbv": 1.5377230923931835,
     "liquidez_corriente": 1.5022620695733282,
-    "capital_trabajo_usd": 40803848471.90548,
-    "deuda_lp_usd": 36390065653.16484,
+    "capital_trabajo_usd": 40895962004.15751,
+    "deuda_lp_usd": 36472215195.71361,
     "deuda_lp_sobre_ct": 0.8918292517976669,
     "patrimonio_negativo": false,
     "deuda_patrimonio": 0.22741752775174875,
     "deuda_neta_ebitda": -1.2470350040915317,
-    "caja_neta_pct": 0.11318039640273264,
+    "caja_neta_pct": 0.11352970755965638,
     "patrimonio_activos": 0.5498007800344862,
     "roe": 0.096999995,
     "margen_neto": 0.109589994,
@@ -4722,11 +4737,11 @@
      "largo_plazo": null
     },
     "crec_lynch": 19.11617551820558,
-    "per_eff": 10.729213215072374,
-    "peg": 0.561263585640038,
-    "div_ajustado": 1.6824815048424637,
-    "per_3a": 13.521613382091877,
-    "per_normalizado": 13.218892985480435,
+    "per_eff": 10.691988144568937,
+    "peg": 0.5593162782161243,
+    "div_ajustado": 1.6877591571366324,
+    "per_3a": 13.48000973036493,
+    "per_normalizado": 13.178220751742998,
     "ciclo_ratio": 1.0926032694466667,
     "ciclo_anios": 7,
     "alertas": [
@@ -4744,11 +4759,11 @@
    "sector": "Financial Services",
    "industria": "Insurance - Diversified",
    "moneda": "USD",
-   "precio": 577.739990234375,
-   "fecha_precio": "2026-12-21",
-   "var_dia": 0.0027249030161009546,
-   "ret_ytd": 0.1493882368440944,
-   "ret_1a": 0.16826075599149615,
+   "precio": 585.4199829101562,
+   "fecha_precio": "2026-12-23",
+   "var_dia": 0.002139788137988319,
+   "ret_ytd": 0.16466724364611762,
+   "ret_1a": 0.1696469031344492,
    "max_52": 592.9400024414062,
    "min_52": 465.3999938964844,
    "senal": "VENDER",
@@ -4758,7 +4773,7 @@
     "categoria_nombre": "Crecimiento lento",
     "categoria_motivo": "Crecimiento de ganancias estimado 0,4% < 7%",
     "senal": "VENDER",
-    "motivo": "PEG 32,66 y (crec.+div.)/PER 0,02: paga demasiado por un crecimiento de 0,4%",
+    "motivo": "PEG 32,47 y (crec.+div.)/PER 0,02: paga demasiado por un crecimiento de 0,4%",
     "checks": [
      {
       "nombre": "Solidez (bancos): patrimonio / activos",
@@ -4771,7 +4786,7 @@
      {
       "nombre": "Caja neta / capitalización",
       "estado": "cumple",
-      "valor": "20,1%",
+      "valor": "19,8%",
       "umbral": "> 0%",
       "nota": "Lynch descuenta la caja neta del precio: PER efectivo = PER × (1 − caja neta/cap.)",
       "informativo": true
@@ -4787,9 +4802,9 @@
      {
       "nombre": "PEG (PER efectivo / crecimiento)",
       "estado": "no cumple",
-      "valor": "32,66",
+      "valor": "32,47",
       "umbral": "≤ 1 compra · > 2 venta",
-      "nota": "PER 16,3 → efectivo 13,1 · crecimiento 0,4%",
+      "nota": "PER 16,2 → efectivo 13,0 · crecimiento 0,4%",
       "informativo": false
      },
      {
@@ -4805,7 +4820,7 @@
    },
    "graham": {
     "senal": "MANTENER",
-    "motivo": "Margen de seguridad -136,1% según la fórmula; precio dentro de límites pero falla en calidad",
+    "motivo": "Margen de seguridad -134,8% según la fórmula; precio dentro de límites pero falla en calidad",
     "defensivo": {
      "checks": [
       {
@@ -4859,7 +4874,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "cumple",
-       "valor": "14,6",
+       "valor": "14,8",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -4867,7 +4882,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 1,61 · PER×P/VL 23,5",
+       "valor": "P/VL 1,63 · PER×P/VL 24,2",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -4921,7 +4936,7 @@
       {
        "nombre": "E6. Precio / valor contable tangible",
        "estado": "no cumple",
-       "valor": "1,91",
+       "valor": "1,93",
        "umbral": "≤ 1,2",
        "nota": "",
        "informativo": false
@@ -4931,19 +4946,19 @@
      "aplicables": 4
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 2.3613376114369493,
-     "margen_seguridad": -1.3613376114369493,
-     "precio_sobre_numero_graham": 1.0823334817997352,
-     "per_justo_formula": 6.923857868020306,
+     "precio_sobre_valor_intrinseco": 2.3481110268817202,
+     "margen_seguridad": -1.3481110268817202,
+     "precio_sobre_numero_graham": 1.0846142737471294,
+     "per_justo_formula": 6.900505902192244,
      "g_usado": 0.4,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 577.739990234375,
-    "market_cap_usd": 1227419718436.2634,
+    "precio": 585.4199829101562,
+    "market_cap_usd": 1243736011308.2983,
     "sector": "Financial Services",
     "industria": "Insurance - Diversified",
     "rend_div": 0.0,
@@ -4951,11 +4966,11 @@
     "tipo": "ACCION",
     "es_financiera": true,
     "ventas_usd": 395362009088.0,
-    "per": 16.349566,
+    "per": 16.203154,
     "ganancia_ttm_positiva": true,
-    "per_forward": 25.602827,
-    "pb": 1.6121241218914684,
-    "ptbv": 1.9068343212798973,
+    "per_forward": 25.657612,
+    "pb": 1.6335543538844532,
+    "ptbv": 1.9321821845878846,
     "liquidez_corriente": null,
     "capital_trabajo_usd": null,
     "deuda_lp_usd": 128367000000.0,
@@ -4963,7 +4978,7 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 0.17177370207311052,
     "deuda_neta_ebitda": -2.0654679959472526,
-    "caja_neta_pct": 0.2009516356102177,
+    "caja_neta_pct": 0.1983153963199508,
     "patrimonio_activos": 0.583912809732596,
     "roe": 0.10574,
     "margen_neto": 0.19497,
@@ -5048,11 +5063,11 @@
      "largo_plazo": null
     },
     "crec_lynch": 0.4,
-    "per_eff": 13.064093970782796,
-    "peg": 32.66023492695699,
-    "div_ajustado": 0.024465481224394584,
-    "per_3a": 14.601362309203486,
-    "per_normalizado": 19.381681176836207,
+    "per_eff": 12.989819092856806,
+    "peg": 32.474547732142014,
+    "div_ajustado": 0.024686551766403008,
+    "per_3a": 14.795460627968623,
+    "per_normalizado": 19.639325063180607,
     "ciclo_ratio": 1.2172018213136868,
     "ciclo_anios": 7,
     "alertas": [
@@ -5070,13 +5085,13 @@
    "sector": "Technology",
    "industria": "Semiconductors",
    "moneda": "USD",
-   "precio": 358.0400085449219,
-   "fecha_precio": "2026-12-21",
-   "var_dia": 0.008392978670700213,
-   "ret_ytd": 0.1911514962119425,
-   "ret_1a": 0.25273923975158885,
+   "precio": 349.8500061035156,
+   "fecha_precio": "2026-12-23",
+   "var_dia": 0.007951856275737024,
+   "ret_ytd": 0.16390421085964801,
+   "ret_1a": 0.19110582879884652,
    "max_52": 484.2917785644531,
-   "min_52": 290.0885925292969,
+   "min_52": 295.5484924316406,
    "senal": "COMPRAR",
    "motivo": "Lynch comprar · Graham mantener",
    "lynch": {
@@ -5084,7 +5099,7 @@
     "categoria_nombre": "Crecimiento rápido",
     "categoria_motivo": "Crecimiento de ganancias estimado 30,5% ≥ 18%",
     "senal": "COMPRAR",
-    "motivo": "PEG 0,76 ≤ 1: el precio no refleja el crecimiento",
+    "motivo": "PEG 0,74 ≤ 1: el precio no refleja el crecimiento",
     "checks": [
      {
       "nombre": "Deuda / patrimonio",
@@ -5105,7 +5120,7 @@
      {
       "nombre": "Caja neta / capitalización",
       "estado": "cumple",
-      "valor": "4,9%",
+      "valor": "5,0%",
       "umbral": "> 0%",
       "nota": "Lynch descuenta la caja neta del precio: PER efectivo = PER × (1 − caja neta/cap.)",
       "informativo": true
@@ -5121,9 +5136,9 @@
      {
       "nombre": "PEG (PER efectivo / crecimiento)",
       "estado": "cumple",
-      "valor": "0,76",
+      "valor": "0,74",
       "umbral": "≤ 1 compra · > 2 venta",
-      "nota": "PER 24,3 → efectivo 23,1 · crecimiento 30,5%",
+      "nota": "PER 23,7 → efectivo 22,5 · crecimiento 30,5%",
       "informativo": false
      }
     ],
@@ -5131,13 +5146,13 @@
    },
    "graham": {
     "senal": "MANTENER",
-    "motivo": "Margen de seguridad 15,1% según la fórmula; no cumple PER ≤ 15 / P/VL",
+    "motivo": "Margen de seguridad 16,9% según la fórmula; no cumple PER ≤ 15 / P/VL",
     "defensivo": {
      "checks": [
       {
        "nombre": "1. Tamaño: ventas anuales",
        "estado": "cumple",
-       "valor": "USD 149.296 M",
+       "valor": "USD 149.499 M",
        "umbral": "≥ USD 2.000 M",
        "nota": "",
        "informativo": false
@@ -5185,7 +5200,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "no cumple",
-       "valor": "49,8",
+       "valor": "48,6",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -5193,7 +5208,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 8,79 · PER×P/VL 437,4",
+       "valor": "P/VL 8,58 · PER×P/VL 416,5",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -5231,7 +5246,7 @@
       {
        "nombre": "E4. Paga dividendo actualmente",
        "estado": "cumple",
-       "valor": "1,1%",
+       "valor": "1,2%",
        "umbral": "> 0",
        "nota": "",
        "informativo": false
@@ -5247,7 +5262,7 @@
       {
        "nombre": "E6. Precio / valor contable tangible",
        "estado": "no cumple",
-       "valor": "8,82",
+       "valor": "8,61",
        "umbral": "≤ 1,2",
        "nota": "",
        "informativo": false
@@ -5257,39 +5272,39 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 0.8489414069489468,
-     "margen_seguridad": 0.15105859305105318,
-     "precio_sobre_numero_graham": 3.083047354599253,
-     "per_justo_formula": 28.663282571912013,
+     "precio_sobre_valor_intrinseco": 0.8311986841857849,
+     "margen_seguridad": 0.1688013158142151,
+     "precio_sobre_numero_graham": 3.0084314023005225,
+     "per_justo_formula": 28.566610455311974,
      "g_usado": 15,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "TWD",
-    "precio": 358.0400085449219,
-    "market_cap_usd": 1856964785576.0178,
+    "precio": 349.8500061035156,
+    "market_cap_usd": 1814487661479.7197,
     "sector": "Technology",
     "industria": "Semiconductors",
-    "rend_div": 1.1389788578581013,
+    "rend_div": 1.165642397843314,
     "racha_dividendos": 23,
     "tipo": "ACCION",
     "es_financiera": false,
-    "ventas_usd": 149295546477.5623,
-    "per": 24.33344743437421,
+    "ventas_usd": 149498655262.7779,
+    "per": 23.744529022103197,
     "ganancia_ttm_positiva": true,
     "per_forward": null,
-    "pb": 8.78899600509001,
-    "ptbv": 8.82453127142504,
+    "pb": 8.57628460910992,
+    "ptbv": 8.610959850465502,
     "liquidez_corriente": 2.584138383724542,
-    "capital_trabajo_usd": 94114930232.31381,
-    "deuda_lp_usd": 24708821381.142765,
+    "capital_trabajo_usd": 94242968674.19066,
+    "deuda_lp_usd": 24742436440.755997,
     "deuda_lp_sobre_ct": 0.2625388056937552,
     "patrimonio_negativo": false,
     "deuda_patrimonio": 0.15232971964196104,
     "deuda_neta_ebitda": -0.8412399327212077,
-    "caja_neta_pct": 0.04924295035261107,
+    "caja_neta_pct": 0.05046428770195182,
     "patrimonio_activos": 0.6961085970826272,
     "roe": 0.4186,
     "margen_neto": 0.51116,
@@ -5372,12 +5387,12 @@
      "largo_plazo": null
     },
     "crec_lynch": 30.486923606614035,
-    "per_eff": 23.13519669045545,
-    "peg": 0.7588563867243184,
-    "div_ajustado": 1.2996885274791097,
-    "per_3a": 49.76464618879933,
-    "per_normalizado": 69.91762793218268,
-    "ciclo_ratio": 2.87331370208624,
+    "per_eff": 22.546278278184438,
+    "peg": 0.7395393044279843,
+    "div_ajustado": 1.333046697830593,
+    "per_3a": 48.56024157248772,
+    "per_normalizado": 68.22548058879352,
+    "ciclo_ratio": 2.8733137020862403,
     "ciclo_anios": 7,
     "alertas": []
    },
@@ -5390,11 +5405,11 @@
    "sector": "Healthcare",
    "industria": "Drug Manufacturers - General",
    "moneda": "USD",
-   "precio": 1314.469970703125,
-   "fecha_precio": "2026-12-21",
-   "var_dia": -0.0004030641040874139,
-   "ret_ytd": 0.23052747790466976,
-   "ret_1a": 0.23424863097355852,
+   "precio": 1329.22998046875,
+   "fecha_precio": "2026-12-23",
+   "var_dia": 0.0056819976485864565,
+   "ret_ytd": 0.2443449085006899,
+   "ret_1a": 0.2478748468527152,
    "max_52": 1443.5,
    "min_52": 847.5028076171875,
    "senal": "VENDER",
@@ -5451,7 +5466,7 @@
    },
    "graham": {
     "senal": "VENDER",
-    "motivo": "PER 42,9 > PER justo de la fórmula (28,7, g=15,0%, AAA=5,9%) y no cumple los límites de precio",
+    "motivo": "PER 42,9 > PER justo de la fórmula (28,6, g=15,0%, AAA=5,9%) y no cumple los límites de precio",
     "defensivo": {
      "checks": [
       {
@@ -5505,7 +5520,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "no cumple",
-       "valor": "96,3",
+       "valor": "97,4",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -5513,7 +5528,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 29,07 · PER×P/VL 2.800,3",
+       "valor": "P/VL 29,40 · PER×P/VL 2.863,5",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -5567,7 +5582,7 @@
       {
        "nombre": "E6. Precio / valor contable tangible",
        "estado": "no cumple",
-       "valor": "95,09",
+       "valor": "96,16",
        "umbral": "≤ 1,2",
        "nota": "",
        "informativo": false
@@ -5577,31 +5592,31 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 1.4966555171192444,
-     "margen_seguridad": -0.4966555171192444,
-     "precio_sobre_numero_graham": 7.445407045909173,
-     "per_justo_formula": 28.663282571912013,
+     "precio_sobre_valor_intrinseco": 1.5019656275678865,
+     "margen_seguridad": -0.5019656275678865,
+     "precio_sobre_numero_graham": 7.487703619425904,
+     "per_justo_formula": 28.566610455311974,
      "g_usado": 15,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 1314.469970703125,
-    "market_cap_usd": 1170857515554.302,
+    "precio": 1329.22998046875,
+    "market_cap_usd": 1184004946954.637,
     "sector": "Healthcare",
     "industria": "Drug Manufacturers - General",
-    "rend_div": 0.5264479337096163,
+    "rend_div": 0.5206021607757958,
     "racha_dividendos": 55,
     "tipo": "ACCION",
     "es_financiera": false,
     "ventas_usd": 86461997056.0,
-    "per": 42.89906,
+    "per": 42.906067,
     "ganancia_ttm_positiva": true,
-    "per_forward": 25.972284,
-    "pb": 29.07445843297415,
-    "ptbv": 95.09116507384894,
+    "per_forward": 26.11986,
+    "pb": 29.400932357146257,
+    "ptbv": 96.1589334000355,
     "liquidez_corriente": 1.3886926546940166,
     "capital_trabajo_usd": 18267000000.0,
     "deuda_lp_usd": 46986000000.0,
@@ -5609,7 +5624,7 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 1.2292468525738125,
     "deuda_neta_ebitda": 0.9597538793230291,
-    "caja_neta_pct": -0.03810711329710956,
+    "caja_neta_pct": -0.03768396417156985,
     "patrimonio_activos": 0.27196904208763306,
     "roe": 0.86024004,
     "margen_neto": 0.31898,
@@ -5696,11 +5711,11 @@
      "largo_plazo": null
     },
     "crec_lynch": 35.20212514232631,
-    "per_eff": 42.89906,
-    "peg": 1.2186497214743166,
-    "div_ajustado": 0.8328521202104645,
-    "per_3a": 96.31402650570075,
-    "per_normalizado": 130.4917257967876,
+    "per_eff": 42.906067,
+    "peg": 1.21884877195697,
+    "div_ajustado": 0.8325798610975483,
+    "per_3a": 97.3955262095945,
+    "per_normalizado": 131.95700316011593,
     "ciclo_ratio": 3.0737829181354144,
     "ciclo_anios": 7,
     "alertas": []
@@ -5714,11 +5729,11 @@
    "sector": "Technology",
    "industria": "Semiconductors",
    "moneda": "USD",
-   "precio": 399.7900085449219,
-   "fecha_precio": "2026-12-21",
-   "var_dia": 0.0242359600801636,
-   "ret_ytd": 0.1636373600926695,
-   "ret_1a": 0.18552573482932777,
+   "precio": 399.6499938964844,
+   "fecha_precio": "2026-12-23",
+   "var_dia": 0.02753635879017513,
+   "ret_ytd": 0.16322993378264639,
+   "ret_1a": 0.1525073269676589,
    "max_52": 479.05145263671875,
    "min_52": 290.99322509765625,
    "senal": "MANTENER",
@@ -5728,7 +5743,7 @@
     "categoria_nombre": "Crecimiento rápido",
     "categoria_motivo": "Crecimiento de ganancias estimado 50,0% ≥ 18%",
     "senal": "COMPRAR",
-    "motivo": "PEG 0,84 ≤ 1: el precio no refleja el crecimiento",
+    "motivo": "PEG 0,86 ≤ 1: el precio no refleja el crecimiento",
     "checks": [
      {
       "nombre": "Deuda / patrimonio",
@@ -5757,9 +5772,9 @@
      {
       "nombre": "PEG (PER efectivo / crecimiento)",
       "estado": "cumple",
-      "valor": "0,84",
+      "valor": "0,86",
       "umbral": "≤ 1 compra · > 2 venta",
-      "nota": "PER 41,8 → efectivo 41,8 · crecimiento 50,0%",
+      "nota": "PER 42,9 → efectivo 42,9 · crecimiento 50,0%",
       "informativo": false
      }
     ],
@@ -5769,7 +5784,7 @@
    },
    "graham": {
     "senal": "VENDER",
-    "motivo": "PER 41,8 > PER justo de la fórmula (28,7, g=15,0%, AAA=5,9%) y no cumple los límites de precio",
+    "motivo": "PER 42,9 > PER justo de la fórmula (28,6, g=15,0%, AAA=5,9%) y no cumple los límites de precio",
     "defensivo": {
      "checks": [
       {
@@ -5831,7 +5846,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 19,19 · PER×P/VL 1.477,9",
+       "valor": "P/VL 19,18 · PER×P/VL 1.476,8",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -5895,30 +5910,30 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 1.4574946151121606,
-     "margen_seguridad": -0.4574946151121606,
-     "precio_sobre_numero_graham": 5.968426707158542,
-     "per_justo_formula": 28.663282571912013,
+     "precio_sobre_valor_intrinseco": 1.5026968658795747,
+     "margen_seguridad": -0.5026968658795747,
+     "precio_sobre_numero_graham": 6.048983679805075,
+     "per_justo_formula": 28.566610455311974,
      "g_usado": 15,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 399.7900085449219,
-    "market_cap_usd": 1912585946205.9958,
+    "precio": 399.6499938964844,
+    "market_cap_usd": 1911916170736.9248,
     "sector": "Technology",
     "industria": "Semiconductors",
-    "rend_div": 0.6678506073020053,
+    "rend_div": 0.6680845842053414,
     "racha_dividendos": 17,
     "tipo": "ACCION",
     "es_financiera": false,
     "ventas_usd": 106530996224.0,
-    "per": 41.77658,
+    "per": 42.926956,
     "ganancia_ttm_positiva": true,
-    "per_forward": 12.624417,
-    "pb": 19.18533399745206,
+    "per_forward": 12.972048,
+    "pb": 19.178615415156234,
     "ptbv": null,
     "liquidez_corriente": 2.503743161531817,
     "capital_trabajo_usd": 31335000000.0,
@@ -5927,11 +5942,11 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 0.5960377169224597,
     "deuda_neta_ebitda": 0.5548354923647704,
-    "caja_neta_pct": -0.018531977645402237,
+    "caja_neta_pct": -0.01853846969992337,
     "patrimonio_activos": 0.5298488424006633,
     "roe": 0.46925,
     "margen_neto": 0.42679,
-    "inst_pct": 0.79563004,
+    "inst_pct": 0.79565,
     "payout": 0.2793,
     "inventario_brecha_pp": null,
     "edgar": {
@@ -6008,11 +6023,11 @@
      "largo_plazo": null
     },
     "crec_lynch": 50,
-    "per_eff": 41.77658,
-    "peg": 0.8355316,
-    "div_ajustado": 1.212829068518821,
-    "per_3a": 77.03032527310789,
-    "per_normalizado": 122.64209467811706,
+    "per_eff": 42.926956,
+    "peg": 0.85853912,
+    "div_ajustado": 1.1803325766729265,
+    "per_3a": 77.0033497417103,
+    "per_normalizado": 122.5991461943358,
     "ciclo_ratio": 2.915448406580924,
     "ciclo_anios": 7,
     "alertas": []
@@ -6028,11 +6043,11 @@
    "sector": "Communication Services",
    "industria": "Entertainment",
    "moneda": "USD",
-   "precio": 63.06999969482422,
-   "fecha_precio": "2026-12-21",
-   "var_dia": 0.025028456786602593,
-   "ret_ytd": -0.32732510390533687,
-   "ret_1a": -0.3318148098034528,
+   "precio": 64.75,
+   "fecha_precio": "2026-12-23",
+   "var_dia": 0.02452530408780418,
+   "ret_ytd": -0.3094070123215207,
+   "ret_1a": -0.3074866310160428,
    "max_52": 107.79000091552734,
    "min_52": 56.72999954223633,
    "senal": "COMPRAR",
@@ -6042,7 +6057,7 @@
     "categoria_nombre": "Crecimiento rápido",
     "categoria_motivo": "Crecimiento de ganancias estimado 18,9% ≥ 18%",
     "senal": "COMPRAR",
-    "motivo": "PEG 0,97 ≤ 1: el precio no refleja el crecimiento",
+    "motivo": "PEG 0,99 ≤ 1: el precio no refleja el crecimiento",
     "checks": [
      {
       "nombre": "Deuda / patrimonio",
@@ -6055,7 +6070,7 @@
      {
       "nombre": "Caja neta / capitalización",
       "estado": "no cumple",
-      "valor": "-2,7%",
+      "valor": "-2,6%",
       "umbral": "> 0%",
       "nota": "Lynch descuenta la caja neta del precio: PER efectivo = PER × (1 − caja neta/cap.)",
       "informativo": true
@@ -6071,9 +6086,9 @@
      {
       "nombre": "PEG (PER efectivo / crecimiento)",
       "estado": "cumple",
-      "valor": "0,97",
+      "valor": "0,99",
       "umbral": "≤ 1 compra · > 2 venta",
-      "nota": "PER 18,3 → efectivo 18,3 · crecimiento 18,9%",
+      "nota": "PER 18,7 → efectivo 18,7 · crecimiento 18,9%",
       "informativo": false
      }
     ],
@@ -6081,7 +6096,7 @@
    },
    "graham": {
     "senal": "MANTENER",
-    "motivo": "Margen de seguridad 36,3% según la fórmula; no cumple PER ≤ 15 / P/VL",
+    "motivo": "Margen de seguridad 34,7% según la fórmula; no cumple PER ≤ 15 / P/VL",
     "defensivo": {
      "checks": [
       {
@@ -6135,7 +6150,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "no cumple",
-       "valor": "31,0",
+       "valor": "31,8",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -6143,7 +6158,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 8,84 · PER×P/VL 273,7",
+       "valor": "P/VL 9,08 · PER×P/VL 288,5",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -6207,19 +6222,19 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 0.6372576467532468,
-     "margen_seguridad": 0.3627423532467532,
-     "precio_sobre_numero_graham": 2.6793870671805737,
-     "per_justo_formula": 28.663282571912013,
+     "precio_sobre_valor_intrinseco": 0.653208158146399,
+     "margen_seguridad": 0.346791841853601,
+     "precio_sobre_numero_graham": 2.7439651815528823,
+     "per_justo_formula": 28.566610455311974,
      "g_usado": 15,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 63.06999969482422,
-    "market_cap_usd": 258985983846.02847,
+    "precio": 64.75,
+    "market_cap_usd": 265884614656.0,
     "sector": "Communication Services",
     "industria": "Entertainment",
     "rend_div": 0.0,
@@ -6227,10 +6242,10 @@
     "tipo": "ACCION",
     "es_financiera": false,
     "ventas_usd": 49734631424.0,
-    "per": 18.265896,
+    "per": 18.659943,
     "ganancia_ttm_positiva": true,
-    "per_forward": 16.815666,
-    "pb": 8.843261165777283,
+    "per_forward": 17.228075,
+    "pb": 9.07881983591414,
     "ptbv": null,
     "liquidez_corriente": 1.0749115915472576,
     "capital_trabajo_usd": 921477000.0,
@@ -6239,11 +6254,11 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 0.5167063878059102,
     "deuda_neta_ebitda": 0.4330021988334579,
-    "caja_neta_pct": -0.026678822140845194,
+    "caja_neta_pct": -0.025986614565643055,
     "patrimonio_activos": 0.4990674475495482,
     "roe": 0.53463,
     "margen_neto": 0.29691,
-    "inst_pct": 0.82835996,
+    "inst_pct": 0.82834,
     "payout": 0.0,
     "inventario_brecha_pp": null,
     "edgar": {
@@ -6324,11 +6339,11 @@
      "largo_plazo": null
     },
     "crec_lynch": 18.91133262881245,
-    "per_eff": 18.265896,
-    "peg": 0.9658703782815872,
-    "div_ajustado": 1.035335612817047,
-    "per_3a": 30.95348636543,
-    "per_normalizado": 46.08609584830777,
+    "per_eff": 18.659943,
+    "peg": 0.9867069320948094,
+    "div_ajustado": 1.0134721541653398,
+    "per_3a": 31.77799691053942,
+    "per_normalizado": 47.3136949484948,
     "ciclo_ratio": 2.6276997530459973,
     "ciclo_anios": 7,
     "alertas": [
@@ -6346,11 +6361,11 @@
    "sector": "Consumer Defensive",
    "industria": "Discount Stores",
    "moneda": "USD",
-   "precio": 121.66000366210938,
-   "fecha_precio": "2026-12-21",
-   "var_dia": -0.0009853433929242206,
-   "ret_ytd": 0.10114786832149147,
-   "ret_1a": 0.07274288485145952,
+   "precio": 123.3499984741211,
+   "fecha_precio": "2026-12-23",
+   "var_dia": 0.0033349278068401933,
+   "ret_ytd": 0.11644397837703169,
+   "ret_1a": 0.1215783244861659,
    "max_52": 133.61306762695312,
    "min_52": 102.4257583618164,
    "senal": "VENDER",
@@ -6360,7 +6375,7 @@
     "categoria_nombre": "Estable (stalwart)",
     "categoria_motivo": "Crecimiento de ganancias estimado 11,6% entre 7% y 18%",
     "senal": "VENDER",
-    "motivo": "PEG 3,84 y (crec.+div.)/PER 0,28: paga demasiado por un crecimiento de 11,6%",
+    "motivo": "PEG 3,85 y (crec.+div.)/PER 0,28: paga demasiado por un crecimiento de 11,6%",
     "checks": [
      {
       "nombre": "Deuda / patrimonio",
@@ -6381,7 +6396,7 @@
      {
       "nombre": "Caja neta / capitalización",
       "estado": "no cumple",
-      "valor": "-6,5%",
+      "valor": "-6,4%",
       "umbral": "> 0%",
       "nota": "Lynch descuenta la caja neta del precio: PER efectivo = PER × (1 − caja neta/cap.)",
       "informativo": true
@@ -6397,9 +6412,9 @@
      {
       "nombre": "PEG (PER efectivo / crecimiento)",
       "estado": "no cumple",
-      "valor": "3,84",
+      "valor": "3,85",
       "umbral": "≤ 1 compra · > 2 venta",
-      "nota": "PER 44,5 → efectivo 44,5 · crecimiento 11,6%",
+      "nota": "PER 44,7 → efectivo 44,7 · crecimiento 11,6%",
       "informativo": false
      },
      {
@@ -6415,7 +6430,7 @@
    },
    "graham": {
     "senal": "VENDER",
-    "motivo": "PER 44,5 > PER justo de la fórmula (23,6, g=11,6%, AAA=5,9%) y no cumple los límites de precio",
+    "motivo": "PER 44,7 > PER justo de la fórmula (23,5, g=11,6%, AAA=5,9%) y no cumple los límites de precio",
     "defensivo": {
      "checks": [
       {
@@ -6469,7 +6484,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "no cumple",
-       "valor": "50,8",
+       "valor": "51,6",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -6477,7 +6492,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 9,81 · PER×P/VL 498,6",
+       "valor": "P/VL 9,94 · PER×P/VL 512,6",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -6531,7 +6546,7 @@
       {
        "nombre": "E6. Precio / valor contable tangible",
        "estado": "no cumple",
-       "valor": "13,77",
+       "valor": "13,96",
        "umbral": "≤ 1,2",
        "nota": "",
        "informativo": false
@@ -6541,31 +6556,31 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 1.8878130559336728,
-     "margen_seguridad": -0.8878130559336728,
-     "precio_sobre_numero_graham": 4.406112784036927,
-     "per_justo_formula": 23.59528124884682,
+     "precio_sobre_valor_intrinseco": 1.900518564902516,
+     "margen_seguridad": -0.900518564902516,
+     "precio_sobre_numero_graham": 4.444001879256239,
+     "per_justo_formula": 23.515701885444305,
      "g_usado": 11.596376384168716,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 121.66000366210938,
-    "market_cap_usd": 963361100495.445,
+    "precio": 123.3499984741211,
+    "market_cap_usd": 976743289037.3734,
     "sector": "Consumer Defensive",
     "industria": "Discount Stores",
-    "rend_div": 0.8153871199569553,
+    "rend_div": 0.8042156564826567,
     "racha_dividendos": 53,
     "tipo": "ACCION",
     "es_financiera": false,
     "ventas_usd": 745178988544.0,
-    "per": 44.54348,
+    "per": 44.692028,
     "ganancia_ttm_positiva": true,
-    "per_forward": 38.081963,
-    "pb": 9.806399768882153,
-    "ptbv": 13.766628090191846,
+    "per_forward": 38.20896,
+    "pb": 9.942621888041018,
+    "ptbv": 13.957862314404148,
     "liquidez_corriente": 0.7671279079823575,
     "capital_trabajo_usd": -26927000000.0,
     "deuda_lp_usd": 36462000000.0,
@@ -6573,7 +6588,7 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 0.7507787210651683,
     "deuda_neta_ebitda": 1.3569278813771342,
-    "caja_neta_pct": -0.06459260184784077,
+    "caja_neta_pct": -0.06370762993552447,
     "patrimonio_activos": 0.3342406282109733,
     "roe": 0.20552999,
     "margen_neto": 0.02802,
@@ -6660,11 +6675,11 @@
      "largo_plazo": null
     },
     "crec_lynch": 11.596376384168716,
-    "per_eff": 44.54348,
-    "peg": 3.8411550750293357,
-    "div_ajustado": 0.2786437769147285,
-    "per_3a": 50.84594126471384,
-    "per_normalizado": 60.98104340110789,
+    "per_eff": 44.692028,
+    "peg": 3.853964938652148,
+    "div_ajustado": 0.27746765129233725,
+    "per_3a": 51.552249597327936,
+    "per_normalizado": 61.828139905064155,
     "ciclo_ratio": 1.3215836006655575,
     "ciclo_anios": 7,
     "alertas": []
@@ -6678,13 +6693,13 @@
    "sector": "Consumer Defensive",
    "industria": "Beverages - Non-Alcoholic",
    "moneda": "USD",
-   "precio": 92.77999877929688,
-   "fecha_precio": "2026-12-21",
-   "var_dia": -0.006425342597652817,
-   "ret_ytd": 0.36042794962655766,
-   "ret_1a": 0.3575153421316284,
+   "precio": 93.58999633789062,
+   "fecha_precio": "2026-12-23",
+   "var_dia": 0.003323301486390484,
+   "ret_ytd": 0.37230489867094696,
+   "ret_1a": 0.3730905974682224,
    "max_52": 98.93045043945312,
-   "min_52": 65.88712310791016,
+   "min_52": 65.88713073730469,
    "senal": "VENDER",
    "motivo": "Lynch y Graham coinciden: vender",
    "lynch": {
@@ -6692,7 +6707,7 @@
     "categoria_nombre": "Estable (stalwart)",
     "categoria_motivo": "Crecimiento de ganancias estimado 8,2% entre 7% y 18%",
     "senal": "VENDER",
-    "motivo": "PEG 3,32 y (crec.+div.)/PER 0,38: paga demasiado por un crecimiento de 8,2%",
+    "motivo": "PEG 3,33 y (crec.+div.)/PER 0,38: paga demasiado por un crecimiento de 8,2%",
     "checks": [
      {
       "nombre": "Deuda / patrimonio",
@@ -6713,7 +6728,7 @@
      {
       "nombre": "Caja neta / capitalización",
       "estado": "no cumple",
-      "valor": "-6,3%",
+      "valor": "-6,2%",
       "umbral": "> 0%",
       "nota": "Lynch descuenta la caja neta del precio: PER efectivo = PER × (1 − caja neta/cap.)",
       "informativo": true
@@ -6729,7 +6744,7 @@
      {
       "nombre": "PEG (PER efectivo / crecimiento)",
       "estado": "no cumple",
-      "valor": "3,32",
+      "valor": "3,33",
       "umbral": "≤ 1 compra · > 2 venta",
       "nota": "PER 27,4 → efectivo 27,4 · crecimiento 8,2%",
       "informativo": false
@@ -6747,7 +6762,7 @@
    },
    "graham": {
     "senal": "VENDER",
-    "motivo": "PER 27,4 > PER justo de la fórmula (18,6, g=8,2%, AAA=5,9%) y no cumple los límites de precio",
+    "motivo": "PER 27,4 > PER justo de la fórmula (18,5, g=8,2%, AAA=5,9%) y no cumple los límites de precio",
     "defensivo": {
      "checks": [
       {
@@ -6801,7 +6816,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "no cumple",
-       "valor": "34,8",
+       "valor": "35,1",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -6809,7 +6824,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 10,68 · PER×P/VL 371,2",
+       "valor": "P/VL 10,77 · PER×P/VL 377,7",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -6863,7 +6878,7 @@
       {
        "nombre": "E6. Precio / valor contable tangible",
        "estado": "no cumple",
-       "valor": "41,99",
+       "valor": "42,36",
        "umbral": "≤ 1,2",
        "nota": "",
        "informativo": false
@@ -6873,31 +6888,31 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 1.470533856099334,
-     "margen_seguridad": -0.47053385609933396,
-     "precio_sobre_numero_graham": 3.603380226804475,
-     "per_justo_formula": 18.60197702116162,
+     "precio_sobre_valor_intrinseco": 1.4804138275390886,
+     "margen_seguridad": -0.48041382753908857,
+     "precio_sobre_numero_graham": 3.6250838369504983,
+     "per_justo_formula": 18.539238481461243,
      "g_usado": 8.242918658530133,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 92.77999877929688,
-    "market_cap_usd": 399130493564.2153,
+    "precio": 93.58999633789062,
+    "market_cap_usd": 402614993525.9643,
     "sector": "Consumer Defensive",
     "industria": "Beverages - Non-Alcoholic",
-    "rend_div": 2.284975240237944,
+    "rend_div": 2.26519936206227,
     "racha_dividendos": 65,
     "tipo": "ACCION",
     "es_financiera": false,
     "ventas_usd": 51053998080.0,
-    "per": 27.354837,
+    "per": 27.445745,
     "ganancia_ttm_positiva": true,
-    "per_forward": 26.397709,
-    "pb": 10.679934003109688,
-    "ptbv": 41.99163530396794,
+    "per_forward": 26.485437,
+    "pb": 10.773172255323887,
+    "ptbv": 42.35823182808672,
     "liquidez_corriente": 1.3765954810194556,
     "capital_trabajo_usd": 9117000000.0,
     "deuda_lp_usd": 36623000000.0,
@@ -6905,11 +6920,11 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 1.1136412287273896,
     "deuda_neta_ebitda": 1.434533384959903,
-    "caja_neta_pct": -0.06269628706275217,
+    "caja_neta_pct": -0.06215367137932041,
     "patrimonio_activos": 0.34619731357109773,
     "roe": 0.40592998,
     "margen_neto": 0.28654,
-    "inst_pct": 0.68325996,
+    "inst_pct": 0.68324995,
     "payout": 0.6195,
     "inventario_brecha_pp": -8.278542958124223,
     "inventario_crec": -6.408629441624369,
@@ -6992,11 +7007,11 @@
      "largo_plazo": null
     },
     "crec_lynch": 8.242918658530133,
-    "per_eff": 27.354837,
-    "peg": 3.318586308223728,
-    "div_ajustado": 0.384864069881611,
-    "per_3a": 34.75535471649384,
-    "per_normalizado": 39.66823964887419,
+    "per_eff": 27.445745,
+    "peg": 3.329614926091493,
+    "div_ajustado": 0.38286874780015634,
+    "per_3a": 35.05877686572312,
+    "per_normalizado": 40.01455240063821,
     "ciclo_ratio": 1.4539272112676058,
     "ciclo_anios": 7,
     "alertas": []
@@ -7010,12 +7025,12 @@
    "sector": "Consumer Defensive",
    "industria": "Beverages - Non-Alcoholic",
    "moneda": "USD",
-   "precio": 136.8300018310547,
-   "fecha_precio": "2026-12-21",
-   "var_dia": -0.018224821519130407,
-   "ret_ytd": -0.007058107306218475,
-   "ret_1a": -0.038154539426446754,
-   "max_52": 163.6982421875,
+   "precio": 139.6999969482422,
+   "fecha_precio": "2026-12-23",
+   "var_dia": 0.0035197917588074557,
+   "ret_ytd": 0.013768633802065278,
+   "ret_1a": 0.012639832250519012,
+   "max_52": 163.69822692871094,
    "min_52": 122.41740417480469,
    "senal": "VENDER",
    "motivo": "Lynch y Graham coinciden: vender",
@@ -7024,7 +7039,7 @@
     "categoria_nombre": "Crecimiento lento",
     "categoria_motivo": "Crecimiento de ganancias estimado 2,6% < 7%",
     "senal": "VENDER",
-    "motivo": "PEG 6,85 y (crec.+div.)/PER 0,39: paga demasiado por un crecimiento de 2,6%",
+    "motivo": "PEG 6,76 y (crec.+div.)/PER 0,39: paga demasiado por un crecimiento de 2,6%",
     "checks": [
      {
       "nombre": "Deuda / patrimonio",
@@ -7045,7 +7060,7 @@
      {
       "nombre": "Caja neta / capitalización",
       "estado": "no cumple",
-      "valor": "-21,8%",
+      "valor": "-21,4%",
       "umbral": "> 0%",
       "nota": "Lynch descuenta la caja neta del precio: PER efectivo = PER × (1 − caja neta/cap.)",
       "informativo": true
@@ -7061,9 +7076,9 @@
      {
       "nombre": "PEG (PER efectivo / crecimiento)",
       "estado": "no cumple",
-      "valor": "6,85",
+      "valor": "6,76",
       "umbral": "≤ 1 compra · > 2 venta",
-      "nota": "PER 17,5 → efectivo 17,5 · crecimiento 2,6%",
+      "nota": "PER 17,3 → efectivo 17,3 · crecimiento 2,6%",
       "informativo": false
      },
      {
@@ -7071,7 +7086,7 @@
       "estado": "no cumple",
       "valor": "0,39",
       "umbral": "≥ 2 compra · < 1 venta",
-      "nota": "Rend. dividendo 4,3%",
+      "nota": "Rend. dividendo 4,2%",
       "informativo": false
      }
     ],
@@ -7079,7 +7094,7 @@
    },
    "graham": {
     "senal": "VENDER",
-    "motivo": "PER 17,5 > PER justo de la fórmula (10,1, g=2,6%, AAA=5,9%) y no cumple los límites de precio",
+    "motivo": "PER 17,3 > PER justo de la fórmula (10,1, g=2,6%, AAA=5,9%) y no cumple los límites de precio",
     "defensivo": {
      "checks": [
       {
@@ -7133,7 +7148,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "no cumple",
-       "valor": "20,8",
+       "valor": "21,2",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -7141,7 +7156,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 8,36 · PER×P/VL 174,0",
+       "valor": "P/VL 8,54 · PER×P/VL 181,4",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -7179,7 +7194,7 @@
       {
        "nombre": "E4. Paga dividendo actualmente",
        "estado": "cumple",
-       "valor": "4,3%",
+       "valor": "4,2%",
        "umbral": "> 0",
        "nota": "",
        "informativo": false
@@ -7205,30 +7220,30 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 1.7279407196203969,
-     "margen_seguridad": -0.7279407196203969,
-     "precio_sobre_numero_graham": 2.55142763446767,
-     "per_justo_formula": 10.133850543117498,
+     "precio_sobre_valor_intrinseco": 1.709781416216061,
+     "margen_seguridad": -0.709781416216061,
+     "precio_sobre_numero_graham": 2.56013603327883,
+     "per_justo_formula": 10.099672295080003,
      "g_usado": 2.5558018988436837,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 136.8300018310547,
-    "market_cap_usd": 186463885023.38013,
+    "precio": 139.6999969482422,
+    "market_cap_usd": 190374932417.2441,
     "sector": "Consumer Defensive",
     "industria": "Beverages - Non-Alcoholic",
-    "rend_div": 4.284878989652505,
+    "rend_div": 4.196850485381326,
     "racha_dividendos": 55,
     "tipo": "ACCION",
     "es_financiera": false,
     "ventas_usd": 98241003520.0,
-    "per": 17.510693,
+    "per": 17.268232,
     "ganancia_ttm_positiva": true,
-    "per_forward": 16.272945,
-    "pb": 8.364609950806573,
+    "per_forward": 16.330223,
+    "pb": 8.540056182363363,
     "ptbv": null,
     "liquidez_corriente": 0.9429465087317906,
     "capital_trabajo_usd": -1970000000.0,
@@ -7237,11 +7252,11 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 2.327337161313476,
     "deuda_neta_ebitda": 2.1239371613551774,
-    "caja_neta_pct": -0.21836936409908275,
+    "caja_neta_pct": -0.21388320133849606,
     "patrimonio_activos": 0.19907837393727226,
     "roe": 0.52187,
     "margen_neto": 0.11091,
-    "inst_pct": 0.80116,
+    "inst_pct": 0.80119,
     "payout": 0.7302,
     "inventario_brecha_pp": 7.903646333779779,
     "inventario_crec": 10.158311345646442,
@@ -7324,11 +7339,11 @@
      "largo_plazo": null
     },
     "crec_lynch": 2.5558018988436837,
-    "per_eff": 17.510693,
-    "peg": 6.851349867109156,
-    "div_ajustado": 0.3906573479699626,
-    "per_3a": 20.801415107472124,
-    "per_normalizado": 22.561053603271354,
+    "per_eff": 17.268232,
+    "peg": 6.756482968344547,
+    "div_ajustado": 0.3910448032100223,
+    "per_3a": 21.237721153195462,
+    "per_normalizado": 23.034267758853474,
     "ciclo_ratio": 1.3183530957237184,
     "ciclo_anios": 7,
     "alertas": []
@@ -7342,11 +7357,11 @@
    "sector": "Financial Services",
    "industria": "Banks - Diversified",
    "moneda": "USD",
-   "precio": 110.6500015258789,
-   "fecha_precio": "2026-12-21",
-   "var_dia": 0.0019014766373630643,
-   "ret_ytd": -0.032152976120604415,
-   "ret_1a": -0.016732830844902624,
+   "precio": 111.4800033569336,
+   "fecha_precio": "2026-12-23",
+   "var_dia": 0.00950831340085223,
+   "ret_ytd": -0.024893079232679693,
+   "ret_1a": -0.04702484899173909,
    "max_52": 144.14132690429688,
    "min_52": 103.90138244628906,
    "senal": "COMPRAR",
@@ -7356,7 +7371,7 @@
     "categoria_nombre": "Estable (stalwart)",
     "categoria_motivo": "Crecimiento de ganancias estimado 11,9% entre 7% y 18%",
     "senal": "COMPRAR",
-    "motivo": "PEG 0,89 / (crec.+div.)/PER 1,35: valuación atractiva para su crecimiento",
+    "motivo": "PEG 0,89 / (crec.+div.)/PER 1,33: valuación atractiva para su crecimiento",
     "checks": [
      {
       "nombre": "Solidez (bancos): patrimonio / activos",
@@ -7369,7 +7384,7 @@
      {
       "nombre": "Caja neta / capitalización",
       "estado": "no cumple",
-      "valor": "-28,6%",
+      "valor": "-28,4%",
       "umbral": "> 0%",
       "nota": "Lynch descuenta la caja neta del precio: PER efectivo = PER × (1 − caja neta/cap.)",
       "informativo": true
@@ -7387,13 +7402,13 @@
       "estado": "cumple",
       "valor": "0,89",
       "umbral": "≤ 1 compra · > 2 venta",
-      "nota": "PER 10,5 → efectivo 10,5 · crecimiento 11,9%",
+      "nota": "PER 10,6 → efectivo 10,6 · crecimiento 11,9%",
       "informativo": false
      },
      {
       "nombre": "(Crecimiento + dividendo) / PER",
       "estado": "no cumple",
-      "valor": "1,35",
+      "valor": "1,33",
       "umbral": "≥ 2 compra · < 1 venta",
       "nota": "Rend. dividendo 2,3%",
       "informativo": false
@@ -7403,7 +7418,7 @@
    },
    "graham": {
     "senal": "MANTENER",
-    "motivo": "Margen de seguridad 56,2% según la fórmula; no cumple PER ≤ 15 / P/VL",
+    "motivo": "Margen de seguridad 55,6% según la fórmula; no cumple PER ≤ 15 / P/VL",
     "defensivo": {
      "checks": [
       {
@@ -7457,7 +7472,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "no cumple",
-       "valor": "15,2",
+       "valor": "15,3",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -7465,7 +7480,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "cumple",
-       "valor": "P/VL 0,87 · PER×P/VL 13,3",
+       "valor": "P/VL 0,88 · PER×P/VL 13,5",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -7519,7 +7534,7 @@
       {
        "nombre": "E6. Precio / valor contable tangible",
        "estado": "cumple",
-       "valor": "0,99",
+       "valor": "1,00",
        "umbral": "≤ 1,2",
        "nota": "",
        "informativo": false
@@ -7529,31 +7544,31 @@
      "aplicables": 4
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 0.43845180566784525,
-     "margen_seguridad": 0.5615481943321547,
-     "precio_sobre_numero_graham": 0.6402989395223297,
-     "per_justo_formula": 24.055727137295047,
+     "precio_sobre_valor_intrinseco": 0.4441186627987188,
+     "margen_seguridad": 0.5558813372012812,
+     "precio_sobre_numero_graham": 0.6457442267043147,
+     "per_justo_formula": 23.97459483666336,
      "g_usado": 11.905607656978832,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 110.6500015258789,
-    "market_cap_usd": 183148376884.5513,
+    "precio": 111.4800033569336,
+    "market_cap_usd": 184522200500.4115,
     "sector": "Financial Services",
     "industria": "Banks - Diversified",
-    "rend_div": 2.295526403048393,
+    "rend_div": 2.2784355252192614,
     "racha_dividendos": 16,
     "tipo": "ACCION",
     "es_financiera": true,
     "ventas_usd": 83299000320.0,
-    "per": 10.547277,
+    "per": 10.647565,
     "ganancia_ttm_positiva": true,
-    "per_forward": 8.411471,
-    "pb": 0.8745964924361002,
-    "ptbv": 0.9883670988459574,
+    "per_forward": 8.49145,
+    "pb": 0.8811569727204251,
+    "ptbv": 0.9957809896192824,
     "liquidez_corriente": null,
     "capital_trabajo_usd": null,
     "deuda_lp_usd": 345785000000.0,
@@ -7561,11 +7576,11 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 1.9450119144831406,
     "deuda_neta_ebitda": null,
-    "caja_neta_pct": -0.286445344984246,
+    "caja_neta_pct": -0.28431267271757366,
     "patrimonio_activos": 0.0711967717357564,
     "roe": 0.09353,
     "margen_neto": 0.23208,
-    "inst_pct": 0.8132,
+    "inst_pct": 0.81321996,
     "payout": 0.24069999,
     "inventario_brecha_pp": null,
     "edgar": {
@@ -7646,11 +7661,11 @@
      "largo_plazo": null
     },
     "crec_lynch": 11.905607656978832,
-    "per_eff": 10.547277,
-    "peg": 0.8859083302495185,
-    "div_ajustado": 1.3464265762648717,
-    "per_3a": 15.171336720058921,
-    "per_normalizado": 12.391516012718407,
+    "per_eff": 10.647565,
+    "peg": 0.8943319238105926,
+    "div_ajustado": 1.3321396189831285,
+    "per_3a": 15.285139206462185,
+    "per_normalizado": 12.48446664446391,
     "ciclo_ratio": 1.2084456382211655,
     "ciclo_anios": 7,
     "alertas": []
@@ -7664,11 +7679,11 @@
    "sector": "Financial Services",
    "industria": "Banks - Diversified",
    "moneda": "USD",
-   "precio": 46.900001525878906,
-   "fecha_precio": "2026-12-21",
-   "var_dia": 0.007302408560127871,
-   "ret_ytd": -0.12772084521985394,
-   "ret_1a": -0.13198200020488648,
+   "precio": 46.88999938964844,
+   "fecha_precio": "2026-12-23",
+   "var_dia": 0.007736957227510999,
+   "ret_ytd": -0.1279068719715224,
+   "ret_1a": -0.14302092234103547,
    "max_52": 64.04652404785156,
    "min_52": 44.209999084472656,
    "senal": "COMPRAR",
@@ -7678,7 +7693,7 @@
     "categoria_nombre": "Estable (stalwart)",
     "categoria_motivo": "Crecimiento de ganancias estimado 15,9% entre 7% y 18%",
     "senal": "COMPRAR",
-    "motivo": "PEG 0,69 / (crec.+div.)/PER 1,68: valuación atractiva para su crecimiento",
+    "motivo": "PEG 0,70 / (crec.+div.)/PER 1,66: valuación atractiva para su crecimiento",
     "checks": [
      {
       "nombre": "Solidez (bancos): patrimonio / activos",
@@ -7707,15 +7722,15 @@
      {
       "nombre": "PEG (PER efectivo / crecimiento)",
       "estado": "cumple",
-      "valor": "0,69",
+      "valor": "0,70",
       "umbral": "≤ 1 compra · > 2 venta",
-      "nota": "PER 11,0 → efectivo 11,0 · crecimiento 15,9%",
+      "nota": "PER 11,1 → efectivo 11,1 · crecimiento 15,9%",
       "informativo": false
      },
      {
       "nombre": "(Crecimiento + dividendo) / PER",
       "estado": "no cumple",
-      "valor": "1,68",
+      "valor": "1,66",
       "umbral": "≥ 2 compra · < 1 venta",
       "nota": "Rend. dividendo 2,6%",
       "informativo": false
@@ -7851,31 +7866,31 @@
      "aplicables": 4
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 0.38376623376623376,
-     "margen_seguridad": 0.6162337662337662,
-     "precio_sobre_numero_graham": 0.7301767592343869,
-     "per_justo_formula": 28.663282571912013,
+     "precio_sobre_valor_intrinseco": 0.38804414746162924,
+     "margen_seguridad": 0.6119558525383708,
+     "precio_sobre_numero_graham": 0.732917808362607,
+     "per_justo_formula": 28.566610455311974,
      "g_usado": 15,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 46.900001525878906,
-    "market_cap_usd": 323619817368.27313,
+    "precio": 46.88999938964844,
+    "market_cap_usd": 323550801804.4466,
     "sector": "Financial Services",
     "industria": "Banks - Diversified",
-    "rend_div": 2.5586353112117775,
+    "rend_div": 2.5591810953721517,
     "racha_dividendos": 41,
     "tipo": "ACCION",
     "es_financiera": true,
     "ventas_usd": 114874998784.0,
-    "per": 11.0,
+    "per": 11.085106,
     "ganancia_ttm_positiva": true,
-    "per_forward": 9.017966,
-    "pb": 1.0905506585305196,
-    "ptbv": 1.4210804879868666,
+    "per_forward": 9.087738,
+    "pb": 1.0903180863438346,
+    "ptbv": 1.4207774265986026,
     "liquidez_corriente": null,
     "capital_trabajo_usd": null,
     "deuda_lp_usd": 313641000000.0,
@@ -7883,11 +7898,11 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 1.2836336432473234,
     "deuda_neta_ebitda": null,
-    "caja_neta_pct": -0.3789508349559526,
+    "caja_neta_pct": -0.3790316677197448,
     "patrimonio_activos": 0.08657369481145397,
     "roe": 0.1073,
     "margen_neto": 0.28064,
-    "inst_pct": 0.71801,
+    "inst_pct": 0.71803004,
     "payout": 0.2762,
     "inventario_brecha_pp": null,
     "edgar": {
@@ -7968,11 +7983,11 @@
      "largo_plazo": null
     },
     "crec_lynch": 15.879445451176812,
-    "per_eff": 11.0,
-    "peg": 0.6927194047059622,
-    "div_ajustado": 1.6761891602171446,
-    "per_3a": 11.587232531357124,
-    "per_normalizado": 12.010257408281927,
+    "per_eff": 11.085106,
+    "peg": 0.6980789117656808,
+    "div_ajustado": 1.663369438826202,
+    "per_3a": 11.584761423769079,
+    "per_normalizado": 12.007696085883703,
     "ciclo_ratio": 1.1416839344067609,
     "ciclo_anios": 7,
     "alertas": []
@@ -7986,11 +8001,11 @@
    "sector": "Financial Services",
    "industria": "Capital Markets",
    "moneda": "ARS",
-   "precio": 235.25,
-   "fecha_precio": "2026-12-22",
-   "var_dia": -0.0031779661016949623,
-   "ret_ytd": -0.19084767691814997,
-   "ret_1a": -0.20385429820782652,
+   "precio": 241.25,
+   "fecha_precio": "2026-12-23",
+   "var_dia": 0.025504782146652527,
+   "ret_ytd": -0.17021042319448965,
+   "ret_1a": -0.17517494957842028,
    "max_52": 346.4837341308594,
    "min_52": 187.75,
    "senal": "VENDER",
@@ -8013,7 +8028,7 @@
      {
       "nombre": "Caja neta / capitalización",
       "estado": "cumple",
-      "valor": "90,4%",
+      "valor": "88,1%",
       "umbral": "> 0%",
       "nota": "Lynch descuenta la caja neta del precio: PER efectivo = PER × (1 − caja neta/cap.)",
       "informativo": true
@@ -8021,7 +8036,7 @@
      {
       "nombre": "Tenencia institucional",
       "estado": "cumple",
-      "valor": "4,8%",
+      "valor": "4,7%",
       "umbral": "< 40% (poco seguida)",
       "nota": "Lynch prefería empresas poco cubiertas por institucionales",
       "informativo": true
@@ -8031,13 +8046,13 @@
    },
    "graham": {
     "senal": "VENDER",
-    "motivo": "PER 9,5 > PER justo de la fórmula (6,3, g=0,0%, AAA=5,9%) y no cumple los límites de precio",
+    "motivo": "PER 9,7 > PER justo de la fórmula (6,3, g=0,0%, AAA=5,9%) y no cumple los límites de precio",
     "defensivo": {
      "checks": [
       {
        "nombre": "1. Tamaño: ventas anuales",
        "estado": "no cumple",
-       "valor": "USD 177 M",
+       "valor": "USD 176 M",
        "umbral": "≥ USD 2.000 M",
        "nota": "",
        "informativo": false
@@ -8085,21 +8100,21 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "cumple",
-       "valor": "8,9",
+       "valor": "9,1",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
       },
       {
        "nombre": "7. P/VL o PER × P/VL",
-       "estado": "cumple",
-       "valor": "P/VL 2,46 · PER×P/VL 21,9",
+       "estado": "no cumple",
+       "valor": "P/VL 2,52 · PER×P/VL 23,0",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
       }
      ],
-     "cumple": 3,
+     "cumple": 2,
      "aplicables": 8
     },
     "emprendedor": {
@@ -8131,7 +8146,7 @@
       {
        "nombre": "E4. Paga dividendo actualmente",
        "estado": "cumple",
-       "valor": "11,2%",
+       "valor": "11,0%",
        "umbral": "> 0",
        "nota": "",
        "informativo": false
@@ -8147,7 +8162,7 @@
       {
        "nombre": "E6. Precio / valor contable tangible",
        "estado": "no cumple",
-       "valor": "3,14",
+       "valor": "3,22",
        "umbral": "≤ 1,2",
        "nota": "",
        "informativo": false
@@ -8157,43 +8172,43 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 1.4941532422459893,
-     "margen_seguridad": -0.49415324224598933,
-     "precio_sobre_numero_graham": 1.0167028991916598,
-     "per_justo_formula": 6.328257191201354,
+     "precio_sobre_valor_intrinseco": 1.5374466823529407,
+     "margen_seguridad": -0.5374466823529407,
+     "precio_sobre_numero_graham": 1.042633718202781,
+     "per_justo_formula": 6.30691399662732,
      "g_usado": 0.0,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "ARS",
     "moneda_balance": "ARS",
-    "precio": 235.25,
-    "market_cap_usd": 1101222716.2630608,
+    "precio": 241.25,
+    "market_cap_usd": 1127922676.0564764,
     "sector": "Financial Services",
     "industria": "Capital Markets",
-    "rend_div": 11.249640807651435,
+    "rend_div": 10.983342176165802,
     "racha_dividendos": 9,
     "tipo": "ACCION",
     "es_financiera": false,
-    "ventas_usd": 176695911.5328826,
-    "per": 9.455386,
+    "ventas_usd": 176478973.6427256,
+    "per": 9.696544,
     "ganancia_ttm_positiva": true,
-    "per_forward": 4.503254,
-    "pb": 2.459752321857229,
-    "ptbv": 3.1411294038606075,
+    "per_forward": 4.6181087,
+    "pb": 2.5224878144729206,
+    "ptbv": 3.2212432831198163,
     "liquidez_corriente": 1.2454225548655231,
-    "capital_trabajo_usd": 300019370.00614625,
+    "capital_trabajo_usd": 299651022.0994475,
     "deuda_lp_usd": 0.0,
     "deuda_lp_sobre_ct": 0.0,
     "patrimonio_negativo": false,
     "deuda_patrimonio": 9.781681853316933e-06,
     "deuda_neta_ebitda": -8.717881766480135,
-    "caja_neta_pct": 0.903737468518757,
+    "caja_neta_pct": 0.8812610803445572,
     "patrimonio_activos": 0.26530192665048025,
     "roe": 0.23246,
     "margen_neto": 0.51574004,
-    "inst_pct": 0.04836,
+    "inst_pct": 0.04679,
     "payout": 1.1773,
     "inventario_brecha_pp": null,
     "edgar": null,
@@ -8235,12 +8250,12 @@
      "largo_plazo": null
     },
     "crec_lynch": null,
-    "per_eff": 1.8910771999999998,
+    "per_eff": 1.9393087999999994,
     "peg": null,
     "div_ajustado": null,
-    "per_3a": 8.920450384787852,
-    "per_normalizado": 11.561060242911493,
-    "ciclo_ratio": 0.9567136469403993,
+    "per_3a": 9.136733306576126,
+    "per_normalizado": 11.841366705079727,
+    "ciclo_ratio": 0.955539044550049,
     "ciclo_anios": 4,
     "alertas": [
      "Balances en ARS: crecimiento medido en USD (tipo de cambio de cada cierre), aproximado"
@@ -8257,13 +8272,13 @@
    "sector": "ETF",
    "industria": "Large Value",
    "moneda": "USD",
-   "precio": 497.3800048828125,
-   "fecha_precio": "2026-12-21",
-   "var_dia": 0.004118400613727813,
-   "ret_ytd": 0.05012987652290968,
-   "ret_1a": 0.048864086262206285,
-   "max_52": 539.138427734375,
-   "min_52": 446.55389404296875,
+   "precio": 500.1700134277344,
+   "fecha_precio": "2026-12-23",
+   "var_dia": 0.00613537644935791,
+   "ret_ytd": 0.056020553958167296,
+   "ret_1a": 0.04803877653137412,
+   "max_52": 539.1384887695312,
+   "min_52": 446.5539245605469,
    "senal": "N/A",
    "motivo": "ETF: Lynch y Graham evalúan empresas, no índices",
    "lynch": null,
@@ -8271,14 +8286,14 @@
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 497.3800048828125,
+    "precio": 500.1700134277344,
     "market_cap_usd": null,
     "sector": null,
     "industria": null,
-    "rend_div": 1.4574369554135844,
+    "rend_div": 1.4493071966313213,
     "racha_dividendos": 29,
     "tipo": "ETF",
-    "per": 19.267727,
+    "per": 19.38594,
     "alertas": []
    },
    "alertas": []
@@ -8290,12 +8305,12 @@
    "sector": "Consumer Cyclical",
    "industria": "Footwear & Accessories",
    "moneda": "USD",
-   "precio": 32.38999938964844,
-   "fecha_precio": "2026-12-21",
-   "var_dia": 0.020157461091289353,
-   "ret_ytd": -0.47220500031391044,
-   "ret_1a": -0.42725568339952624,
-   "max_52": 63.863338470458984,
+   "precio": 33.0099983215332,
+   "fecha_precio": "2026-12-23",
+   "var_dia": 0.011955836984017365,
+   "ret_ytd": -0.4621021184915639,
+   "ret_1a": -0.40234613061872637,
+   "max_52": 63.86334228515625,
    "min_52": 31.75,
    "senal": "VENDER",
    "motivo": "Lynch y Graham coinciden: vender",
@@ -8304,7 +8319,7 @@
     "categoria_nombre": "Crecimiento lento",
     "categoria_motivo": "Crecimiento de ganancias estimado -4,6% < 7%",
     "senal": "VENDER",
-    "motivo": "PEG s/d y (crec.+div.)/PER 0,03: paga demasiado por un crecimiento de -4,6%",
+    "motivo": "PEG s/d y (crec.+div.)/PER 0,02: paga demasiado por un crecimiento de -4,6%",
     "checks": [
      {
       "nombre": "Deuda / patrimonio",
@@ -8325,7 +8340,7 @@
      {
       "nombre": "Caja neta / capitalización",
       "estado": "no cumple",
-      "valor": "-5,6%",
+      "valor": "-5,5%",
       "umbral": "> 0%",
       "nota": "Lynch descuenta la caja neta del precio: PER efectivo = PER × (1 − caja neta/cap.)",
       "informativo": true
@@ -8343,15 +8358,15 @@
       "estado": "sin datos",
       "valor": "s/d",
       "umbral": "≤ 1 compra · > 2 venta",
-      "nota": "PER 18,3 → efectivo 18,3 · crecimiento -4,6%",
+      "nota": "PER 18,5 → efectivo 18,5 · crecimiento -4,6%",
       "informativo": false
      },
      {
       "nombre": "(Crecimiento + dividendo) / PER",
       "estado": "no cumple",
-      "valor": "0,03",
+      "valor": "0,02",
       "umbral": "≥ 2 compra · < 1 venta",
-      "nota": "Rend. dividendo 5,1%",
+      "nota": "Rend. dividendo 5,0%",
       "informativo": false
      }
     ],
@@ -8359,7 +8374,7 @@
    },
    "graham": {
     "senal": "VENDER",
-    "motivo": "PER 18,3 > PER justo de la fórmula (6,3, g=0,0%, AAA=5,9%) y no cumple los límites de precio",
+    "motivo": "PER 18,5 > PER justo de la fórmula (6,3, g=0,0%, AAA=5,9%) y no cumple los límites de precio",
     "defensivo": {
      "checks": [
       {
@@ -8413,7 +8428,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "cumple",
-       "valor": "12,0",
+       "valor": "12,2",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -8421,7 +8436,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 3,16 · PER×P/VL 37,9",
+       "valor": "P/VL 3,22 · PER×P/VL 39,4",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -8459,7 +8474,7 @@
       {
        "nombre": "E4. Paga dividendo actualmente",
        "estado": "cumple",
-       "valor": "5,1%",
+       "valor": "5,0%",
        "umbral": "> 0",
        "nota": "",
        "informativo": false
@@ -8475,7 +8490,7 @@
       {
        "nombre": "E6. Precio / valor contable tangible",
        "estado": "no cumple",
-       "valor": "3,27",
+       "valor": "3,33",
        "umbral": "≤ 1,2",
        "nota": "",
        "informativo": false
@@ -8485,31 +8500,31 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 2.895875032620321,
-     "margen_seguridad": -1.8958750326203209,
-     "precio_sobre_numero_graham": 1.6045277419479267,
-     "per_justo_formula": 6.328257191201354,
+     "precio_sobre_valor_intrinseco": 2.9404147590909084,
+     "margen_seguridad": -1.9404147590909084,
+     "precio_sobre_numero_graham": 1.629465935962371,
+     "per_justo_formula": 6.30691399662732,
      "g_usado": 0.0,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 32.38999938964844,
-    "market_cap_usd": 48109151061.89072,
+    "precio": 33.0099983215332,
+    "market_cap_usd": 49030039106.958595,
     "sector": "Consumer Cyclical",
     "industria": "Footwear & Accessories",
-    "rend_div": 5.063291234652291,
+    "rend_div": 4.968191709752948,
     "racha_dividendos": 40,
     "tipo": "ACCION",
     "es_financiera": false,
     "ventas_usd": 44487000064.0,
-    "per": 18.325842,
+    "per": 18.544943,
     "ganancia_ttm_positiva": true,
-    "per_forward": 25.447197,
-    "pb": 3.160916626931059,
-    "ptbv": 3.2680627037491146,
+    "per_forward": 25.75144,
+    "pb": 3.2214217547278974,
+    "ptbv": 3.3306187831640917,
     "liquidez_corriente": 2.0749408361819617,
     "capital_trabajo_usd": 12264000000.0,
     "deuda_lp_usd": 5893000000.0,
@@ -8517,11 +8532,11 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 0.7274638633377135,
     "deuda_neta_ebitda": 0.5727600162373736,
-    "caja_neta_pct": -0.05620552307234438,
+    "caja_neta_pct": -0.055149864231216456,
     "patrimonio_activos": 0.4027094247764195,
     "roe": 0.19188999,
     "margen_neto": 0.063930005,
-    "inst_pct": 0.83633006,
+    "inst_pct": 0.83641,
     "payout": 0.7885,
     "inventario_brecha_pp": -0.03195225246481748,
     "inventario_crec": 0.16023501134998508,
@@ -8604,11 +8619,11 @@
      "largo_plazo": null
     },
     "crec_lynch": -4.584834906282368,
-    "per_eff": 18.325842,
+    "per_eff": 18.544943,
     "peg": null,
-    "div_ajustado": 0.026108286231537017,
-    "per_3a": 12.000287119453908,
-    "per_normalizado": 10.721896826808718,
+    "div_ajustado": 0.020671770383472187,
+    "per_3a": 12.229992294077974,
+    "per_normalizado": 10.927131514811364,
     "ciclo_ratio": 0.6338310675284154,
     "ciclo_anios": 7,
     "alertas": []
@@ -8622,11 +8637,11 @@
    "sector": "Financial Services",
    "industria": "Credit Services",
    "moneda": "USD",
-   "precio": 299.5299987792969,
-   "fecha_precio": "2026-12-21",
-   "var_dia": -0.008900808783472325,
-   "ret_ytd": -0.1812333321737961,
-   "ret_1a": -0.19549880923155993,
+   "precio": 302.5400085449219,
+   "fecha_precio": "2026-12-23",
+   "var_dia": 0.007492756788354482,
+   "ret_ytd": -0.17300545624828312,
+   "ret_1a": -0.19949072019851177,
    "max_52": 380.1317138671875,
    "min_52": 289.07000732421875,
    "senal": "COMPRAR",
@@ -8636,7 +8651,7 @@
     "categoria_nombre": "Crecimiento rápido",
     "categoria_motivo": "Crecimiento de ganancias estimado 21,0% ≥ 18%",
     "senal": "COMPRAR",
-    "motivo": "PEG 0,80 ≤ 1: el precio no refleja el crecimiento",
+    "motivo": "PEG 0,81 ≤ 1: el precio no refleja el crecimiento",
     "checks": [
      {
       "nombre": "Solidez (bancos): patrimonio / activos",
@@ -8649,7 +8664,7 @@
      {
       "nombre": "Caja neta / capitalización",
       "estado": "no cumple",
-      "valor": "-8,4%",
+      "valor": "-8,3%",
       "umbral": "> 0%",
       "nota": "Lynch descuenta la caja neta del precio: PER efectivo = PER × (1 − caja neta/cap.)",
       "informativo": true
@@ -8665,9 +8680,9 @@
      {
       "nombre": "PEG (PER efectivo / crecimiento)",
       "estado": "cumple",
-      "valor": "0,80",
+      "valor": "0,81",
       "umbral": "≤ 1 compra · > 2 venta",
-      "nota": "PER 16,9 → efectivo 16,9 · crecimiento 21,0%",
+      "nota": "PER 17,0 → efectivo 17,0 · crecimiento 21,0%",
       "informativo": false
      }
     ],
@@ -8675,7 +8690,7 @@
    },
    "graham": {
     "senal": "MANTENER",
-    "motivo": "Margen de seguridad 41,0% según la fórmula; no cumple PER ≤ 15 / P/VL",
+    "motivo": "Margen de seguridad 40,3% según la fórmula; no cumple PER ≤ 15 / P/VL",
     "defensivo": {
      "checks": [
       {
@@ -8729,7 +8744,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "no cumple",
-       "valor": "20,5",
+       "valor": "20,7",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -8737,7 +8752,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 5,61 · PER×P/VL 115,2",
+       "valor": "P/VL 5,67 · PER×P/VL 117,6",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -8791,7 +8806,7 @@
       {
        "nombre": "E6. Precio / valor contable tangible",
        "estado": "no cumple",
-       "valor": "6,51",
+       "valor": "6,58",
        "umbral": "≤ 1,2",
        "nota": "",
        "informativo": false
@@ -8801,31 +8816,31 @@
      "aplicables": 4
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 0.5902236409090909,
-     "margen_seguridad": 0.40977635909090915,
-     "precio_sobre_numero_graham": 2.053965224290937,
-     "per_justo_formula": 28.663282571912013,
+     "precio_sobre_valor_intrinseco": 0.5966583969303424,
+     "margen_seguridad": 0.4033416030696576,
+     "precio_sobre_numero_graham": 2.071978753695647,
+     "per_justo_formula": 28.566610455311974,
      "g_usado": 15,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 299.5299987792969,
-    "market_cap_usd": 200850444162.23816,
+    "precio": 302.5400085449219,
+    "market_cap_usd": 202868807265.81442,
     "sector": "Financial Services",
     "industria": "Credit Services",
-    "rend_div": 1.225252901197443,
+    "rend_div": 1.2130627012443775,
     "racha_dividendos": 50,
     "tipo": "ACCION",
     "es_financiera": true,
     "ventas_usd": 72851996672.0,
-    "per": 16.917747,
+    "per": 17.044508,
     "ganancia_ttm_positiva": true,
-    "per_forward": 14.862156,
-    "pb": 5.6108177825582635,
-    "ptbv": 6.513927617637613,
+    "per_forward": 14.973515,
+    "pb": 5.667201365081276,
+    "ptbv": 6.579386627288526,
     "liquidez_corriente": null,
     "capital_trabajo_usd": null,
     "deuda_lp_usd": 58538000000.0,
@@ -8833,11 +8848,11 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 1.6748051512696596,
     "deuda_neta_ebitda": null,
-    "caja_neta_pct": -0.08375386009309459,
+    "caja_neta_pct": -0.0829205841288282,
     "patrimonio_activos": 0.11537184755458867,
     "roe": 0.35933998,
     "margen_neto": 0.16823,
-    "inst_pct": 0.64597,
+    "inst_pct": 0.64595,
     "payout": 0.1532,
     "inventario_brecha_pp": null,
     "edgar": {
@@ -8898,11 +8913,11 @@
      "largo_plazo": null
     },
     "crec_lynch": 21.033382911515858,
-    "per_eff": 16.917747,
-    "peg": 0.8043283893594438,
-    "div_ajustado": 1.315697404194146,
-    "per_3a": 20.53965545700554,
-    "per_normalizado": 25.65420606407684,
+    "per_eff": 17.044508,
+    "peg": 0.8103550471031489,
+    "div_ajustado": 1.3051972877574545,
+    "per_3a": 20.7460601921681,
+    "per_normalizado": 25.91200735093608,
     "ciclo_ratio": 1.5444858366542586,
     "ciclo_anios": 7,
     "alertas": []
@@ -8916,11 +8931,11 @@
    "sector": "Financial Services",
    "industria": "Credit Services",
    "moneda": "USD",
-   "precio": 658.989990234375,
-   "fecha_precio": "2026-12-21",
-   "var_dia": 0.006398904275378481,
-   "ret_ytd": 0.16176111705788387,
-   "ret_1a": 0.1590203158531025,
+   "precio": 673.3699951171875,
+   "fecha_precio": "2026-12-23",
+   "var_dia": 0.005209873722063829,
+   "ret_ytd": 0.18711223131382648,
+   "ret_1a": 0.17584551411894678,
    "max_52": 677.4299926757812,
    "min_52": 470.0482482910156,
    "senal": "VENDER",
@@ -8930,7 +8945,7 @@
     "categoria_nombre": "Crecimiento rápido",
     "categoria_motivo": "Crecimiento de ganancias estimado 18,3% ≥ 18%",
     "senal": "MANTENER",
-    "motivo": "PEG 1,91 entre 1 y 2",
+    "motivo": "PEG 1,92 entre 1 y 2",
     "checks": [
      {
       "nombre": "Deuda / patrimonio",
@@ -8959,9 +8974,9 @@
      {
       "nombre": "PEG (PER efectivo / crecimiento)",
       "estado": "no cumple",
-      "valor": "1,91",
+      "valor": "1,92",
       "umbral": "≤ 1 compra · > 2 venta",
-      "nota": "PER 35,1 → efectivo 35,1 · crecimiento 18,3%",
+      "nota": "PER 35,2 → efectivo 35,2 · crecimiento 18,3%",
       "informativo": false
      }
     ],
@@ -8969,7 +8984,7 @@
    },
    "graham": {
     "senal": "VENDER",
-    "motivo": "PER 35,1 > PER justo de la fórmula (28,7, g=15,0%, AAA=5,9%) y no cumple los límites de precio",
+    "motivo": "PER 35,2 > PER justo de la fórmula (28,6, g=15,0%, AAA=5,9%) y no cumple los límites de precio",
     "defensivo": {
      "checks": [
       {
@@ -9023,7 +9038,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "no cumple",
-       "valor": "44,1",
+       "valor": "45,1",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -9031,7 +9046,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 85,01 · PER×P/VL 3.750,7",
+       "valor": "P/VL 86,87 · PER×P/VL 3.916,2",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -9095,30 +9110,30 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 1.2229547649350647,
-     "margen_seguridad": -0.22295476493506472,
-     "precio_sobre_numero_graham": 11.508558186968894,
-     "per_justo_formula": 28.663282571912013,
+     "precio_sobre_valor_intrinseco": 1.2334863128099172,
+     "margen_seguridad": -0.23348631280991716,
+     "precio_sobre_numero_graham": 11.663711158039618,
+     "per_justo_formula": 28.566610455311974,
      "g_usado": 15,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 658.989990234375,
-    "market_cap_usd": 574096348916.7253,
+    "precio": 673.3699951171875,
+    "market_cap_usd": 586623872866.2102,
     "sector": "Financial Services",
     "industria": "Credit Services",
-    "rend_div": 0.5280808588249285,
+    "rend_div": 0.5168035441487664,
     "racha_dividendos": 21,
     "tipo": "ACCION",
     "es_financiera": false,
     "ventas_usd": 36288000000.0,
-    "per": 35.053898,
+    "per": 35.236523,
     "ganancia_ttm_positiva": true,
-    "per_forward": 28.889431,
-    "pb": 85.01352716077675,
+    "per_forward": 29.03994,
+    "pb": 86.868632143671,
     "ptbv": null,
     "liquidez_corriente": 1.01173747726897,
     "capital_trabajo_usd": 284000000.0,
@@ -9127,11 +9142,11 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 3.544794905967718,
     "deuda_neta_ebitda": 0.5850883619637429,
-    "caja_neta_pct": -0.023469928045047453,
+    "caja_neta_pct": -0.022968720884417503,
     "patrimonio_activos": 0.11613269359748234,
     "roe": 2.31366,
     "margen_neto": 0.46732,
-    "inst_pct": 0.91507006,
+    "inst_pct": 0.91504997,
     "payout": 0.17629999,
     "inventario_brecha_pp": null,
     "edgar": {
@@ -9212,11 +9227,11 @@
      "largo_plazo": null
     },
     "crec_lynch": 18.305011274803054,
-    "per_eff": 35.053898,
-    "peg": 1.9149891509901376,
-    "div_ajustado": 0.5372609954427318,
-    "per_3a": 44.11940074160863,
-    "per_normalizado": 55.673419536692535,
+    "per_eff": 35.236523,
+    "peg": 1.9249659271449486,
+    "div_ajustado": 0.5341564154599426,
+    "per_3a": 45.08214305911393,
+    "per_normalizado": 56.88828546975702,
     "ciclo_ratio": 1.64451464882313,
     "ciclo_anios": 7,
     "alertas": []
@@ -9230,13 +9245,13 @@
    "sector": "Financial Services",
    "industria": "Credit Services",
    "moneda": "USD",
-   "precio": 432.70001220703125,
-   "fecha_precio": "2026-12-21",
-   "var_dia": 0.01048555811763241,
-   "ret_ytd": 0.2434891998692903,
-   "ret_1a": 0.24868748224333936,
-   "max_52": 439.7200012207031,
-   "min_52": 293.81787109375,
+   "precio": 440.760009765625,
+   "fecha_precio": "2026-12-23",
+   "var_dia": 0.004649910054808748,
+   "ret_ytd": 0.2666519445707829,
+   "ret_1a": 0.25708158204639675,
+   "max_52": 440.760009765625,
+   "min_52": 293.8179016113281,
    "senal": "VENDER",
    "motivo": "Lynch y Graham coinciden: vender",
    "lynch": {
@@ -9244,7 +9259,7 @@
     "categoria_nombre": "Estable (stalwart)",
     "categoria_motivo": "Crecimiento de ganancias estimado 14,0% entre 7% y 18%",
     "senal": "VENDER",
-    "motivo": "PEG 2,52 y (crec.+div.)/PER 0,41: paga demasiado por un crecimiento de 14,0%",
+    "motivo": "PEG 2,54 y (crec.+div.)/PER 0,41: paga demasiado por un crecimiento de 14,0%",
     "checks": [
      {
       "nombre": "Deuda / patrimonio",
@@ -9265,7 +9280,7 @@
      {
       "nombre": "Tenencia institucional",
       "estado": "no cumple",
-      "valor": "89,8%",
+      "valor": "89,9%",
       "umbral": "< 40% (poco seguida)",
       "nota": "Lynch prefería empresas poco cubiertas por institucionales",
       "informativo": true
@@ -9273,9 +9288,9 @@
      {
       "nombre": "PEG (PER efectivo / crecimiento)",
       "estado": "no cumple",
-      "valor": "2,52",
+      "valor": "2,54",
       "umbral": "≤ 1 compra · > 2 venta",
-      "nota": "PER 35,2 → efectivo 35,2 · crecimiento 14,0%",
+      "nota": "PER 35,4 → efectivo 35,4 · crecimiento 14,0%",
       "informativo": false
      },
      {
@@ -9291,7 +9306,7 @@
    },
    "graham": {
     "senal": "VENDER",
-    "motivo": "PER 35,2 > PER justo de la fórmula (27,1, g=14,0%, AAA=5,9%) y no cumple los límites de precio",
+    "motivo": "PER 35,4 > PER justo de la fórmula (27,0, g=14,0%, AAA=5,9%) y no cumple los límites de precio",
     "defensivo": {
      "checks": [
       {
@@ -9345,7 +9360,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "no cumple",
-       "valor": "38,2",
+       "valor": "38,9",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -9353,7 +9368,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 22,34 · PER×P/VL 854,0",
+       "valor": "P/VL 22,76 · PER×P/VL 886,1",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -9417,30 +9432,30 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 1.2996382652245526,
-     "margen_seguridad": -0.2996382652245526,
-     "precio_sobre_numero_graham": 5.914925693670292,
-     "per_justo_formula": 27.114126247976742,
+     "precio_sobre_valor_intrinseco": 1.3101000117752988,
+     "margen_seguridad": -0.3101000117752988,
+     "precio_sobre_numero_graham": 5.9836241937728465,
+     "per_justo_formula": 27.02267894191274,
      "g_usado": 13.959600696084381,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 432.70001220703125,
-    "market_cap_usd": 806682278012.9923,
+    "precio": 440.760009765625,
+    "market_cap_usd": 821708539678.047,
     "sector": "Financial Services",
     "industria": "Credit Services",
-    "rend_div": 0.644788518902349,
+    "rend_div": 0.6329975356620008,
     "racha_dividendos": 19,
     "tipo": "ACCION",
     "es_financiera": false,
     "ventas_usd": 45902999552.0,
-    "per": 35.238556,
+    "per": 35.402412,
     "ganancia_ttm_positiva": true,
-    "per_forward": 25.580372,
-    "pb": 22.33896258793698,
+    "per_forward": 25.699318,
+    "pb": 22.75507572977893,
     "ptbv": null,
     "liquidez_corriente": 0.9651133341775358,
     "capital_trabajo_usd": -1102000000.0,
@@ -9449,11 +9464,11 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 0.6111988036886268,
     "deuda_neta_ebitda": 0.2508793969849246,
-    "caja_neta_pct": -0.009902287700773496,
+    "caja_neta_pct": -0.009721208450784474,
     "patrimonio_activos": 0.38269393810936836,
     "roe": 0.63507,
     "margen_neto": 0.51203996,
-    "inst_pct": 0.89849997,
+    "inst_pct": 0.89851,
     "payout": 0.2175,
     "inventario_brecha_pp": null,
     "edgar": {
@@ -9534,11 +9549,11 @@
      "largo_plazo": null
     },
     "crec_lynch": 13.959600696084381,
-    "per_eff": 35.238556,
-    "peg": 2.52432406679686,
-    "div_ajustado": 0.41444346399968063,
-    "per_3a": 38.22836796523145,
-    "per_normalizado": 47.56701888680964,
+    "per_eff": 35.402412,
+    "peg": 2.5360619383568936,
+    "div_ajustado": 0.4121922040720385,
+    "per_3a": 38.940456820695694,
+    "per_normalizado": 48.45306100264783,
     "ciclo_ratio": 1.374620870948177,
     "ciclo_anios": 7,
     "alertas": [
@@ -9556,11 +9571,11 @@
    "sector": "ETF",
    "industria": "Large Blend",
    "moneda": "USD",
-   "precio": 731.47998046875,
-   "fecha_precio": "2026-12-21",
-   "var_dia": 0.005622796213788028,
-   "ret_ytd": 0.08458001937020243,
-   "ret_1a": 0.08669943475991237,
+   "precio": 734.4400024414062,
+   "fecha_precio": "2026-12-23",
+   "var_dia": 0.007877027773047773,
+   "ret_ytd": 0.08896900179104694,
+   "ret_1a": 0.07940824384286271,
    "max_52": 776.5582275390625,
    "min_52": 626.7413330078125,
    "senal": "N/A",
@@ -9570,14 +9585,14 @@
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 731.47998046875,
+    "precio": 734.4400024414062,
     "market_cap_usd": null,
     "sector": null,
     "industria": null,
-    "rend_div": 1.083693362998149,
+    "rend_div": 1.079325741197276,
     "racha_dividendos": 34,
     "tipo": "ETF",
-    "per": 22.105698,
+    "per": 22.279825,
     "alertas": []
    },
    "alertas": []
@@ -9589,13 +9604,13 @@
    "sector": "ETF",
    "industria": "Large Growth",
    "moneda": "USD",
-   "precio": 677.989990234375,
-   "fecha_precio": "2026-12-21",
-   "var_dia": 0.0018780837466791933,
-   "ret_ytd": 0.1093524579211198,
-   "ret_1a": 0.10584944435191579,
+   "precio": 677.260009765625,
+   "fecha_precio": "2026-12-23",
+   "var_dia": 0.012059366240943392,
+   "ret_ytd": 0.10815803670708068,
+   "ret_1a": 0.09426393032672031,
    "max_52": 758.3365478515625,
-   "min_52": 556.1161499023438,
+   "min_52": 556.1162109375,
    "senal": "N/A",
    "motivo": "ETF: Lynch y Graham evalúan empresas, no índices",
    "lynch": null,
@@ -9603,14 +9618,14 @@
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 677.989990234375,
+    "precio": 677.260009765625,
     "market_cap_usd": null,
     "sector": null,
     "industria": null,
-    "rend_div": 0.5129869246001239,
+    "rend_div": 0.5135398443507109,
     "racha_dividendos": 24,
     "tipo": "ETF",
-    "per": 25.134224,
+    "per": 25.437326,
     "alertas": []
    },
    "alertas": []
@@ -9622,21 +9637,21 @@
    "sector": "Energy",
    "industria": "Oil & Gas E&P",
    "moneda": "USD",
-   "precio": 50.40999984741211,
-   "fecha_precio": "2026-12-21",
-   "var_dia": 0.0005954501520617494,
-   "ret_ytd": 0.03596383077450982,
-   "ret_1a": 0.08665661803523772,
+   "precio": 52.060001373291016,
+   "fecha_precio": "2026-12-22",
+   "var_dia": 0.03273163124128864,
+   "ret_ytd": 0.06987261686273372,
+   "ret_1a": 0.11764704437136442,
    "max_52": 79.25,
    "min_52": 43.880001068115234,
-   "senal": "MANTENER",
-   "motivo": "Lynch y Graham coinciden: mantener",
+   "senal": "VENDER",
+   "motivo": "Lynch vender · Graham mantener",
    "lynch": {
     "categoria": "ciclica",
     "categoria_nombre": "Cíclica",
     "categoria_motivo": "Industria cíclica (Oil & Gas E&P) con ganancias volátiles en el ciclo",
-    "senal": "MANTENER",
-    "motivo": "PER normalizado 21,8 pero ganancias en zona de pico: PER bajo engañoso",
+    "senal": "VENDER",
+    "motivo": "PER normalizado 22,5 > 22 y ganancias en zona de pico",
     "checks": [
      {
       "nombre": "Deuda / patrimonio",
@@ -9649,7 +9664,7 @@
      {
       "nombre": "Caja neta / capitalización",
       "estado": "no cumple",
-      "valor": "-53,1%",
+      "valor": "-51,4%",
       "umbral": "> 0%",
       "nota": "Lynch descuenta la caja neta del precio: PER efectivo = PER × (1 − caja neta/cap.)",
       "informativo": true
@@ -9665,7 +9680,7 @@
      {
       "nombre": "PER normalizado (ganancia promedio 7 años)",
       "estado": "no cumple",
-      "valor": "21,8",
+      "valor": "22,5",
       "umbral": "≤ 12 compra · > 22 venta",
       "nota": "",
       "informativo": false
@@ -9683,7 +9698,7 @@
    },
    "graham": {
     "senal": "MANTENER",
-    "motivo": "Margen de seguridad 70,3% según la fórmula; no cumple PER ≤ 15 / P/VL",
+    "motivo": "Margen de seguridad 70,6% según la fórmula; no cumple PER ≤ 15 / P/VL",
     "defensivo": {
      "checks": [
       {
@@ -9737,7 +9752,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "cumple",
-       "valor": "10,4",
+       "valor": "10,8",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -9745,7 +9760,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "cumple",
-       "valor": "P/VL 1,55 · PER×P/VL 16,2",
+       "valor": "P/VL 1,60 · PER×P/VL 17,2",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -9799,7 +9814,7 @@
       {
        "nombre": "E6. Precio / valor contable tangible",
        "estado": "no cumple",
-       "valor": "1,57",
+       "valor": "1,62",
        "umbral": "≤ 1,2",
        "nota": "",
        "informativo": false
@@ -9809,19 +9824,19 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 0.2965312615617996,
-     "margen_seguridad": 0.7034687384382003,
-     "precio_sobre_numero_graham": 0.7118406060460831,
-     "per_justo_formula": 24.762098138747884,
+     "precio_sobre_valor_intrinseco": 0.29359123094216366,
+     "margen_seguridad": 0.7064087690578363,
+     "precio_sobre_numero_graham": 0.7185866988913288,
+     "per_justo_formula": 24.67858347386172,
      "g_usado": 12.379999999999999,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 50.40999984741211,
-    "market_cap_usd": 5532870947.180124,
+    "precio": 52.060001373291016,
+    "market_cap_usd": 5713970453.507907,
     "sector": "Energy",
     "industria": "Oil & Gas E&P",
     "rend_div": 0.0,
@@ -9829,11 +9844,11 @@
     "tipo": "ACCION",
     "es_financiera": false,
     "ventas_usd": 4113947904.0,
-    "per": 7.3427362,
+    "per": 7.2454157,
     "ganancia_ttm_positiva": true,
-    "per_forward": 4.48041,
-    "pb": 1.552709137141715,
-    "ptbv": 1.5691186801456125,
+    "per_forward": 4.4210267,
+    "pb": 1.6035317319376978,
+    "ptbv": 1.620478384909538,
     "liquidez_corriente": 0.7198971266848375,
     "capital_trabajo_usd": -517222000.0,
     "deuda_lp_usd": 3078038000.0,
@@ -9841,11 +9856,11 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 1.0454587039333034,
     "deuda_neta_ebitda": 1.1554944185837732,
-    "caja_neta_pct": -0.5306125929968168,
+    "caja_neta_pct": -0.5137952714119574,
     "patrimonio_activos": 0.36472390022678525,
     "roe": 0.26751,
     "margen_neto": 0.19655001,
-    "inst_pct": 0.63787997,
+    "inst_pct": 0.63805,
     "payout": 0.0,
     "inventario_brecha_pp": null,
     "edgar": {
@@ -9910,11 +9925,11 @@
      "largo_plazo": null
     },
     "crec_lynch": 12.379999999999999,
-    "per_eff": 7.3427362,
-    "peg": 0.5931127786752828,
-    "div_ajustado": 1.686019988025717,
-    "per_3a": 10.416194923086522,
-    "per_normalizado": 21.77986957431279,
+    "per_eff": 7.2454157,
+    "peg": 0.5852516720516963,
+    "div_ajustado": 1.708666626264108,
+    "per_3a": 10.75713324902856,
+    "per_normalizado": 22.492758717299544,
     "ciclo_ratio": 3.183013431167236,
     "ciclo_anios": 7,
     "alertas": []
@@ -9928,11 +9943,11 @@
    "sector": "Industrials",
    "industria": "Conglomerates",
    "moneda": "USD",
-   "precio": 72.18000030517578,
-   "fecha_precio": "2026-12-21",
-   "var_dia": 0.03217503203461969,
-   "ret_ytd": -0.18449894290952917,
-   "ret_1a": -0.19486894504580832,
+   "precio": 72.33000183105469,
+   "fecha_precio": "2026-12-23",
+   "var_dia": -0.008634830884366673,
+   "ret_ytd": -0.18280420195078384,
+   "ret_1a": -0.1864807237447068,
    "max_52": 89.38999938964844,
    "min_52": 60.630001068115234,
    "senal": "VENDER",
@@ -9963,7 +9978,7 @@
      {
       "nombre": "Caja neta / capitalización",
       "estado": "no cumple",
-      "valor": "-45,3%",
+      "valor": "-45,2%",
       "umbral": "> 0%",
       "nota": "Lynch descuenta la caja neta del precio: PER efectivo = PER × (1 − caja neta/cap.)",
       "informativo": true
@@ -9971,7 +9986,7 @@
      {
       "nombre": "Tenencia institucional",
       "estado": "cumple",
-      "valor": "10,0%",
+      "valor": "10,1%",
       "umbral": "< 40% (poco seguida)",
       "nota": "Lynch prefería empresas poco cubiertas por institucionales",
       "informativo": true
@@ -9997,7 +10012,7 @@
    },
    "graham": {
     "senal": "MANTENER",
-    "motivo": "Margen de seguridad 7,8% según la fórmula; no cumple PER ≤ 15 / P/VL",
+    "motivo": "Margen de seguridad 8,3% según la fórmula; no cumple PER ≤ 15 / P/VL",
     "defensivo": {
      "checks": [
       {
@@ -10051,7 +10066,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "cumple",
-       "valor": "8,9",
+       "valor": "9,0",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -10123,19 +10138,19 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 0.9223392513368983,
-     "margen_seguridad": 0.07766074866310169,
-     "precio_sobre_numero_graham": 0.4937553663213224,
-     "per_justo_formula": 6.328257191201354,
+     "precio_sobre_valor_intrinseco": 0.917469352379679,
+     "margen_seguridad": 0.08253064762032103,
+     "precio_sobre_numero_graham": 0.49212957570499216,
+     "per_justo_formula": 6.30691399662732,
      "g_usado": 0.0,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 72.18000030517578,
-    "market_cap_usd": 3869120274.25331,
+    "precio": 72.33000183105469,
+    "market_cap_usd": 3877161058.1514416,
     "sector": "Industrials",
     "industria": "Conglomerates",
     "rend_div": 0.0,
@@ -10143,11 +10158,11 @@
     "tipo": "ACCION",
     "es_financiera": false,
     "ventas_usd": 2616000000.0,
-    "per": 5.8368,
+    "per": 5.7864003,
     "ganancia_ttm_positiva": true,
-    "per_forward": 6.1340613,
-    "pb": 0.9397911766464198,
-    "ptbv": 0.9600794725194318,
+    "per_forward": 6.0810947,
+    "pb": 0.9417442453610497,
+    "ptbv": 0.9620747042559409,
     "liquidez_corriente": 2.7869615832363213,
     "capital_trabajo_usd": 1535000000.0,
     "deuda_lp_usd": 2692000000.0,
@@ -10155,11 +10170,11 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 0.6771921301918873,
     "deuda_neta_ebitda": 1.809753881731087,
-    "caja_neta_pct": -0.4530745688277437,
+    "caja_neta_pct": -0.45213494454001296,
     "patrimonio_activos": 0.5068948534843635,
     "roe": 0.17987,
     "margen_neto": 0.25841,
-    "inst_pct": 0.10012999,
+    "inst_pct": 0.10082,
     "payout": 0.0,
     "inventario_brecha_pp": -4.199050828805273,
     "inventario_crec": 2.304147465437789,
@@ -10222,11 +10237,11 @@
      "largo_plazo": null
     },
     "crec_lynch": -0.7900001,
-    "per_eff": 5.8368,
+    "per_eff": 5.7864003,
     "peg": null,
-    "div_ajustado": -0.13534815309758771,
-    "per_3a": 8.94249678178731,
-    "per_normalizado": 11.515238911468185,
+    "div_ajustado": -0.1365270390989023,
+    "per_3a": 8.961081028084996,
+    "per_normalizado": 11.53916981592691,
     "ciclo_ratio": 2.011904761904762,
     "ciclo_anios": 7,
     "alertas": [
@@ -10244,11 +10259,11 @@
    "sector": "Energy",
    "industria": "Oil & Gas Integrated",
    "moneda": "USD",
-   "precio": 37.25,
-   "fecha_precio": "2026-12-21",
-   "var_dia": 0.03128463736242604,
-   "ret_ytd": 0.030143809656733245,
-   "ret_1a": 0.04811477322516233,
+   "precio": 37.59000015258789,
+   "fecha_precio": "2026-12-23",
+   "var_dia": -0.02868218574854753,
+   "ret_ytd": 0.039546468783465016,
+   "ret_1a": 0.04678363442813693,
    "max_52": 57.61000061035156,
    "min_52": 31.450000762939453,
    "senal": "VENDER",
@@ -10303,7 +10318,7 @@
       {
        "nombre": "1. Tamaño: ventas anuales",
        "estado": "cumple",
-       "valor": "USD 20.121 M",
+       "valor": "USD 20.096 M",
        "umbral": "≥ USD 2.000 M",
        "nota": "",
        "informativo": false
@@ -10351,7 +10366,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "no cumple",
-       "valor": "519.670,4",
+       "valor": "524.413,7",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -10359,7 +10374,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 1.734,48 · PER×P/VL 901.360.160,5",
+       "valor": "P/VL 1.752,47 · PER×P/VL 919.017.809,4",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -10413,7 +10428,7 @@
       {
        "nombre": "E6. Precio / valor contable tangible",
        "estado": "no cumple",
-       "valor": "1.794,69",
+       "valor": "1.813,29",
        "umbral": "≤ 1,2",
        "nota": "",
        "informativo": false
@@ -10423,39 +10438,39 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 1.1790432071703842,
-     "margen_seguridad": -0.17904320717038424,
-     "precio_sobre_numero_graham": 23.982853422941968,
-     "per_justo_formula": 6.328257191201354,
+     "precio_sobre_valor_intrinseco": 1.1952987989764023,
+     "margen_seguridad": -0.19529879897640234,
+     "precio_sobre_numero_graham": 24.231505815505034,
+     "per_justo_formula": 6.30691399662732,
      "g_usado": 0.0,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "ARS",
-    "precio": 37.25,
-    "market_cap_usd": 14650902431.421188,
+    "precio": 37.59000015258789,
+    "market_cap_usd": 14784627772.014767,
     "sector": "Energy",
     "industria": "Oil & Gas Integrated",
     "rend_div": 0.0,
     "racha_dividendos": 0,
     "tipo": "ACCION",
     "es_financiera": false,
-    "ventas_usd": 20120658901.83159,
-    "per": 7.461288654513091,
+    "ventas_usd": 20095955821.534683,
+    "per": 7.538646725416097,
     "ganancia_ttm_positiva": true,
     "per_forward": null,
-    "pb": 1734.4843379118297,
-    "ptbv": 1794.6859099474684,
+    "pb": 1752.4673390534858,
+    "ptbv": 1813.2930763900058,
     "liquidez_corriente": 1.2402440574551925,
-    "capital_trabajo_usd": 1161647.2034419174,
-    "deuda_lp_usd": 5330055.316533497,
+    "capital_trabajo_usd": 1160220.9944751381,
+    "deuda_lp_usd": 5323511.356660527,
     "deuda_lp_sobre_ct": 4.588359788359789,
     "patrimonio_negativo": false,
     "deuda_patrimonio": 0.8015717092337917,
     "deuda_neta_ebitda": 0.000636448777194106,
-    "caja_neta_pct": -0.0003088473533459211,
+    "caja_neta_pct": -0.0003056781060886131,
     "patrimonio_activos": 0.40208900201878345,
     "roe": 0.17413001,
     "margen_neto": 0.09759,
@@ -10510,12 +10525,12 @@
      "largo_plazo": null
     },
     "crec_lynch": null,
-    "per_eff": 7.461288654513091,
+    "per_eff": 7.538646725416097,
     "peg": null,
     "div_ajustado": null,
-    "per_3a": 519670.3947260218,
-    "per_normalizado": 4620.6763337074335,
-    "ciclo_ratio": 619.2866336718572,
+    "per_3a": 524413.6588939748,
+    "per_normalizado": 4662.851313671297,
+    "ciclo_ratio": 618.5263063131441,
     "ciclo_anios": 4,
     "alertas": [
      "La serie de la SEC cambia de base (moneda o cantidad de acciones) en años viejos: se descartaron esos años",
@@ -10534,11 +10549,11 @@
    "sector": "Financial Services",
    "industria": "Banks - Regional",
    "moneda": "USD",
-   "precio": 12.869999885559082,
-   "fecha_precio": "2026-12-21",
-   "var_dia": 0.00862066259436789,
-   "ret_ytd": -0.23118279202345426,
-   "ret_1a": -0.21236231546051965,
+   "precio": 13.119999885559082,
+   "fecha_precio": "2026-12-22",
+   "var_dia": 0.019425019597748117,
+   "ret_ytd": -0.21624850269142393,
+   "ret_1a": -0.210589697770181,
    "max_52": 18.760000228881836,
    "min_52": 11.270000457763672,
    "senal": "COMPRAR",
@@ -10548,7 +10563,7 @@
     "categoria_nombre": "Crecimiento rápido",
     "categoria_motivo": "Crecimiento de ganancias estimado 22,4% ≥ 18%",
     "senal": "COMPRAR",
-    "motivo": "PEG 0,49 ≤ 1: el precio no refleja el crecimiento",
+    "motivo": "PEG 0,50 ≤ 1: el precio no refleja el crecimiento",
     "checks": [
      {
       "nombre": "Solidez (bancos): patrimonio / activos",
@@ -10561,7 +10576,7 @@
      {
       "nombre": "Caja neta / capitalización",
       "estado": "cumple",
-      "valor": "32,6%",
+      "valor": "32,0%",
       "umbral": "> 0%",
       "nota": "Lynch descuenta la caja neta del precio: PER efectivo = PER × (1 − caja neta/cap.)",
       "informativo": true
@@ -10577,9 +10592,9 @@
      {
       "nombre": "PEG (PER efectivo / crecimiento)",
       "estado": "cumple",
-      "valor": "0,49",
+      "valor": "0,50",
       "umbral": "≤ 1 compra · > 2 venta",
-      "nota": "PER 16,4 → efectivo 11,0 · crecimiento 22,4%",
+      "nota": "PER 16,3 → efectivo 11,1 · crecimiento 22,4%",
       "informativo": false
      }
     ],
@@ -10641,7 +10656,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "no cumple",
-       "valor": "31,8",
+       "valor": "32,4",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -10649,7 +10664,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 4,34 · PER×P/VL 138,1",
+       "valor": "P/VL 4,43 · PER×P/VL 143,6",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -10703,7 +10718,7 @@
       {
        "nombre": "E6. Precio / valor contable tangible",
        "estado": "no cumple",
-       "valor": "4,75",
+       "valor": "4,84",
        "umbral": "≤ 1,2",
        "nota": "",
        "informativo": false
@@ -10713,19 +10728,19 @@
      "aplicables": 4
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 0.5721605667060212,
-     "margen_seguridad": 0.4278394332939788,
-     "precio_sobre_numero_graham": 1.7789450747316102,
-     "per_justo_formula": 28.663282571912013,
+     "precio_sobre_valor_intrinseco": 0.572195221605667,
+     "margen_seguridad": 0.42780477839433295,
+     "precio_sobre_numero_graham": 1.7931627814710625,
+     "per_justo_formula": 28.566610455311974,
      "g_usado": 15,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 12.869999885559082,
-    "market_cap_usd": 62271935165.298096,
+    "precio": 13.119999885559082,
+    "market_cap_usd": 63481564939.63929,
     "sector": "Financial Services",
     "industria": "Banks - Regional",
     "rend_div": 0.0,
@@ -10733,11 +10748,11 @@
     "tipo": "ACCION",
     "es_financiera": true,
     "ventas_usd": 9102826496.0,
-    "per": 16.4,
+    "per": 16.345678,
     "ganancia_ttm_positiva": true,
-    "per_forward": 12.514905,
-    "pb": 4.341739361311995,
-    "ptbv": 4.745921977036007,
+    "per_forward": 12.62937,
+    "pb": 4.426077469481128,
+    "ptbv": 4.838111315859094,
     "liquidez_corriente": null,
     "capital_trabajo_usd": null,
     "deuda_lp_usd": 450983000.0,
@@ -10745,7 +10760,7 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 0.13716827548431862,
     "deuda_neta_ebitda": null,
-    "caja_neta_pct": 0.3263471087907489,
+    "caja_neta_pct": 0.3201286234723922,
     "patrimonio_activos": 0.16404961421365954,
     "roe": 0.31479,
     "margen_neto": 0.43014,
@@ -10810,11 +10825,11 @@
      "largo_plazo": null
     },
     "crec_lynch": 22.45,
-    "per_eff": 11.047907415831716,
-    "peg": 0.49211168890119006,
-    "div_ajustado": 1.3689024390243902,
-    "per_3a": 31.81720577550846,
-    "per_normalizado": 85.84257795769716,
+    "per_eff": 11.112958602137036,
+    "peg": 0.4950092918546564,
+    "div_ajustado": 1.3734517466941414,
+    "per_3a": 32.435253686501326,
+    "per_normalizado": 87.5100664969276,
     "ciclo_ratio": 5.397519071607961,
     "ciclo_anios": 7,
     "alertas": [
@@ -10834,12 +10849,12 @@
    "sector": "Consumer Cyclical",
    "industria": "Auto Manufacturers",
    "moneda": "USD",
-   "precio": 391.5400085449219,
-   "fecha_precio": "2026-12-21",
-   "var_dia": -0.004550830316658039,
-   "ret_ytd": -0.1293693687580264,
-   "ret_1a": -0.186325854920249,
-   "max_52": 488.7300109863281,
+   "precio": 394.0199890136719,
+   "fecha_precio": "2026-12-23",
+   "var_dia": 0.004742924658795777,
+   "ret_ytd": -0.12385486982086902,
+   "ret_1a": -0.1885246087099165,
+   "max_52": 485.3999938964844,
    "min_52": 298.32000732421875,
    "senal": "VENDER",
    "motivo": "Lynch y Graham coinciden: vender",
@@ -10848,7 +10863,7 @@
     "categoria_nombre": "Cíclica",
     "categoria_motivo": "Industria cíclica (Auto Manufacturers) con ganancias volátiles en el ciclo",
     "senal": "VENDER",
-    "motivo": "PER normalizado 247,3 > 22",
+    "motivo": "PER normalizado 248,8 > 22",
     "checks": [
      {
       "nombre": "Deuda / patrimonio",
@@ -10869,7 +10884,7 @@
      {
       "nombre": "Caja neta / capitalización",
       "estado": "cumple",
-      "valor": "1,9%",
+      "valor": "1,8%",
       "umbral": "> 0%",
       "nota": "Lynch descuenta la caja neta del precio: PER efectivo = PER × (1 − caja neta/cap.)",
       "informativo": true
@@ -10885,7 +10900,7 @@
      {
       "nombre": "PER normalizado (ganancia promedio 7 años)",
       "estado": "no cumple",
-      "valor": "247,3",
+      "valor": "248,8",
       "umbral": "≤ 12 compra · > 22 venta",
       "nota": "",
       "informativo": false
@@ -10903,7 +10918,7 @@
    },
    "graham": {
     "senal": "VENDER",
-    "motivo": "PER 412,8 > PER justo de la fórmula (28,7, g=15,0%, AAA=5,9%) y no cumple los límites de precio",
+    "motivo": "PER 414,8 > PER justo de la fórmula (28,6, g=15,0%, AAA=5,9%) y no cumple los límites de precio",
     "defensivo": {
      "checks": [
       {
@@ -10957,7 +10972,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "no cumple",
-       "valor": "179,4",
+       "valor": "180,5",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -10965,7 +10980,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 17,33 · PER×P/VL 3.109,4",
+       "valor": "P/VL 17,44 · PER×P/VL 3.148,9",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -11019,7 +11034,7 @@
       {
        "nombre": "E6. Precio / valor contable tangible",
        "estado": "no cumple",
-       "valor": "17,49",
+       "valor": "17,60",
        "umbral": "≤ 1,2",
        "nota": "",
        "informativo": false
@@ -11029,19 +11044,19 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 14.401700815820544,
-     "margen_seguridad": -13.401700815820544,
-     "precio_sobre_numero_graham": 17.832728660286374,
-     "per_justo_formula": 28.663282571912013,
+     "precio_sobre_valor_intrinseco": 14.518973843565526,
+     "margen_seguridad": -13.518973843565526,
+     "precio_sobre_numero_graham": 17.931487310670168,
+     "per_justo_formula": 28.566610455311974,
      "g_usado": 15,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 391.5400085449219,
-    "market_cap_usd": 1547662894642.2275,
+    "precio": 394.0199890136719,
+    "market_cap_usd": 1557465618013.705,
     "sector": "Consumer Cyclical",
     "industria": "Auto Manufacturers",
     "rend_div": 0.0,
@@ -11049,11 +11064,11 @@
     "tipo": "ACCION",
     "es_financiera": false,
     "ventas_usd": 103569997824.0,
-    "per": 412.80002,
+    "per": 414.75787,
     "ganancia_ttm_positiva": true,
-    "per_forward": 182.03932,
-    "pb": 17.333186558727586,
-    "ptbv": 17.487123539792183,
+    "per_forward": 182.90271,
+    "pb": 17.442973020346347,
+    "ptbv": 17.597885021001606,
     "liquidez_corriente": 1.7386644275412426,
     "capital_trabajo_usd": 29910000000.0,
     "deuda_lp_usd": 7956000000.0,
@@ -11061,7 +11076,7 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 0.18417722227822017,
     "deuda_neta_ebitda": -2.8129644818262522,
-    "caja_neta_pct": 0.018589965618223972,
+    "caja_neta_pct": 0.01847295995958662,
     "patrimonio_activos": 0.5668531015699892,
     "roe": 0.03844,
     "margen_neto": 0.031070001,
@@ -11148,11 +11163,11 @@
      "largo_plazo": null
     },
     "crec_lynch": 31.904373028975158,
-    "per_eff": 405.12608182099785,
-    "peg": 12.698136442081697,
-    "div_ajustado": 0.07728772161632927,
-    "per_3a": 179.3906453877862,
-    "per_normalizado": 247.2530642344256,
+    "per_eff": 407.09606447456656,
+    "peg": 12.759882919650135,
+    "div_ajustado": 0.07692288763315125,
+    "per_3a": 180.52688563639265,
+    "per_normalizado": 248.81913744056817,
     "ciclo_ratio": 0.514423954719737,
     "ciclo_anios": 7,
     "alertas": []
@@ -11166,11 +11181,11 @@
    "sector": "Technology",
    "industria": "Consumer Electronics",
    "moneda": "USD",
-   "precio": 342.010009765625,
-   "fecha_precio": "2026-12-21",
-   "var_dia": 0.012582898736144488,
-   "ret_ytd": 0.26242007637162357,
-   "ret_1a": 0.25407041939410857,
+   "precio": 342.42999267578125,
+   "fecha_precio": "2026-12-23",
+   "var_dia": 0.0026057975891347063,
+   "ret_ytd": 0.26397045074109693,
+   "ret_1a": 0.2616499214950614,
    "max_52": 358.5400085449219,
    "min_52": 245.84352111816406,
    "senal": "VENDER",
@@ -11180,7 +11195,7 @@
     "categoria_nombre": "Estable (stalwart)",
     "categoria_motivo": "Crecimiento de ganancias estimado 11,1% entre 7% y 18%",
     "senal": "VENDER",
-    "motivo": "PEG 3,42 y (crec.+div.)/PER 0,30: paga demasiado por un crecimiento de 11,1%",
+    "motivo": "PEG 3,44 y (crec.+div.)/PER 0,30: paga demasiado por un crecimiento de 11,1%",
     "checks": [
      {
       "nombre": "Deuda / patrimonio",
@@ -11209,9 +11224,9 @@
      {
       "nombre": "PEG (PER efectivo / crecimiento)",
       "estado": "no cumple",
-      "valor": "3,42",
+      "valor": "3,44",
       "umbral": "≤ 1 compra · > 2 venta",
-      "nota": "PER 38,0 → efectivo 38,0 · crecimiento 11,1%",
+      "nota": "PER 38,2 → efectivo 38,2 · crecimiento 11,1%",
       "informativo": false
      },
      {
@@ -11227,7 +11242,7 @@
    },
    "graham": {
     "senal": "VENDER",
-    "motivo": "PER 38,0 > PER justo de la fórmula (22,9, g=11,1%, AAA=5,9%) y no cumple los límites de precio",
+    "motivo": "PER 38,2 > PER justo de la fórmula (22,8, g=11,1%, AAA=5,9%) y no cumple los límites de precio",
     "defensivo": {
      "checks": [
       {
@@ -11281,7 +11296,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "no cumple",
-       "valor": "44,1",
+       "valor": "44,2",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -11289,7 +11304,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 44,34 · PER×P/VL 1.956,4",
+       "valor": "P/VL 44,39 · PER×P/VL 1.961,2",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -11343,7 +11358,7 @@
       {
        "nombre": "E6. Precio / valor contable tangible",
        "estado": "no cumple",
-       "valor": "54,13",
+       "valor": "54,20",
        "umbral": "≤ 1,2",
        "nota": "",
        "informativo": false
@@ -11353,31 +11368,31 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 1.6634035270427843,
-     "margen_seguridad": -0.6634035270427843,
-     "precio_sobre_numero_graham": 8.657389647297698,
-     "per_justo_formula": 22.864812645682065,
+     "precio_sobre_valor_intrinseco": 1.6752472237063776,
+     "margen_seguridad": -0.6752472237063776,
+     "precio_sobre_numero_graham": 8.678815787866103,
+     "per_justo_formula": 22.78769692006425,
      "g_usado": 11.105800310906929,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 342.010009765625,
-    "market_cap_usd": 4970152041995.198,
+    "precio": 342.42999267578125,
+    "market_cap_usd": 4976254804027.124,
     "sector": "Technology",
     "industria": "Consumer Electronics",
-    "rend_div": 0.3128563402963724,
+    "rend_div": 0.3124726288252136,
     "racha_dividendos": 15,
     "tipo": "ACCION",
     "es_financiera": false,
     "ventas_usd": 478833999872.0,
-    "per": 38.03341,
+    "per": 38.175026,
     "ganancia_ttm_positiva": true,
-    "per_forward": 32.30322,
-    "pb": 44.33953986417705,
-    "ptbv": 54.13224464406903,
+    "per_forward": 32.387398,
+    "pb": 44.39398360314314,
+    "ptbv": 54.198712672516734,
     "liquidez_corriente": 1.0231998352117235,
     "capital_trabajo_usd": 3942000000.0,
     "deuda_lp_usd": 68208000000.0,
@@ -11385,11 +11400,11 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 0.7146833432952995,
     "deuda_neta_ebitda": 0.13639014009045375,
-    "caja_neta_pct": -0.004705892254879754,
+    "caja_neta_pct": -0.004700121059129052,
     "patrimonio_activos": 0.2770820767869326,
     "roe": 1.42257,
     "margen_neto": 0.27604,
-    "inst_pct": 0.66545,
+    "inst_pct": 0.66543996,
     "payout": 0.118,
     "inventario_brecha_pp": null,
     "edgar": {
@@ -11470,11 +11485,11 @@
      "largo_plazo": null
     },
     "crec_lynch": 11.105800310906929,
-    "per_eff": 38.03341,
-    "peg": 3.4246437839016117,
-    "div_ajustado": 0.3002270017651139,
-    "per_3a": 44.124088547280564,
-    "per_normalizado": 50.65602465596947,
+    "per_eff": 38.175026,
+    "peg": 3.4373953187784743,
+    "div_ajustado": 0.2991032131774355,
+    "per_3a": 44.17826773737463,
+    "per_normalizado": 50.71822429520518,
     "ciclo_ratio": 1.347133887881656,
     "ciclo_anios": 7,
     "alertas": []
@@ -11488,11 +11503,11 @@
    "sector": "Communication Services",
    "industria": "Internet Content & Information",
    "moneda": "USD",
-   "precio": 285.8699951171875,
-   "fecha_precio": "2026-12-21",
-   "var_dia": 0.026057966861682935,
-   "ret_ytd": -0.08650988872791898,
-   "ret_1a": -0.07114734481306806,
+   "precio": 286.0199890136719,
+   "fecha_precio": "2026-12-22",
+   "var_dia": 0.0005246926891466774,
+   "ret_ytd": -0.08603058714492673,
+   "ret_1a": -0.07877931786855774,
    "max_52": 398.23004150390625,
    "min_52": 258.9200134277344,
    "senal": "COMPRAR",
@@ -11533,7 +11548,7 @@
       "estado": "cumple",
       "valor": "0,57",
       "umbral": "≤ 1 compra · > 2 venta",
-      "nota": "PER 14,8 → efectivo 14,2 · crecimiento 25,0%",
+      "nota": "PER 14,7 → efectivo 14,2 · crecimiento 25,0%",
       "informativo": false
      }
     ],
@@ -11541,7 +11556,7 @@
    },
    "graham": {
     "senal": "MANTENER",
-    "motivo": "Margen de seguridad 48,5% según la fórmula; no cumple PER ≤ 15 / P/VL",
+    "motivo": "Margen de seguridad 48,4% según la fórmula; no cumple PER ≤ 15 / P/VL",
     "defensivo": {
      "checks": [
       {
@@ -11595,7 +11610,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "no cumple",
-       "valor": "34,4",
+       "valor": "34,5",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -11603,7 +11618,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 5,19 · PER×P/VL 178,7",
+       "valor": "P/VL 5,19 · PER×P/VL 178,9",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -11667,31 +11682,31 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 0.5148926667060213,
-     "margen_seguridad": 0.4851073332939787,
-     "precio_sobre_numero_graham": 1.8445506201545097,
-     "per_justo_formula": 28.663282571912013,
+     "precio_sobre_valor_intrinseco": 0.5156958688902007,
+     "margen_seguridad": 0.4843041311097993,
+     "precio_sobre_numero_graham": 1.8433566291343775,
+     "per_justo_formula": 28.566610455311974,
      "g_usado": 15,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 285.8699951171875,
-    "market_cap_usd": 3514485463657.199,
+    "precio": 286.0199890136719,
+    "market_cap_usd": 3516329724865.597,
     "sector": "Communication Services",
     "industria": "Internet Content & Information",
-    "rend_div": 0.30433414309303725,
+    "rend_div": 0.3041745449330864,
     "racha_dividendos": 3,
     "tipo": "ACCION",
     "es_financiera": false,
     "ventas_usd": 471097999360.0,
-    "per": 14.758514,
+    "per": 14.731683,
     "ganancia_ttm_positiva": true,
-    "per_forward": 18.574669,
-    "pb": 5.187057266200967,
-    "ptbv": 5.755648753563537,
+    "per_forward": 18.5409,
+    "pb": 5.189779226101134,
+    "ptbv": 5.7586690875029225,
     "liquidez_corriente": 2.785592672173441,
     "capital_trabajo_usd": 240164000000.0,
     "deuda_lp_usd": 125102000000.0,
@@ -11699,11 +11714,11 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 0.20945643783696824,
     "deuda_neta_ebitda": -0.6639912487868717,
-    "caja_neta_pct": 0.035049511877000894,
+    "caja_neta_pct": 0.03503112894360562,
     "patrimonio_activos": 0.675312365445644,
     "roe": 0.44286,
     "margen_neto": 0.50031,
-    "inst_pct": 0.61696,
+    "inst_pct": 0.61698,
     "payout": 0.044899996,
     "inventario_brecha_pp": null,
     "edgar": {
@@ -11780,11 +11795,11 @@
      "largo_plazo": null
     },
     "crec_lynch": 25.009795580137762,
-    "per_eff": 14.241235288270117,
-    "peg": 0.5694262970937755,
-    "div_ajustado": 1.7152221235302416,
-    "per_3a": 34.44639653614084,
-    "per_normalizado": 47.612537730985856,
+    "per_eff": 14.215615513270677,
+    "peg": 0.5684019074734226,
+    "div_ajustado": 1.7183352455432856,
+    "per_3a": 34.46447262538851,
+    "per_normalizado": 47.637522883799456,
     "ciclo_ratio": 3.1878653839829685,
     "ciclo_anios": 7,
     "alertas": []
@@ -11798,11 +11813,11 @@
    "sector": "Technology",
    "industria": "Semiconductors",
    "moneda": "USD",
-   "precio": 141.44000244140625,
-   "fecha_precio": "2026-12-21",
-   "var_dia": 0.0015578616258422606,
-   "ret_ytd": -0.23861897255174602,
-   "ret_1a": -0.2154398369230155,
+   "precio": 140.80999755859375,
+   "fecha_precio": "2026-12-23",
+   "var_dia": 0.04357819018742082,
+   "ret_ytd": -0.24201033112565373,
+   "ret_1a": -0.2528668461122313,
    "max_52": 238.85824584960938,
    "min_52": 119.22000122070312,
    "senal": "MANTENER",
@@ -11812,7 +11827,7 @@
     "categoria_nombre": "Crecimiento rápido",
     "categoria_motivo": "Crecimiento de ganancias estimado 83,9% ≥ 18%",
     "senal": "MANTENER",
-    "motivo": "PEG 0,29 ≤ 1: el precio no refleja el crecimiento — pero los inventarios crecen más que las ventas",
+    "motivo": "PEG 0,31 ≤ 1: el precio no refleja el crecimiento — pero los inventarios crecen más que las ventas",
     "checks": [
      {
       "nombre": "Deuda / patrimonio",
@@ -11849,9 +11864,9 @@
      {
       "nombre": "PEG (PER efectivo / crecimiento)",
       "estado": "cumple",
-      "valor": "0,29",
+      "valor": "0,31",
       "umbral": "≤ 1 compra · > 2 venta",
-      "nota": "PER 14,5 → efectivo 14,4 · crecimiento 50,0%",
+      "nota": "PER 15,9 → efectivo 15,7 · crecimiento 50,0%",
       "informativo": false
      }
     ],
@@ -11861,7 +11876,7 @@
    },
    "graham": {
     "senal": "MANTENER",
-    "motivo": "Margen de seguridad 49,4% según la fórmula; no cumple PER ≤ 15 / P/VL",
+    "motivo": "Margen de seguridad 44,5% según la fórmula; no cumple PER ≤ 15 / P/VL",
     "defensivo": {
      "checks": [
       {
@@ -11915,7 +11930,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "no cumple",
-       "valor": "45,7",
+       "valor": "45,5",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -11923,7 +11938,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 14,82 · PER×P/VL 677,9",
+       "valor": "P/VL 14,76 · PER×P/VL 671,8",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -11977,7 +11992,7 @@
       {
        "nombre": "E6. Precio / valor contable tangible",
        "estado": "no cumple",
-       "valor": "16,57",
+       "valor": "16,50",
        "umbral": "≤ 1,2",
        "nota": "",
        "informativo": false
@@ -11987,31 +12002,31 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 0.50563005,
-     "margen_seguridad": 0.49436994999999995,
-     "precio_sobre_numero_graham": 3.0901340072543584,
-     "per_justo_formula": 28.663282571912013,
+     "precio_sobre_valor_intrinseco": 0.5550879417355371,
+     "margen_seguridad": 0.4449120582644629,
+     "precio_sobre_numero_graham": 3.2250673051734347,
+     "per_justo_formula": 28.566610455311974,
      "g_usado": 15,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 141.44000244140625,
-    "market_cap_usd": 3394559935152.153,
+    "precio": 140.80999755859375,
+    "market_cap_usd": 3379439803166.2524,
     "sector": "Technology",
     "industria": "Semiconductors",
-    "rend_div": 0.5373303074671835,
+    "rend_div": 0.53973440322215,
     "racha_dividendos": 15,
     "tipo": "ACCION",
     "es_financiera": false,
     "ventas_usd": 361808003072.0,
-    "per": 14.493017,
+    "per": 15.856981,
     "ganancia_ttm_positiva": true,
-    "per_forward": 8.117344,
-    "pb": 14.824441599204105,
-    "ptbv": 16.570064263828414,
+    "per_forward": 8.471084,
+    "pb": 14.758410208426145,
+    "ptbv": 16.496257477832543,
     "liquidez_corriente": 4.588949069016016,
     "capital_trabajo_usd": 154393000000.0,
     "deuda_lp_usd": 32366000000.0,
@@ -12019,7 +12034,7 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 0.16748331761171087,
     "deuda_neta_ebitda": -0.09913679585437259,
-    "caja_neta_pct": 0.007104897383088618,
+    "caja_neta_pct": 0.007136685783662562,
     "patrimonio_activos": 0.7149672778138583,
     "roe": 1.17364,
     "margen_neto": 0.62535,
@@ -12106,11 +12121,11 @@
      "largo_plazo": null
     },
     "crec_lynch": 50,
-    "per_eff": 14.39004560144364,
-    "peg": 0.2878009120288728,
-    "div_ajustado": 3.4870124217384957,
-    "per_3a": 45.72680609705334,
-    "per_normalizado": 97.40287981826594,
+    "per_eff": 15.743814709125493,
+    "peg": 0.31487629418250984,
+    "div_ajustado": 3.187222990506336,
+    "per_3a": 45.52312863762143,
+    "per_normalizado": 96.96902552587062,
     "ciclo_ratio": 6.492176672451887,
     "ciclo_anios": 7,
     "alertas": [
@@ -12129,11 +12144,11 @@
    "sector": "Consumer Cyclical",
    "industria": "Internet Retail",
    "moneda": "USD",
-   "precio": 269.6199951171875,
-   "fecha_precio": "2026-12-21",
-   "var_dia": 0.019819918819873106,
-   "ret_ytd": 0.16809629391644876,
-   "ret_1a": 0.18592473225809258,
+   "precio": 273.239990234375,
+   "fecha_precio": "2026-12-23",
+   "var_dia": 0.0015027807876271115,
+   "ret_ytd": 0.1837794886236681,
+   "ret_1a": 0.17704829392947463,
    "max_52": 284.0199890136719,
    "min_52": 198.7899932861328,
    "senal": "VENDER",
@@ -12164,7 +12179,7 @@
      {
       "nombre": "Caja neta / capitalización",
       "estado": "no cumple",
-      "valor": "-5,4%",
+      "valor": "-5,3%",
       "umbral": "> 0%",
       "nota": "Lynch descuenta la caja neta del precio: PER efectivo = PER × (1 − caja neta/cap.)",
       "informativo": true
@@ -12252,7 +12267,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "no cumple",
-       "valor": "52,3",
+       "valor": "53,0",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -12260,7 +12275,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 4,75 · PER×P/VL 248,3",
+       "valor": "P/VL 4,82 · PER×P/VL 255,0",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -12314,7 +12329,7 @@
       {
        "nombre": "E6. Precio / valor contable tangible",
        "estado": "no cumple",
-       "valor": "4,94",
+       "valor": "5,01",
        "umbral": "≤ 1,2",
        "nota": "",
        "informativo": false
@@ -12324,19 +12339,19 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 3.485284863368984,
-     "margen_seguridad": -2.485284863368984,
-     "precio_sobre_numero_graham": 2.1581361014643887,
-     "per_justo_formula": 6.328257191201354,
+     "precio_sobre_valor_intrinseco": 3.50233474117647,
+     "margen_seguridad": -2.50233474117647,
+     "precio_sobre_numero_graham": 2.1742075086431627,
+     "per_justo_formula": 6.30691399662732,
      "g_usado": 0.0,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 269.6199951171875,
-    "market_cap_usd": 2915438165717.3774,
+    "precio": 273.239990234375,
+    "market_cap_usd": 2954581664642.951,
     "sector": "Consumer Cyclical",
     "industria": "Internet Retail",
     "rend_div": 0.0,
@@ -12344,11 +12359,11 @@
     "tipo": "ACCION",
     "es_financiera": false,
     "ventas_usd": 797455024128.0,
-    "per": 22.055779,
+    "per": 22.088924,
     "ganancia_ttm_positiva": true,
-    "per_forward": 24.95849,
-    "pb": 4.751358237221545,
-    "ptbv": 4.942610197229464,
+    "per_forward": 24.995996,
+    "pb": 4.815151319249726,
+    "ptbv": 5.00897108226548,
     "liquidez_corriente": 0.9888286779697808,
     "capital_trabajo_usd": -2882000000.0,
     "deuda_lp_usd": 173125000000.0,
@@ -12356,7 +12371,7 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 0.4432016896973766,
     "deuda_neta_ebitda": 0.8585012883090224,
-    "caja_neta_pct": -0.054099243761937386,
+    "caja_neta_pct": -0.05338251498932935,
     "patrimonio_activos": 0.49349037711417976,
     "roe": 0.27416,
     "margen_neto": 0.16900998,
@@ -12443,11 +12458,11 @@
      "largo_plazo": null
     },
     "crec_lynch": -16.430001,
-    "per_eff": 22.055779,
+    "per_eff": 22.088924,
     "peg": null,
-    "div_ajustado": -0.744929526179964,
-    "per_3a": 52.26579239736429,
-    "per_normalizado": 88.38334182180319,
+    "div_ajustado": -0.7438117402187631,
+    "per_3a": 52.96752773602035,
+    "per_normalizado": 89.57000161322739,
     "ciclo_ratio": 4.0859102491078545,
     "ciclo_anios": 7,
     "alertas": []
@@ -12461,11 +12476,11 @@
    "sector": "Technology",
    "industria": "Software - Infrastructure",
    "moneda": "USD",
-   "precio": 458.760009765625,
-   "fecha_precio": "2026-12-21",
-   "var_dia": 0.014619077647613388,
-   "ret_ytd": -0.04354184753510448,
-   "ret_1a": -0.04806904773393583,
+   "precio": 460.2099914550781,
+   "fecha_precio": "2026-12-23",
+   "var_dia": 0.002832772836928399,
+   "ret_ytd": -0.04051875314070874,
+   "ret_1a": -0.046884441976707714,
    "max_52": 554.7283935546875,
    "min_52": 351.488037109375,
    "senal": "MANTENER",
@@ -12506,7 +12521,7 @@
       "estado": "no cumple",
       "valor": "1,25",
       "umbral": "≤ 1 compra · > 2 venta",
-      "nota": "PER 24,0 → efectivo 23,9 · crecimiento 19,1%",
+      "nota": "PER 24,0 → efectivo 24,0 · crecimiento 19,1%",
       "informativo": false
      }
     ],
@@ -12514,7 +12529,7 @@
    },
    "graham": {
     "senal": "MANTENER",
-    "motivo": "Margen de seguridad 16,4% según la fórmula; no cumple PER ≤ 15 / P/VL",
+    "motivo": "Margen de seguridad 15,9% según la fórmula; no cumple PER ≤ 15 / P/VL",
     "defensivo": {
      "checks": [
       {
@@ -12568,7 +12583,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "no cumple",
-       "valor": "31,6",
+       "valor": "31,7",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -12576,7 +12591,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 7,24 · PER×P/VL 228,6",
+       "valor": "P/VL 7,26 · PER×P/VL 230,1",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -12630,7 +12645,7 @@
       {
        "nombre": "E6. Precio / valor contable tangible",
        "estado": "no cumple",
-       "valor": "10,23",
+       "valor": "10,26",
        "umbral": "≤ 1,2",
        "nota": "",
        "informativo": false
@@ -12640,31 +12655,31 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 0.8356147604486422,
-     "margen_seguridad": 0.16438523955135775,
-     "precio_sobre_numero_graham": 2.776302081658698,
-     "per_justo_formula": 28.663282571912013,
+     "precio_sobre_valor_intrinseco": 0.8408176404958678,
+     "margen_seguridad": 0.15918235950413218,
+     "precio_sobre_numero_graham": 2.7846217345604964,
+     "per_justo_formula": 28.566610455311974,
      "g_usado": 15,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 458.760009765625,
-    "market_cap_usd": 3406840980876.7383,
+    "precio": 460.2099914550781,
+    "market_cap_usd": 3417608751135.7515,
     "sector": "Technology",
     "industria": "Software - Infrastructure",
-    "rend_div": 0.8087017004588946,
+    "rend_div": 0.8061537274038388,
     "racha_dividendos": 24,
     "tipo": "ACCION",
     "es_financiera": false,
     "ventas_usd": 346444988416.0,
-    "per": 23.951462,
+    "per": 24.01931,
     "ganancia_ttm_positiva": true,
-    "per_forward": 18.941456,
-    "pb": 7.240756246696106,
-    "ptbv": 10.227313879045902,
+    "per_forward": 18.995113,
+    "pb": 7.263641611819862,
+    "ptbv": 10.25963865347316,
     "liquidez_corriente": 1.2248433880817013,
     "capital_trabajo_usd": 34169000000.0,
     "deuda_lp_usd": 31090000000.0,
@@ -12672,11 +12687,11 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 0.1215704694277899,
     "deuda_neta_ebitda": -0.03448862703377195,
-    "caja_neta_pct": 0.0020822809282323427,
+    "caja_neta_pct": 0.0020757203403234782,
     "patrimonio_activos": 0.6036787130662827,
     "roe": 0.34221,
     "margen_neto": 0.41169998,
-    "inst_pct": 0.76983,
+    "inst_pct": 0.76984,
     "payout": 0.19,
     "inventario_brecha_pp": null,
     "edgar": {
@@ -12757,11 +12772,11 @@
      "largo_plazo": null
     },
     "crec_lynch": 19.139344506731195,
-    "per_eff": 23.901588327474116,
-    "peg": 1.2488195883128634,
-    "div_ajustado": 0.8328529676889908,
-    "per_3a": 31.572401025062675,
-    "per_normalizado": 41.520221993803915,
+    "per_eff": 23.969452629672467,
+    "peg": 1.2523653890676638,
+    "div_ajustado": 0.8303943050043916,
+    "per_3a": 31.672189762685473,
+    "per_normalizado": 41.65145213164776,
     "ciclo_ratio": 1.738287922446933,
     "ciclo_anios": 7,
     "alertas": []
@@ -12775,13 +12790,13 @@
    "sector": "Communication Services",
    "industria": "Internet Content & Information",
    "moneda": "USD",
-   "precio": 722.489990234375,
-   "fecha_precio": "2026-12-21",
-   "var_dia": 0.014077938343751262,
-   "ret_ytd": 0.09818920365187411,
-   "ret_1a": 0.10038959409148163,
+   "precio": 732.0399780273438,
+   "fecha_precio": "2026-12-22",
+   "var_dia": 0.013218159313004074,
+   "ret_ytd": 0.11270524350156563,
+   "ret_1a": 0.11033333857930949,
    "max_52": 776.99609375,
-   "min_52": 524.4181518554688,
+   "min_52": 524.4180908203125,
    "senal": "MANTENER",
    "motivo": "Lynch y Graham coinciden: mantener",
    "lynch": {
@@ -12789,7 +12804,7 @@
     "categoria_nombre": "Estable (stalwart)",
     "categoria_motivo": "Crecimiento de ganancias estimado 17,3% entre 7% y 18%",
     "senal": "MANTENER",
-    "motivo": "PEG 1,44 · (crec.+div.)/PER 0,70: precio razonable",
+    "motivo": "PEG 1,44 · (crec.+div.)/PER 0,71: precio razonable",
     "checks": [
      {
       "nombre": "Deuda / patrimonio",
@@ -12802,7 +12817,7 @@
      {
       "nombre": "Caja neta / capitalización",
       "estado": "no cumple",
-      "valor": "-1,8%",
+      "valor": "-1,7%",
       "umbral": "> 0%",
       "nota": "Lynch descuenta la caja neta del precio: PER efectivo = PER × (1 − caja neta/cap.)",
       "informativo": true
@@ -12820,13 +12835,13 @@
       "estado": "no cumple",
       "valor": "1,44",
       "umbral": "≤ 1 compra · > 2 venta",
-      "nota": "PER 25,0 → efectivo 25,0 · crecimiento 17,3%",
+      "nota": "PER 24,9 → efectivo 24,9 · crecimiento 17,3%",
       "informativo": false
      },
      {
       "nombre": "(Crecimiento + dividendo) / PER",
       "estado": "no cumple",
-      "valor": "0,70",
+      "valor": "0,71",
       "umbral": "≥ 2 compra · < 1 venta",
       "nota": "Rend. dividendo 0,3%",
       "informativo": false
@@ -12836,7 +12851,7 @@
    },
    "graham": {
     "senal": "MANTENER",
-    "motivo": "Margen de seguridad 12,9% según la fórmula; no cumple PER ≤ 15 / P/VL",
+    "motivo": "Margen de seguridad 12,8% según la fórmula; no cumple PER ≤ 15 / P/VL",
     "defensivo": {
      "checks": [
       {
@@ -12890,7 +12905,7 @@
       {
        "nombre": "6. PER sobre ganancia promedio 3 años",
        "estado": "no cumple",
-       "valor": "34,2",
+       "valor": "34,7",
        "umbral": "≤ 15",
        "nota": "",
        "informativo": false
@@ -12898,7 +12913,7 @@
       {
        "nombre": "7. P/VL o PER × P/VL",
        "estado": "no cumple",
-       "valor": "P/VL 6,78 · PER×P/VL 232,0",
+       "valor": "P/VL 6,87 · PER×P/VL 238,2",
        "umbral": "P/VL ≤ 1,5 o producto ≤ 22,5",
        "nota": "",
        "informativo": false
@@ -12952,7 +12967,7 @@
       {
        "nombre": "E6. Precio / valor contable tangible",
        "estado": "no cumple",
-       "valor": "7,42",
+       "valor": "7,52",
        "umbral": "≤ 1,2",
        "nota": "",
        "informativo": false
@@ -12962,31 +12977,31 @@
      "aplicables": 6
     },
     "valuacion": {
-     "precio_sobre_valor_intrinseco": 0.8713508976977569,
-     "margen_seguridad": 0.12864910230224313,
-     "precio_sobre_numero_graham": 2.7434224120416406,
-     "per_justo_formula": 28.663282571912013,
+     "precio_sobre_valor_intrinseco": 0.8721259051357733,
+     "margen_seguridad": 0.12787409486422674,
+     "precio_sobre_numero_graham": 2.758059337248612,
+     "per_justo_formula": 28.566610455311974,
      "g_usado": 15,
-     "tasa_aaa": 5.91
+     "tasa_aaa": 5.93
     }
    },
    "metricas": {
     "moneda": "USD",
     "moneda_balance": "USD",
-    "precio": 722.489990234375,
-    "market_cap_usd": 1846858644773.3787,
+    "precio": 732.0399780273438,
+    "market_cap_usd": 1871270674720.758,
     "sector": "Communication Services",
     "industria": "Internet Content & Information",
-    "rend_div": 0.29066146637114826,
+    "rend_div": 0.28686957857943096,
     "racha_dividendos": 3,
     "tipo": "ACCION",
     "es_financiera": false,
     "ventas_usd": 241605001216.0,
-    "per": 24.975777,
+    "per": 24.913681,
     "ganancia_ttm_positiva": true,
-    "per_forward": 20.587221,
-    "pb": 6.780299445541909,
-    "ptbv": 7.418145702301041,
+    "per_forward": 20.536037,
+    "pb": 6.86992237016865,
+    "ptbv": 7.516199765913916,
     "liquidez_corriente": 1.902842360857628,
     "capital_trabajo_usd": 56889000000.0,
     "deuda_lp_usd": 80922000000.0,
@@ -12994,11 +13009,11 @@
     "patrimonio_negativo": false,
     "deuda_patrimonio": 0.4216149141292137,
     "deuda_neta_ebitda": 0.27879334803219974,
-    "caja_neta_pct": -0.017539512345285543,
+    "caja_neta_pct": -0.017310697184325763,
     "patrimonio_activos": 0.5688502952994344,
     "roe": 0.32264,
     "margen_neto": 0.31145,
-    "inst_pct": 0.78790003,
+    "inst_pct": 0.78791,
     "payout": 0.0716,
     "inventario_brecha_pp": null,
     "edgar": {
@@ -13079,11 +13094,11 @@
      "largo_plazo": null
     },
     "crec_lynch": 17.287731742250813,
-    "per_eff": 24.975777,
-    "peg": 1.4447110455190477,
-    "div_ajustado": 0.7038176713630154,
-    "per_3a": 34.21882911089785,
-    "per_normalizado": 47.50901455408391,
+    "per_eff": 24.913681,
+    "peg": 1.4411191341609926,
+    "div_ajustado": 0.7054196977488089,
+    "per_3a": 34.671138270228234,
+    "per_normalizado": 48.13699520076036,
     "ciclo_ratio": 1.9357225132424658,
     "ciclo_anios": 7,
     "alertas": []
